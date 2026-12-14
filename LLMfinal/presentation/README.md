@@ -5,6 +5,12 @@
 | `테니스_AI해설_발표본_공개용.pptx` | 39 | `4aa59d19a4561365e7ac03af0f2a34a27edaabfb359d5f751a6534918448f6c8` | **실제 발표에 쓴 파일의 공개용 사본.** 원본과 다른 곳은 아래 4개 미디어뿐입니다(나머지 206개 파트는 바이트 단위로 동일) |
 | (원본) `테니스_AI해설.pptx` | 39 | `70db15dcaacd25d7e73dfe6ecfa2952a98482ffa721e634a52688c21701826e1` | 실제 발표 원본. 방송 영상이 들어 있어 Git에는 없고, Release에 암호화해 둠(`presentation_original.pptx.enc`, `repro.py restore`가 복호화·SHA 확인) |
 | `테니스_AI해설_최종발표_최종본.pptx` | 36 | `2c0fe9cc12279c7e63723ea305529e7e94e5aacc5acfafae1ce7f6a52348d0f8` | 이전에 공개한 12-09 버전. 실제 발표본과 **다른 파일**입니다(3장 적고 영상 없음). 기록으로 남겨 둡니다 |
+| `TennisCast_AI_presentation_public_39slides.pdf` | 39 | `fa9e20eb6705bdccda0a60bf47d3674aa6f841dd6bcf96ebabcaa46b3c7c8cc4` | 위 공개용 사본을 PDF로 변환한 열람용 파일(2026-12-15). GitHub에서 내려받지 않고 바로 볼 수 있음 |
+| `slides/slide-01.jpg` … `slide-39.jpg` | 39 | — | 같은 PDF를 96 dpi(1281×720)로 그린 슬라이드 이미지. 루트 README에 표시 |
+
+- PDF 변환: LibreOffice 26.8.3(공식 배포판) `--convert-to pdf`, 이미지: `pdftoppm -r 96 -jpeg`. 원본 PPT와 공개용 사본은 바꾸지 않았습니다.
+- 원본 글꼴(맑은 고딕, Bahnschrift 등)이 변환 서버에 없어 Noto Sans CJK KR 등으로 대체되었습니다. 글자·수치는 같지만 줄바꿈과 글자 폭은 PowerPoint 화면과 조금 다를 수 있습니다. 39장 모두 축소 이미지로 확인했고 글자 넘침이나 빠진 요소는 보이지 않았습니다.
+- 7·25번 슬라이드의 영상은 PDF에서 회색 안내 화면(포스터)으로만 보입니다.
 
 - 구성: 본문 1–27, 부록 28–39
 - 발표자 노트: 39장 모두 있음

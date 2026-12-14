@@ -83,4 +83,4 @@ CBC 모드 자체에는 인증 기능이 없습니다. 그래서 변조 검출�
 
 ## 5. 서버에서 확인한 결과
 
-[README §5](../../README.md#5-검증-결과-2026-12-15-cpu만-사용)를 보십시오.
+[SUBMISSION_DETAILS §5](SUBMISSION_DETAILS.md#5-검증-결과-2026-12-15-cpu만-사용)를 보십시오.

@@ -156,6 +156,8 @@
 | 서버 경로 | 저장소 경로 | 크기 |
 |---|---|---|
 | `presentation_review/테니스_AI해설_최종발표_최종본.pptx` | `presentation/` | 1,434,681 B, sha `2c0fe9cc…` |
+| (2026-12-15 추가) 공개용 사본 39장을 LibreOffice 26.8.3으로 변환한 PDF | `presentation/TennisCast_AI_presentation_public_39slides.pdf` | 2,717,702 B, sha `fa9e20eb…` |
+| (2026-12-15 추가) 같은 PDF의 슬라이드별 JPEG(1281×720) | `presentation/slides/slide-01.jpg` … `slide-39.jpg` | 39개, 약 3.1 MB |
 
 - 방송 화면이 들어간 영역은 모두 단색으로 가려져 있습니다. 이미지 13장을 직접 확인했습니다.
 - 표지에 이름과 학번이 있으며, 저자 승인에 따라 원본 그대로 공개했습니다.

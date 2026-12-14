@@ -67,3 +67,6 @@ hf_cache/
 !/dataset/*.jsonl
 !/project/experiments/addl-research-20261201/valB/results/eval/*.jsonl
 !/project/experiments/addl-research-20261201/testB/results/eval/*.jsonl
+
+# README slide images (public copy of the 39-slide deck, 2026-12-15)
+!presentation/slides/*.jpg
