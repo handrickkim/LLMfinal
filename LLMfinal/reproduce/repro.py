@@ -3,22 +3,26 @@
 this runner copies it into a separate WORK directory so new outputs never overwrite the stored results.
 
 Steps (run from LLMfinal/):
-  restore     --release DL --data DATA        verify downloaded parts (SHA-256), reassemble, extract, verify every member
+  fetch       --release DL [--groups G,...]   download the GitHub Release assets (no login) and check each against
+                                              reproduce/RELEASE_SHA256SUMS.txt (the SHA list kept in git)          (CPU)
+  restore     --release DL --data DATA [--password-file F]
+                                              decrypt *.enc parts (AES-256-CBC, PBKDF2-SHA256 600k; password asked
+                                              if no file), check every plaintext part SHA-256, extract, verify every member
   verify-data --data DATA                     clip hashes, label schema, split overlap, JSONL hashes          (CPU)
-  setup       --data DATA --work WORK [--adapters released|none]
+  setup       --data DATA --work WORK [--adapters released|r1-only|none]
                                               WORK/experiments = copy of project/experiments + data, protocol,
                                               sealed labels (read-only), B/logs, empty testB/valB result dirs   (CPU)
   frames      --work WORK [--split train,val,test] [--limit N] [--compare DATA]
                                               frame extraction with the research rule -> frame manifests;
                                               --compare checks PNG hashes against the research manifests       (CPU)
   train       --work WORK [--dry-run]         QLoRA B_s42, 2 epochs, seed 42                                   (GPU)
-  infer-test  --work WORK [--dry-run]         test-B 380, B_s42/epoch2 + r1/epoch2 (once, research guard)      (GPU)
-  infer-valB  --work WORK [--dry-run]         val-B 680                                                        (GPU)
+  infer-test  --work WORK [--systems S] [--dry-run]  test-B 380, default B_s42/epoch2,r1/epoch2 (once, guard) (GPU)
+  infer-valB  --work WORK [--systems S] [--dry-run]  val-B 680                                                        (GPU)
   evaluate    --pred FILE [--pred FILE2]      Macro-F1 / accuracy / all-5 (+ McNemar for two files)            (CPU)
   commentary  --pred FILE [--n 5]             Korean commentary with the frozen v2 P0 generator                (CPU)
   serve-config --work WORK --out CFG [--mock] config for project/inference-web-20261201/infer_server.py
 """
-import argparse, hashlib, json, math, os, shutil, stat, subprocess, sys
+import argparse, getpass, hashlib, json, math, os, shutil, stat, subprocess, sys, time, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -29,6 +33,9 @@ Q1REL = 'experiments/tennisvl-qlora-20261128'
 K = ('server', 'shot_count', 'last_shot', 'end_phase', 'point_winner')
 ALLOWED = {'server': {'위쪽', '아래쪽'}, 'point_winner': {'위쪽', '아래쪽'}, 'end_phase': None, 'last_shot': None}
 GROUPS = ('clips_final', 'clips_extra', 'adapters', 'media_other', 'research_tree')
+RELEASE_URL = 'https://github.com/handrickkim/LLMfinal/releases/download/v1-submission/'
+SUMS = HERE / 'RELEASE_SHA256SUMS.txt'            # SHA-256 of every Release asset, committed in git (tamper anchor)
+OPENSSL_DEC = ['openssl', 'enc', '-d', '-aes-256-cbc', '-pbkdf2', '-iter', '600000', '-md', 'sha256', '-pass', 'stdin']
 # research files the runner needs from the private research tree (path relative to tennis-commentary/)
 NEED = {'B/data/train.jsonl': 'train_B_6442', 'protocol/val_B.jsonl': 'val_B_680', 'protocol/sealed/test_B_labels.jsonl': 'test_B_380'}
 IDS_SHA = {'protocol/test_B_ids.jsonl': 'c97aba245fd48d3899622a6453cfd76fe3ce0973fe3e96c569702b20f5ba6a46'}
@@ -52,6 +59,54 @@ def say(ok, msg):
 
 
 # ---------------------------------------------------------------- restore
+_PW = None
+
+
+def password(a):
+    global _PW
+    if _PW is None:
+        _PW = Path(a.password_file).read_text(encoding='utf-8').strip() if a.password_file else getpass.getpass('decryption password: ')
+    return _PW
+
+
+def stream_part(p, out, a):
+    """Write part p (or p.enc decrypted) to out; return SHA-256 of the plaintext."""
+    h = hashlib.sha256()
+    if p.exists():
+        src = open(p, 'rb'); proc = None
+    else:
+        proc = subprocess.Popen(OPENSSL_DEC + ['-in', str(p) + '.enc'], stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+        proc.stdin.write((password(a) + '\n').encode()); proc.stdin.close(); src = proc.stdout
+    for b in iter(lambda: src.read(1 << 22), b''):
+        h.update(b); out.write(b)
+    src.close()
+    if proc and proc.wait() != 0:
+        return 'decrypt-failed (wrong password or damaged file)'
+    return h.hexdigest()
+
+
+def cmd_fetch(a):
+    dl = Path(a.release); dl.mkdir(parents=True, exist_ok=True)
+    rows = [l.split(None, 1) for l in SUMS.read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('#')]
+    groups = a.groups.split(',') if a.groups else None
+    want = [(h, n.strip()) for h, n in rows if groups is None or any(n.startswith(g + '.') for g in groups) or not n.split('.')[0] in GROUPS]
+    ok = True
+    for i, (h, n) in enumerate(want, 1):
+        p = dl / n
+        if p.exists() and sha_file(p) == h:
+            say(True, f'[{i}/{len(want)}] {n} already present'); continue
+        for t in range(1, 4):
+            try:
+                with urllib.request.urlopen(RELEASE_URL + urllib.request.quote(n), timeout=120) as r, open(str(p) + '.tmp', 'wb') as f:
+                    shutil.copyfileobj(r, f, 1 << 22)
+                os.replace(str(p) + '.tmp', p)
+                break
+            except OSError as e:
+                print(f'  retry {t}/3 {n}: {e}', flush=True); time.sleep(10 * t)
+        ok &= say(p.exists() and sha_file(p) == h, f'[{i}/{len(want)}] {n} SHA-256')
+    sys.exit(0 if ok else 1)
+
+
 def cmd_restore(a):
     dl, data = Path(a.release), Path(a.data)
     data.mkdir(parents=True, exist_ok=True)
@@ -62,13 +117,22 @@ def cmd_restore(a):
             ok &= say(False, f'{g}: {g}.PARTS.sha256 missing in {dl} (download the release assets of this group first)')
             continue
         parts = [l.split() for l in (dl / f'{g}.PARTS.sha256').read_text().splitlines() if l.strip()]
-        bad = [n for h, n in parts if not (gd / n).exists() or sha_file(gd / n) != h]
-        if not say(not bad, f'{g}: {len(parts)} parts SHA-256' + (f' bad={bad}' if bad else '')):
+        miss = [n for _, n in parts if not (gd / n).exists() and not (gd / f'{n}.enc').exists()]
+        if not say(not miss, f'{g}: {len(parts)} parts present' + (f' missing={miss}' if miss else '')):
             ok = False
             continue
-        cat = subprocess.Popen(['cat'] + [str(gd / n) for _, n in parts], stdout=subprocess.PIPE)
-        subprocess.run(['tar', '-xf', '-', '-C', str(data), '--no-same-owner'], stdin=cat.stdout, check=True)
-        cat.wait()
+        tar = subprocess.Popen(['tar', '-xf', '-', '-C', str(data), '--no-same-owner'], stdin=subprocess.PIPE)
+        bad = []
+        for h, n in parts:                            # stream: (decrypt) -> hash -> tar; no decrypted copy on disk
+            got = stream_part(gd / n, tar.stdin, a)
+            if got != h:
+                bad.append(n)
+                break
+        tar.stdin.close()
+        tar_rc = tar.wait()
+        if not say(not bad and tar_rc == 0, f'{g}: {len(parts)} plaintext parts SHA-256 = {g}.PARTS.sha256' + (f' bad={bad}' if bad else '') + ('' if tar_rc == 0 else f' tar rc={tar_rc}')):
+            ok = False
+            continue
         mem = dl / (f'{g}.MEMBERS.sha256' if g != 'research_tree' else 'research_tree.FILES.tsv')
         if g == 'research_tree':
             rows = [l.split('\t') for l in mem.read_text(encoding='utf-8').splitlines()[1:] if l.strip()]
@@ -77,6 +141,12 @@ def cmd_restore(a):
             rows = [l.split(None, 1) for l in mem.read_text(encoding='utf-8').splitlines() if l.strip()]
             badm = [n for h, n in rows if sha_file(data / n) != h]
         ok &= say(not badm, f'{g}: {len(rows)} member files SHA-256' + (f' bad={badm[:3]}' if badm else ''))
+    if (dl / 'presentation_original.pptx.enc').exists() and (dl / 'presentation_original.sha256').exists():
+        want = (dl / 'presentation_original.sha256').read_text().split()[0]
+        out = data / 'presentation_original'; out.mkdir(exist_ok=True)
+        with open(out / '테니스_AI해설.pptx', 'wb') as f:
+            got = stream_part(dl / 'presentation_original.pptx', f, a)
+        ok &= say(got == want, f'original presentation (39 slides) SHA-256 -> {out}/테니스_AI해설.pptx')
     sys.exit(0 if ok else 1)
 
 
@@ -157,9 +227,10 @@ def cmd_setup(a):
     for d in (A / 'pool/data/clips', Q / 'data/clips'):
         if not d.exists():
             d.symlink_to(data / 'clips')
-    if a.adapters == 'released':
+    if a.adapters != 'none':                          # r1-only: keep the r1 baseline, train B_s42 yourself
         AD = data / 'adapters'
-        for link, s in ((A / 'B/runs/B_s42', AD / AREL / 'B/runs/B_s42'), (Q / 'runs/r1', AD / Q1REL / 'runs/r1')):
+        pairs = ((A / 'B/runs/B_s42', AD / AREL / 'B/runs/B_s42'), (Q / 'runs/r1', AD / Q1REL / 'runs/r1'))
+        for link, s in pairs[1:] if a.adapters == 'r1-only' else pairs:
             (link / 'adapters').mkdir(parents=True, exist_ok=True)
             for ck in ('epoch1', 'epoch2'):
                 if (s / 'adapters' / ck).exists():
@@ -236,18 +307,18 @@ def cmd_train(a):
 def cmd_infer_test(a):
     A = Path(a.work).resolve() / 'experiments/addl-research-20261201'
     gpu(a, [sys.executable, '-I', '-B', str(A / 'scripts/pre_test/run_testB_final.py'), '--dry-run' if a.dry_run else '--run',
-            '--systems', 'B_s42/epoch2,r1/epoch2'], A)
+            '--systems', a.systems], A)
     if a.dry_run:
-        subprocess.run([sys.executable, '-I', '-B', str(A / 'scripts/pre_test/run_testB_final.py'), '--dry-run', '--systems', 'B_s42/epoch2,r1/epoch2'], cwd=A)
+        subprocess.run([sys.executable, '-I', '-B', str(A / 'scripts/pre_test/run_testB_final.py'), '--dry-run', '--systems', a.systems], cwd=A)
 
 
 def cmd_infer_valb(a):
     A = Path(a.work).resolve() / 'experiments/addl-research-20261201'
     runs = A / 'valB/runs'; runs.mkdir(parents=True, exist_ok=True)
     for t, s in (('B_s42', A / 'B/runs/B_s42'), ('r1', A.parent / 'tennisvl-qlora-20261128/runs/r1')):
-        if not (runs / t).exists():
+        if t in a.systems and not (runs / t).exists():
             (runs / t).symlink_to(s)
-    gpu(a, [sys.executable, '-I', '-B', str(A / 'scripts/run_scale.py'), '--exp', 'valB', 'eval', '--systems', 'B_s42/epoch2,r1/epoch2', '--expect', '680'], A)
+    gpu(a, [sys.executable, '-I', '-B', str(A / 'scripts/run_scale.py'), '--exp', 'valB', 'eval', '--systems', a.systems, '--expect', '680'], A)
 
 
 # ---------------------------------------------------------------- evaluate / commentary (CPU)
@@ -306,13 +377,16 @@ def cmd_serve_config(a):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest='cmd', required=True)
-    p = sp.add_parser('restore'); p.add_argument('--release', required=True); p.add_argument('--data', required=True); p.add_argument('--groups', default=','.join(GROUPS)); p.set_defaults(f=cmd_restore)
+    p = sp.add_parser('fetch'); p.add_argument('--release', required=True); p.add_argument('--groups', help='only these data groups (default: all assets)'); p.set_defaults(f=cmd_fetch)
+    p = sp.add_parser('restore'); p.add_argument('--release', required=True); p.add_argument('--data', required=True); p.add_argument('--groups', default=','.join(GROUPS))
+    p.add_argument('--password-file', help='file holding the decryption password (else asked interactively)'); p.set_defaults(f=cmd_restore)
     p = sp.add_parser('verify-data'); p.add_argument('--data', required=True); p.add_argument('--release'); p.set_defaults(f=cmd_verify_data)
-    p = sp.add_parser('setup'); p.add_argument('--data', required=True); p.add_argument('--work', required=True); p.add_argument('--adapters', choices=['released', 'none'], default='released'); p.set_defaults(f=cmd_setup)
+    p = sp.add_parser('setup'); p.add_argument('--data', required=True); p.add_argument('--work', required=True); p.add_argument('--adapters', choices=['released', 'r1-only', 'none'], default='released'); p.set_defaults(f=cmd_setup)
     p = sp.add_parser('frames'); p.add_argument('--work', required=True); p.add_argument('--split', default='train,val,test'); p.add_argument('--limit', type=int, default=0)
     p.add_argument('--workers', type=int, default=4); p.add_argument('--compare'); p.set_defaults(f=cmd_frames)
     for n, f in (('train', cmd_train), ('infer-test', cmd_infer_test), ('infer-valB', cmd_infer_valb)):
-        p = sp.add_parser(n); p.add_argument('--work', required=True); p.add_argument('--dry-run', action='store_true'); p.set_defaults(f=f)
+        p = sp.add_parser(n); p.add_argument('--work', required=True); p.add_argument('--dry-run', action='store_true')
+        p.add_argument('--systems', default='B_s42/epoch2,r1/epoch2', help='e.g. B_s42/epoch2 alone (no r1 needed)'); p.set_defaults(f=f)
     p = sp.add_parser('evaluate'); p.add_argument('--pred', action='append', required=True); p.set_defaults(f=cmd_evaluate)
     p = sp.add_parser('commentary'); p.add_argument('--pred', required=True); p.add_argument('--n', type=int, default=5); p.set_defaults(f=cmd_commentary)
     p = sp.add_parser('serve-config'); p.add_argument('--work', required=True); p.add_argument('--out', required=True); p.add_argument('--mock', action='store_true'); p.set_defaults(f=cmd_serve_config)

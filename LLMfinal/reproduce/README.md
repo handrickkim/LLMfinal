@@ -15,18 +15,17 @@
 | 항목 | 받는 곳 | 비고 |
 |---|---|---|
 | 코드, 라벨, 실행 기록, 예측 결과 | 이 저장소 | 공개 |
-| 모든 실험의 텍스트 기록·frame manifest | 공개 Release [`v1-submission`](https://github.com/handrickkim/LLMfinal/releases/tag/v1-submission) | 로그인 없이 받음 |
-| 영상 클립 23,036개, 어댑터 62개, 기타 영상, 전체 연구 기록 | 별도 제출 자료(교수님께 따로 전달) | 방송 영상 재배포 권리 미확인. SHA-256은 공개 Release의 `SEPARATE_PACKAGE_MANIFEST.tar` |
+| 모든 실험의 텍스트 기록·frame manifest | Release [`v1-submission`](https://github.com/handrickkim/LLMfinal/releases/tag/v1-submission) | 로그인 없이 받음, 평문 |
+| 영상 클립 23,036개, 어댑터 62개, 기타 영상, 전체 연구 기록, 발표 원본 | 같은 Release (`*.enc`) | 로그인 없이 받음, **암호화**. 비밀번호는 제출자가 따로 전달. 자세히: [docs/DATA_ACCESS.md](../docs/DATA_ACCESS.md) |
 | 기반 모델 `Qwen/Qwen3-VL-4B-Instruct` | Hugging Face, revision `ebb281ec70b05090aa6165b016eac8ec08e71b17` | 가중치는 중복 저장하지 않음 |
 
 - Release 자산은 그룹별로 2 GiB 미만 조각으로 나뉘어 있습니다.
 - 그룹마다 `<group>.PARTS.sha256`(조각 해시)과 `<group>.MEMBERS.sha256`(파일별 해시)이 있습니다. 연구 기록 그룹은 `research_tree.FILES.tsv`를 씁니다.
-- 모든 자산은 한 폴더(`DL`)에 그대로 받으면 됩니다.
+- 암호화된 조각은 `<group>.tar.partNNN.enc`입니다. 복호화한 평문 SHA-256이 `<group>.PARTS.sha256`과 같아야 합니다.
+- `repro.py fetch`가 모든 자산을 한 폴더(`DL`)에 받습니다. 받은 자산은 Git의 [`RELEASE_SHA256SUMS.txt`](RELEASE_SHA256SUMS.txt)와 비교합니다.
 
 ```bash
-# 공개 Release (로그인 불필요)
-curl -LO https://github.com/handrickkim/LLMfinal/releases/download/v1-submission/SHA256SUMS.txt && curl -LO https://github.com/handrickkim/LLMfinal/releases/download/v1-submission/SEPARATE_PACKAGE_MANIFEST.tar && sha256sum -c SHA256SUMS.txt --ignore-missing
-# 별도 제출 자료 49개 파일은 한 폴더(DL)에 둔다
+bash reproduce/get_all_data.sh DL DATA [PASSWORD_FILE]   # fetch → restore → verify-data 를 한 번에
 ```
 
 ## 1. 환경 설치
@@ -46,14 +45,15 @@ python -c "import os; from huggingface_hub import snapshot_download; snapshot_do
 ## 2. 데이터·모델 확보와 무결성 검사 (CPU)
 
 ```bash
-python reproduce/repro.py restore --release DL --data DATA      # 조각 SHA-256 → 결합·해제 → 파일별 SHA-256
+python reproduce/repro.py fetch   --release DL                  # Release 자산 전부(로그인 불필요) + 자산별 SHA-256
+python reproduce/repro.py restore --release DL --data DATA      # 복호화(비밀번호 질문) → 평문 조각 SHA-256 → 해제 → 파일별 SHA-256, 발표 원본 복호화
 python reproduce/repro.py verify-data --data DATA --release DL  # 클립 해시, 라벨 허용값, 분할 간 중복 0, 연구 JSONL 해시
 ```
 
 ## 3. 작업 폴더 구성과 프레임 전처리 (CPU)
 
 ```bash
-python reproduce/repro.py setup  --data DATA --work WORK --adapters released   # 학습부터 다시 하려면 --adapters none
+python reproduce/repro.py setup  --data DATA --work WORK --adapters released   # 학습부터: --adapters r1-only(비교 기준 r1만) 또는 none
 python reproduce/repro.py frames --work WORK --compare DATA --workers 8          # 연구 규칙(variable16, 긴 변 640)으로 추출
 ```
 
@@ -71,7 +71,7 @@ python reproduce/repro.py frames --work WORK --compare DATA --workers 8         
 | 경로 | 명령 | 장비 |
 |---|---|---|
 | A. 저장된 최종 어댑터로 바로 추론 | `setup --adapters released` → `frames` → `infer-test` / `infer-valB` | GPU 12 GB |
-| B. 처음부터 다시 학습 | `setup --adapters none` → `frames` → `train` → `infer-test` | GPU 12 GB, 약 6.6시간 |
+| B. 처음부터 다시 학습 | `setup --adapters r1-only` → `frames` → `train` → `infer-test` (r1 없이 B만: `setup --adapters none`, `infer-test --systems B_s42/epoch2`) | GPU 12 GB, 약 6.6시간 |
 
 ```bash
 python reproduce/repro.py train      --work WORK      # run_scale.py --exp B train --tag B_s42 --epochs 2 --seed 42 --save-steps 1558

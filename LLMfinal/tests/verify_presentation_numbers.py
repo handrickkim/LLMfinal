@@ -70,4 +70,37 @@ check('recomputed', 'TC accuracy (C1 input)', f"{sum(r['gold'] == r.get('pred') 
 check('recomputed', 'TC Macro-F1 (C1 input)', round(sum(f) / len(f), 3), 0.533)
 job = json.loads((A / 'presentation_final_1205/FINAL_PRESENTATION_PACKAGE_1205/12_web_service/verify_343MB/job_5a6266c0e1e3/job.json').read_text())
 check('record', 'large video (343 MB upload) segments analysed', f"{job['summary']['analyzed']}/{job['progress']['total']} failed {job['summary']['failed']}", '51/51 failed 0')
+
+# charts: every number stored in the 4 native charts of the presented deck (slides 13, 15, 16, 23)
+import zipfile
+from collections import Counter
+Z = zipfile.ZipFile(R / 'presentation/테니스_AI해설_발표본_공개용.pptx')
+charts = {}
+for c in range(1, 5):
+    x = Z.read(f'ppt/charts/chart{c}.xml').decode()
+    for s in re.findall(r'<c:ser>(.*?)</c:ser>', x, re.S):
+        nm = re.search(r'<c:tx>.*?<c:v>([^<]*)</c:v>', s, re.S).group(1)
+        charts[(c, nm)] = [float(v) for v in re.findall(r'<c:pt idx="\d+"><c:v>([^<]*)</c:v>', re.search(r'<c:val>(.*?)</c:val>', s, re.S).group(1))]
+acc = lambda rows, k: sum(r['pred'].get(k) == r['gold'][k] for r in rows) / len(rows)
+all5 = lambda rows: sum(all(r['pred'].get(k) == r['gold'][k] for k in K) for r in rows) / len(rows)
+r4 = lambda v: [round(x, 4) for x in v]
+V = A / 'valB/results/eval'
+check('recomputed+record', 'chart slide13 val-B Macro-F1 A/B_s42/B_s43/D_s42 (A = record)',
+      charts[(1, 'Val-B 득점자 Macro-F1')], [round(float(v5['A_s42_e2']['winner_macro_f1']), 3)] + [mf1(rd(V / f'tvl_val__{s}.jsonl')) for s in ('B_s42-epoch2', 'B_s43-epoch2', 'D_s42-epoch1')])
+VG = [r['target'] for r in D['val_B_680']]; F2 = ('server', 'point_winner', 'shot_count', 'last_shot', 'end_phase')
+check('recomputed', 'chart slide15 majority-class baseline', charts[(2, '다수 클래스 기준선')], r4([Counter(g[k] for g in VG).most_common(1)[0][1] / len(VG) for k in F2]))
+check('record', 'chart slide15 zero-shot Qwen3-VL-4B', charts[(2, '원본 Qwen3-VL-4B')], r4([float(v5['base'][k]) for k in ('server_acc', 'winner_acc', 'shot_exact', 'last_shot_acc', 'end_phase_acc')]))
+check('recomputed', 'chart slide15 final B_s42_e2', charts[(2, '최종 B_s42_e2')], r4([acc(vb, k) for k in F2]))
+with tempfile.TemporaryDirectory() as t:
+    out = Path(t) / 'p.json'
+    subprocess.run([sys.executable, '-I', '-B', str(A / 'scripts/pre_test/commentary_policy_eval.py'), str(E / 'tvl_test__r1-epoch2.jsonl'), str(out)], check=True, capture_output=True)
+    m = re.search(r'"P0[^"]*"\s*:\s*\{[^{}]*?"해설 사실 정확도"\s*:\s*([0-9.]+)', json.dumps(json.loads(out.read_text()), ensure_ascii=False))
+    p0r1 = float(m.group(1)) if m else None
+for nm, rows, p in (('기준 r1_e2', r1, p0r1), ('최종 B_s42_e2', B, float(p0.group(1)))):
+    check('recomputed', f'chart slide16 test-B {nm} (winner/server/shots/last/all-5/commentary)', charts[(3, nm)],
+          r4([acc(rows, 'point_winner'), acc(rows, 'server'), acc(rows, 'shot_count'), acc(rows, 'last_shot'), all5(rows), p]))
+RM = json.loads((A / 'service_1204/results/real_match_correct_flags.json').read_text())['sets']
+for key, nm in (('ZA', 'ZA 1세트 · 개발 (n=30)'), ('AF', 'AF 3세트 · 외부 보조 (n=119)')):
+    vals = [[r[k] for r in RM[key] if r[k] is not None] for k in ('server_ok', 'point_winner_ok', 'end_phase_ok')]
+    check('recomputed', f'chart slide23 real match {key} (server/winner/end phase)', charts[(4, nm)], r4([sum(v) / len(v) for v in vals]))
 print('ALL PASS' if ok else 'SOME FAILED'); sys.exit(0 if ok else 1)

@@ -1,0 +1,1056 @@
+{
+"note": "Derived from eval_za.json / eval_af.json (kept in the separate package). Only per-point correctness flags; no commentary text. Used by tests/verify_presentation_numbers.py for the slide-23 chart.",
+"sources": {
+"eval_za.json": "b6afa35c3cbfd2bc626b7fb36e846a4408f33938f7e36b02a70fb17024d7f38c",
+"eval_af.json": "13ad15db66bb258a0851985aa43dd1bbeb6476ebf4c880137eddfa28421567bc"
+},
+"sets": {
+"ZA": [
+{
+"set": "set_01",
+"point_id": "P033",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": false
+},
+{
+"set": "set_01",
+"point_id": "P032",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P031",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P030",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P029",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P028",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": false
+},
+{
+"set": "set_01",
+"point_id": "P027",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": null
+},
+{
+"set": "set_01",
+"point_id": "P026",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P025",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P024",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P023",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": false
+},
+{
+"set": "set_01",
+"point_id": "P022",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P021",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P020",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P019",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": false
+},
+{
+"set": "set_01",
+"point_id": "P018",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": false
+},
+{
+"set": "set_01",
+"point_id": "P017",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": false
+},
+{
+"set": "set_01",
+"point_id": "P016",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P015",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P014",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P013",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P011",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P010",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P009",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P008",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P007",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P006",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P005",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "set_01",
+"point_id": "P004",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": false
+},
+{
+"set": "set_01",
+"point_id": "P003",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+}
+],
+"AF": [
+{
+"set": "S1",
+"point_id": "P050",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P049",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P048",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P047",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P046",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P045",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P044",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P043",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P042",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P041",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P040",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P039",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P038",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P037",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P036",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P035",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P033",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P032",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P031",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P030",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P029",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": false
+},
+{
+"set": "S1",
+"point_id": "P028",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P027",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P026",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P024",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": false
+},
+{
+"set": "S1",
+"point_id": "P023",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P022",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P021",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P020",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P019",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P018",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P017",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P016",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": false
+},
+{
+"set": "S1",
+"point_id": "P015",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P013",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P012",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P011",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P010",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P009",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P008",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P006",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": false
+},
+{
+"set": "S1",
+"point_id": "P005",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": false
+},
+{
+"set": "S1",
+"point_id": "P004",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P003",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P002",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P034",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S1",
+"point_id": "P001",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P046",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P045",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P044",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P043",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P042",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": false
+},
+{
+"set": "S2",
+"point_id": "P041",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P040",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P039",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P038",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P037",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P036",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P035",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P034",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P033",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P032",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P030",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P028",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P027",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": false
+},
+{
+"set": "S2",
+"point_id": "P026",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P025",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P024",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": false
+},
+{
+"set": "S2",
+"point_id": "P023",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P022",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P021",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": false
+},
+{
+"set": "S2",
+"point_id": "P020",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P019",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P018",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P017",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P016",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P015",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P014",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P013",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P012",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P011",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P010",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P009",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P008",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P007",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P006",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P005",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P004",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P003",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": false
+},
+{
+"set": "S2",
+"point_id": "P002",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S2",
+"point_id": "P001",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P028",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P027",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P026",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P025",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": false
+},
+{
+"set": "S3",
+"point_id": "P024",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P022",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P021",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P020",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P019",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P018",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P017",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P016",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P015",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P014",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P013",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P012",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": false
+},
+{
+"set": "S3",
+"point_id": "P011",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P010",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P009",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P008",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": false
+},
+{
+"set": "S3",
+"point_id": "P007",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P006",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P005",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P004",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P003",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P002",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P001",
+"server_ok": true,
+"point_winner_ok": false,
+"end_phase_ok": true
+},
+{
+"set": "S3",
+"point_id": "P023",
+"server_ok": true,
+"point_winner_ok": true,
+"end_phase_ok": true
+}
+]
+}
+}

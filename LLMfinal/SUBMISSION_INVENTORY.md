@@ -162,9 +162,12 @@
 
 ## 최종 제출 구성 (2026-12-15 갱신)
 
-위 항목 4–7, 13의 "비공개"는 아래처럼 바뀌었습니다. 영상, 어댑터, 원문 주석은 공개 저장소와 분리된 **별도 제출 자료**로 모두 묶었고, 공개 가능한 기록은 공개 Release에 올렸습니다.
+위 항목 4–7, 13의 "비공개"는 아래처럼 바뀌었습니다.
+- 영상, 어댑터, 원문 주석, 발표 원본은 조각마다 **암호화해 같은 Release `v1-submission`에** 올렸습니다. 비밀번호는 교수님께 따로 전달합니다.
+- 공개 가능한 기록은 평문으로 올렸습니다.
+- 받는 방법은 [docs/DATA_ACCESS.md](docs/DATA_ACCESS.md)에 있습니다.
 
-### 별도 제출 자료 (교수님께 따로 전달, 공개 재배포 불가)
+### 암호화 자료 (Release `*.enc`, 평문 공개 재배포 불가)
 
 | 그룹 | 파일 수 | 크기 | 조각 |
 |---|---|---|---|
@@ -172,12 +175,12 @@
 | `clips_extra`: 그 밖의 실험에서 쓴 TennisVL 클립 | 15,534 | 27,267,967,014 B | 14 |
 | `adapters`: 서버에 보존된 LoRA 어댑터 62개 폴더 | 186 | 8,196,514,445 B | 5 |
 | `media_other`: 자체 제작·ZA·AF·서비스 시연·대용량 평가 영상(해시 기준 중복 제거, 원래 경로 337곳) | 240 | 2,926,712,289 B | 2 |
-| `research_tree`: 영상·프레임·어댑터를 뺀 연구 서버 기록 전체 | 12,110 | 약 3.9 GB | 2 |
+| `research_tree`: 영상·프레임·어댑터를 뺀 연구 서버 기록 전체(서버 IP·개인 경로 2건 가림) | 12,110 | 약 3.9 GB | 2 |
 | `presentation_original`: 실제 발표본 39장 | 1 | 5,706,978 B | — |
 
 - 모든 조각은 2 GiB 미만입니다(최대 1.86 GiB).
 - 조각별·파일별 SHA-256을 기록했습니다.
-- 조각 목록 해시는 공개 Release의 `SEPARATE_PACKAGE_MANIFEST.tar`에도 있습니다.
+- 조각·파일 해시 목록은 Release에 평문으로 있고, 암호문 해시는 Git의 `reproduce/RELEASE_SHA256SUMS.txt`에 있습니다.
 - 빠진 것:
   - 프레임 PNG(약 69 GB): 영상에서 재생성
   - 기반 모델 가중치: Hugging Face 고정 revision
@@ -191,5 +194,6 @@
 | `LLMfinal_public_records.tar.part000` | 텍스트 연구 기록 4,339파일(0.56 GB). 원문 해설 필드를 뺀 JSON/JSONL 611개 포함 |
 | `LLMfinal_public_records.FILES.tsv` | 파일별 SHA-256과 처리 방식 |
 | `LLMfinal_public_records.KEPT_IN_SEPARATE_PACKAGE.tsv` | 공개본에서 뺀 텍스트 파일과 이유. 원시 주석, Codex 대화 이력, 원문 해설 언급 문서 |
-| `SEPARATE_PACKAGE_MANIFEST.tar` | 별도 제출 자료의 해시 목록과 안내 |
+| `<group>.tar.partNNN.enc`, `presentation_original.pptx.enc` | 위 암호화 자료(AES-256-CBC, PBKDF2-SHA256 600,000회) |
+| `<group>.PARTS.sha256`, `<group>.MEMBERS.sha256`, `<group>.SUMMARY.json`, `research_tree.FILES.tsv`, `media_other_LOCATIONS.tsv`, `RELEASE_MANIFEST.json`, `presentation_original.sha256` | 평문 조각·파일 해시와 구성 |
 | `SHA256SUMS.txt` | 자산 해시 |
