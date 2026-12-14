@@ -40,7 +40,7 @@ bash reproduce/get_all_data.sh DL DATA            # 비밀번호를 한 번 묻�
 필요한 것과 걸리는 시간:
 - 필요한 도구: `python3`, `openssl`(1.1.1 이상), `tar`. Linux, macOS, Windows의 WSL·Git Bash에서 쓸 수 있습니다.
 - 디스크: 내려받기 약 56 GB와 복원 약 56 GB.
-- 서버 시험 기준 복원에 약 30–60분이 걸렸습니다. 내려받는 시간은 회선에 따라 다릅니다.
+- 서버에서 이 스크립트 전체를 실행해 보니 약 45분이 걸렸습니다(2026-12-15, 내려받기 약 31 MB/s, 동시 4개). 모든 검사를 통과했습니다. 내려받는 시간은 회선에 따라 다릅니다.
 
 일부만 받으려면 그룹을 지정합니다. 예: `python3 reproduce/repro.py fetch --release DL --groups clips_final,adapters` 다음 `python3 reproduce/repro.py restore --release DL --data DATA --groups clips_final,adapters`.
 

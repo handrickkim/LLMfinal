@@ -171,6 +171,8 @@ bash tests/run_cpu_checks.sh                 # 해설 생성기 전수 검사 �
 | 재생성한 rallies → `dataset/rebuild_full_jsonl.py` | 학습·val-B·test-B JSONL 3개 SHA-256 일치 |
 | 연구 원래 선정 경로 재실행(`build_eval_sets.py`, `plan_B.py`) | val-B·test-B ID, 라벨, B 학습 목록 바이트 단위 일치 |
 | `repro.py evaluate`, `commentary`(저장된 예측) | 0.713 / 0.7263 / 0.3026, McNemar 48:28 p = 0.0286, 해설 문장 생성 |
+| **교수님 절차 그대로 전체 시험**(2026-12-15 05:57–06:42 KST): 로그인 없이 `git clone` → `bash reproduce/get_all_data.sh DL DATA pw` | Release 자산 51/51 내려받아 Git의 SHA 목록과 일치 → 복호화 후 평문 조각 30/30, 파일별 35,572/35,572, 발표 원본(39장) SHA-256 일치 → `verify-data` 전부 PASS. FAIL 0, 약 45분(내려받기 약 31 MB/s) |
+| 원격 Release 상태 | 자산 52개, 56,061,449,478 B, 최대 1,992,294,432 B. GitHub가 계산한 자산별 SHA-256 digest 52/52가 로컬과 일치 |
 | 암호화 자료 복호화·복원 시험(서버, `repro.py restore --password-file`) | 암호화 31개 파일 → 5개 그룹 평문 조각 SHA-256 30/30, 파일별 SHA-256 35,572/35,572 일치, 발표 원본 SHA-256 일치(39장). `verify-data` 18/18 PASS |
 | 암호화 직후 검사 | 31개 파일 모두 다시 복호화해 원본 SHA-256과 일치(불일치 0). 최대 자산 1,992,294,432 B(2 GiB 미만) |
 | 틀린 비밀번호 | 복호화 실패로 FAIL 처리, 잘못된 데이터를 정상으로 통과시키지 않음 |
