@@ -1,0 +1,8 @@
+{
+ "type": "linear warmup + cosine to 0 (transformers get_cosine_schedule_with_warmup \uc2dd)",
+ "peak_lr": 0.0001,
+ "warmup_updates": 47,
+ "total_updates": 1558,
+ "warmup_ratio": 0.03,
+ "note": "config.json \uc758 learning_rate \ub294 r1 \uace0\uc815 \ud45c\uae30(\ucd5c\ub300\uac12)"
+}

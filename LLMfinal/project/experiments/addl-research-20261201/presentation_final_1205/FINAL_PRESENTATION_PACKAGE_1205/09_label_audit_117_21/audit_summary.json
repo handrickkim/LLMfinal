@@ -1,0 +1,949 @@
+{
+ "sheet_sha256": "3e97d713d1cd5a351ce1f2e042194384469e8e443df4042d58f39446b2b142fa",
+ "n_rows": 117,
+ "filled": {
+  "seen_technique": 117,
+  "label_agree": 0,
+  "corrected_technique": 0,
+  "hit_time_ok": 0,
+  "hitter_ok": 0,
+  "strip_X": 117,
+  "strip_Y": 117,
+  "strip_Z": 116,
+  "memo": 7,
+  "saved_at": 117
+ },
+ "items_match_audit": true,
+ "missing_cells": [
+  {
+   "item": "T070",
+   "field": "strip_Z"
+  }
+ ],
+ "step2_complete": 0,
+ "review_window": [
+  "2026-12-05 06:15:13",
+  "2026-12-05 07:02:18"
+ ],
+ "seen_unjudgeable": 0,
+ "blind_agreement_overall": {
+  "agree": 96,
+  "n": 117,
+  "rate": 0.821,
+  "wilson95": [
+   0.741,
+   0.88
+  ]
+ },
+ "per_technique": {
+  "서브": {
+   "n_meta": 10,
+   "agree": 10,
+   "label_precision_proxy": 1.0,
+   "wilson95": [
+    0.722,
+    1.0
+   ],
+   "n_seen": 10,
+   "seen_also_meta": 10,
+   "passes_0_8_point": true,
+   "unjudgeable": 0
+  },
+  "그라운드": {
+   "n_meta": 7,
+   "agree": 7,
+   "label_precision_proxy": 1.0,
+   "wilson95": [
+    0.646,
+    1.0
+   ],
+   "n_seen": 15,
+   "seen_also_meta": 7,
+   "passes_0_8_point": true,
+   "unjudgeable": 0
+  },
+  "슬라이스": {
+   "n_meta": 20,
+   "agree": 14,
+   "label_precision_proxy": 0.7,
+   "wilson95": [
+    0.481,
+    0.855
+   ],
+   "n_seen": 22,
+   "seen_also_meta": 14,
+   "passes_0_8_point": false,
+   "unjudgeable": 0
+  },
+  "발리": {
+   "n_meta": 20,
+   "agree": 18,
+   "label_precision_proxy": 0.9,
+   "wilson95": [
+    0.699,
+    0.972
+   ],
+   "n_seen": 19,
+   "seen_also_meta": 18,
+   "passes_0_8_point": true,
+   "unjudgeable": 0
+  },
+  "스매시": {
+   "n_meta": 20,
+   "agree": 20,
+   "label_precision_proxy": 1.0,
+   "wilson95": [
+    0.839,
+    1.0
+   ],
+   "n_seen": 22,
+   "seen_also_meta": 20,
+   "passes_0_8_point": true,
+   "unjudgeable": 0
+  },
+  "드롭샷": {
+   "n_meta": 20,
+   "agree": 17,
+   "label_precision_proxy": 0.85,
+   "wilson95": [
+    0.64,
+    0.948
+   ],
+   "n_seen": 19,
+   "seen_also_meta": 17,
+   "passes_0_8_point": true,
+   "unjudgeable": 0
+  },
+  "로브": {
+   "n_meta": 20,
+   "agree": 10,
+   "label_precision_proxy": 0.5,
+   "wilson95": [
+    0.299,
+    0.701
+   ],
+   "n_seen": 10,
+   "seen_also_meta": 10,
+   "passes_0_8_point": false,
+   "unjudgeable": 0
+  }
+ },
+ "confusion_meta_x_seen": {
+  "서브": {
+   "서브": 10,
+   "그라운드": 0,
+   "슬라이스": 0,
+   "발리": 0,
+   "스매시": 0,
+   "드롭샷": 0,
+   "로브": 0,
+   "판단불가": 0
+  },
+  "그라운드": {
+   "서브": 0,
+   "그라운드": 7,
+   "슬라이스": 0,
+   "발리": 0,
+   "스매시": 0,
+   "드롭샷": 0,
+   "로브": 0,
+   "판단불가": 0
+  },
+  "슬라이스": {
+   "서브": 0,
+   "그라운드": 3,
+   "슬라이스": 14,
+   "발리": 1,
+   "스매시": 0,
+   "드롭샷": 2,
+   "로브": 0,
+   "판단불가": 0
+  },
+  "발리": {
+   "서브": 0,
+   "그라운드": 0,
+   "슬라이스": 0,
+   "발리": 18,
+   "스매시": 2,
+   "드롭샷": 0,
+   "로브": 0,
+   "판단불가": 0
+  },
+  "스매시": {
+   "서브": 0,
+   "그라운드": 0,
+   "슬라이스": 0,
+   "발리": 0,
+   "스매시": 20,
+   "드롭샷": 0,
+   "로브": 0,
+   "판단불가": 0
+  },
+  "드롭샷": {
+   "서브": 0,
+   "그라운드": 2,
+   "슬라이스": 1,
+   "발리": 0,
+   "스매시": 0,
+   "드롭샷": 17,
+   "로브": 0,
+   "판단불가": 0
+  },
+  "로브": {
+   "서브": 0,
+   "그라운드": 3,
+   "슬라이스": 7,
+   "발리": 0,
+   "스매시": 0,
+   "드롭샷": 0,
+   "로브": 10,
+   "판단불가": 0
+  }
+ },
+ "agreement_rare5": {
+  "agree": 79,
+  "n": 100
+ },
+ "agreement_by_side": {
+  "위쪽": {
+   "agree": 57,
+   "n": 66
+  },
+  "아래쪽": {
+   "agree": 39,
+   "n": 51
+  }
+ },
+ "hit_time": {
+  "맞음": 0,
+  "틀림": 0,
+  "판단불가": 0,
+  "빈칸": 117,
+  "rate_wrong": null
+ },
+ "hitter": {
+  "맞음": 0,
+  "틀림": 0,
+  "판단불가": 0,
+  "빈칸": 117,
+  "rate_wrong": null
+ },
+ "label_agree_field": {
+  "": 117
+ },
+ "strip_key_method_counts": {
+  "X": {
+   "B8": 35,
+   "C1": 38,
+   "A8": 44
+  },
+  "Y": {
+   "A8": 40,
+   "C1": 38,
+   "B8": 39
+  },
+  "Z": {
+   "C1": 41,
+   "B8": 43,
+   "A8": 33
+  }
+ },
+ "ident_overall": {
+  "A8": {
+   "n": 117,
+   "mean": 0.812,
+   "p2": 0.299,
+   "p1": 0.214,
+   "p0": 0.487
+  },
+  "C1": {
+   "n": 117,
+   "mean": 1.513,
+   "p2": 0.726,
+   "p1": 0.06,
+   "p0": 0.214
+  },
+  "B8": {
+   "n": 116,
+   "mean": 1.879,
+   "p2": 0.922,
+   "p1": 0.034,
+   "p0": 0.043
+  }
+ },
+ "ident_by_tech": {
+  "서브": {
+   "A8": {
+    "n": 10,
+    "mean": 2.0,
+    "p2": 1.0,
+    "p1": 0.0,
+    "p0": 0.0
+   },
+   "C1": {
+    "n": 10,
+    "mean": 2.0,
+    "p2": 1.0,
+    "p1": 0.0,
+    "p0": 0.0
+   },
+   "B8": {
+    "n": 10,
+    "mean": 2.0,
+    "p2": 1.0,
+    "p1": 0.0,
+    "p0": 0.0
+   }
+  },
+  "그라운드": {
+   "A8": {
+    "n": 7,
+    "mean": 0.857,
+    "p2": 0.286,
+    "p1": 0.286,
+    "p0": 0.429
+   },
+   "C1": {
+    "n": 7,
+    "mean": 2.0,
+    "p2": 1.0,
+    "p1": 0.0,
+    "p0": 0.0
+   },
+   "B8": {
+    "n": 7,
+    "mean": 2.0,
+    "p2": 1.0,
+    "p1": 0.0,
+    "p0": 0.0
+   }
+  },
+  "슬라이스": {
+   "A8": {
+    "n": 20,
+    "mean": 0.65,
+    "p2": 0.25,
+    "p1": 0.15,
+    "p0": 0.6
+   },
+   "C1": {
+    "n": 20,
+    "mean": 1.4,
+    "p2": 0.7,
+    "p1": 0.0,
+    "p0": 0.3
+   },
+   "B8": {
+    "n": 20,
+    "mean": 1.8,
+    "p2": 0.9,
+    "p1": 0.0,
+    "p0": 0.1
+   }
+  },
+  "발리": {
+   "A8": {
+    "n": 20,
+    "mean": 0.85,
+    "p2": 0.3,
+    "p1": 0.25,
+    "p0": 0.45
+   },
+   "C1": {
+    "n": 20,
+    "mean": 1.35,
+    "p2": 0.6,
+    "p1": 0.15,
+    "p0": 0.25
+   },
+   "B8": {
+    "n": 19,
+    "mean": 1.947,
+    "p2": 0.947,
+    "p1": 0.053,
+    "p0": 0.0
+   }
+  },
+  "스매시": {
+   "A8": {
+    "n": 20,
+    "mean": 0.6,
+    "p2": 0.1,
+    "p1": 0.4,
+    "p0": 0.5
+   },
+   "C1": {
+    "n": 20,
+    "mean": 1.85,
+    "p2": 0.9,
+    "p1": 0.05,
+    "p0": 0.05
+   },
+   "B8": {
+    "n": 20,
+    "mean": 1.9,
+    "p2": 0.95,
+    "p1": 0.0,
+    "p0": 0.05
+   }
+  },
+  "드롭샷": {
+   "A8": {
+    "n": 20,
+    "mean": 0.55,
+    "p2": 0.2,
+    "p1": 0.15,
+    "p0": 0.65
+   },
+   "C1": {
+    "n": 20,
+    "mean": 1.2,
+    "p2": 0.55,
+    "p1": 0.1,
+    "p0": 0.35
+   },
+   "B8": {
+    "n": 20,
+    "mean": 1.8,
+    "p2": 0.85,
+    "p1": 0.1,
+    "p0": 0.05
+   }
+  },
+  "로브": {
+   "A8": {
+    "n": 20,
+    "mean": 0.8,
+    "p2": 0.3,
+    "p1": 0.2,
+    "p0": 0.5
+   },
+   "C1": {
+    "n": 20,
+    "mean": 1.35,
+    "p2": 0.65,
+    "p1": 0.05,
+    "p0": 0.3
+   },
+   "B8": {
+    "n": 20,
+    "mean": 1.85,
+    "p2": 0.9,
+    "p1": 0.05,
+    "p0": 0.05
+   }
+  }
+ },
+ "ident_by_side": {
+  "위쪽": {
+   "A8": {
+    "n": 66,
+    "mean": 0.818,
+    "p2": 0.303,
+    "p1": 0.212,
+    "p0": 0.485
+   },
+   "C1": {
+    "n": 66,
+    "mean": 1.561,
+    "p2": 0.758,
+    "p1": 0.045,
+    "p0": 0.197
+   },
+   "B8": {
+    "n": 65,
+    "mean": 1.815,
+    "p2": 0.877,
+    "p1": 0.062,
+    "p0": 0.062
+   }
+  },
+  "아래쪽": {
+   "A8": {
+    "n": 51,
+    "mean": 0.804,
+    "p2": 0.294,
+    "p1": 0.216,
+    "p0": 0.49
+   },
+   "C1": {
+    "n": 51,
+    "mean": 1.451,
+    "p2": 0.686,
+    "p1": 0.078,
+    "p0": 0.235
+   },
+   "B8": {
+    "n": 51,
+    "mean": 1.961,
+    "p2": 0.98,
+    "p1": 0.0,
+    "p0": 0.02
+   }
+  }
+ },
+ "ident_by_capture": {
+  "A8": {
+   "True": {
+    "n": 33,
+    "mean": 1.273,
+    "p2": 0.545,
+    "p1": 0.182,
+    "p0": 0.273
+   },
+   "False": {
+    "n": 84,
+    "mean": 0.631,
+    "p2": 0.202,
+    "p1": 0.226,
+    "p0": 0.571
+   }
+  },
+  "C1": {
+   "True": {
+    "n": 93,
+    "mean": 1.839,
+    "p2": 0.892,
+    "p1": 0.054,
+    "p0": 0.054
+   },
+   "False": {
+    "n": 24,
+    "mean": 0.25,
+    "p2": 0.083,
+    "p1": 0.083,
+    "p0": 0.833
+   }
+  }
+ },
+ "ident_paired": {
+  "C1_vs_A8": {
+   "n": 117,
+   "C1_higher": 60,
+   "A8_higher": 9,
+   "tie": 48,
+   "sign_test_p": 0.0
+  },
+  "B8_vs_C1": {
+   "n": 116,
+   "B8_higher": 29,
+   "C1_higher": 5,
+   "tie": 82,
+   "sign_test_p": 0.0
+  },
+  "B8_vs_A8": {
+   "n": 116,
+   "B8_higher": 77,
+   "A8_higher": 4,
+   "tie": 35,
+   "sign_test_p": 0.0
+  }
+ },
+ "any_method_score2": 114,
+ "all_methods_score0": 0,
+ "effective_training_data": {
+  "서브": {
+   "train_last_shot_all": 1667,
+   "train_cap5_per_match": 579,
+   "planned_n": 150,
+   "eval_available_nonBtrain": 454,
+   "expected_correct_at_proxy": 150,
+   "expected_correct_at_wilson_low": 108
+  },
+  "그라운드": {
+   "train_last_shot_all": 9544,
+   "train_cap5_per_match": 596,
+   "planned_n": 150,
+   "eval_available_nonBtrain": 2482,
+   "expected_correct_at_proxy": 150,
+   "expected_correct_at_wilson_low": 97
+  },
+  "슬라이스": {
+   "train_last_shot_all": 1220,
+   "train_cap5_per_match": 539,
+   "planned_n": 150,
+   "eval_available_nonBtrain": 326,
+   "expected_correct_at_proxy": 105,
+   "expected_correct_at_wilson_low": 72
+  },
+  "발리": {
+   "train_last_shot_all": 691,
+   "train_cap5_per_match": 409,
+   "planned_n": 150,
+   "eval_available_nonBtrain": 220,
+   "expected_correct_at_proxy": 135,
+   "expected_correct_at_wilson_low": 105
+  },
+  "스매시": {
+   "train_last_shot_all": 151,
+   "train_cap5_per_match": 148,
+   "planned_n": 148,
+   "eval_available_nonBtrain": 58,
+   "expected_correct_at_proxy": 148,
+   "expected_correct_at_wilson_low": 124
+  },
+  "드롭샷": {
+   "train_last_shot_all": 194,
+   "train_cap5_per_match": 180,
+   "planned_n": 150,
+   "eval_available_nonBtrain": 55,
+   "expected_correct_at_proxy": 128,
+   "expected_correct_at_wilson_low": 96
+  },
+  "로브": {
+   "train_last_shot_all": 189,
+   "train_cap5_per_match": 183,
+   "planned_n": 150,
+   "eval_available_nonBtrain": 44,
+   "expected_correct_at_proxy": 75,
+   "expected_correct_at_wilson_low": 45
+  }
+ },
+ "memos": [
+  {
+   "item": "T034",
+   "meta": "드롭샷",
+   "seen": "그라운드",
+   "side": "위쪽",
+   "memo": "상대 발리에 대한 수비성 리턴(러닝 스트로크)"
+  },
+  {
+   "item": "T045",
+   "meta": "로브",
+   "seen": "슬라이스",
+   "side": "아래쪽",
+   "memo": "수비성 러닝 백핸드 슬라이스"
+  },
+  {
+   "item": "T059",
+   "meta": "로브",
+   "seen": "슬라이스",
+   "side": "아래쪽",
+   "memo": "수비성 러닝 백핸드 슬라이스"
+  },
+  {
+   "item": "T051",
+   "meta": "로브",
+   "seen": "슬라이스",
+   "side": "아래쪽",
+   "memo": "수비성 러닝 백핸드 슬라이스"
+  },
+  {
+   "item": "T053",
+   "meta": "로브",
+   "seen": "슬라이스",
+   "side": "위쪽",
+   "memo": "수비성 러닝 백핸드 슬라이스"
+  },
+  {
+   "item": "T089",
+   "meta": "슬라이스",
+   "seen": "슬라이스",
+   "side": "위쪽",
+   "memo": "수비성 러닝 백핸드 슬라이스"
+  },
+  {
+   "item": "T060",
+   "meta": "로브",
+   "seen": "슬라이스",
+   "side": "아래쪽",
+   "memo": "수비성 러닝 백핸드 슬라이스"
+  }
+ ],
+ "disagreements": [
+  {
+   "item": "T078",
+   "meta": "발리",
+   "seen": "스매시",
+   "side": "아래쪽",
+   "type": "stroke",
+   "wing": "forehand",
+   "scores": {
+    "B8": 2,
+    "A8": 1,
+    "C1": 2
+   },
+   "memo": ""
+  },
+  {
+   "item": "T088",
+   "meta": "슬라이스",
+   "seen": "발리",
+   "side": "위쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "A8": 2,
+    "C1": 0,
+    "B8": 0
+   },
+   "memo": ""
+  },
+  {
+   "item": "T048",
+   "meta": "로브",
+   "seen": "슬라이스",
+   "side": "위쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "C1": 2,
+    "B8": 2,
+    "A8": 0
+   },
+   "memo": ""
+  },
+  {
+   "item": "T091",
+   "meta": "슬라이스",
+   "seen": "그라운드",
+   "side": "아래쪽",
+   "type": "stroke",
+   "wing": "forehand",
+   "scores": {
+    "C1": 0,
+    "A8": 0,
+    "B8": 2
+   },
+   "memo": ""
+  },
+  {
+   "item": "T082",
+   "meta": "슬라이스",
+   "seen": "그라운드",
+   "side": "아래쪽",
+   "type": "return",
+   "wing": "backhand",
+   "scores": {
+    "B8": 2,
+    "A8": 2,
+    "C1": 2
+   },
+   "memo": ""
+  },
+  {
+   "item": "T064",
+   "meta": "발리",
+   "seen": "스매시",
+   "side": "아래쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "A8": 0,
+    "C1": 2,
+    "B8": 2
+   },
+   "memo": ""
+  },
+  {
+   "item": "T056",
+   "meta": "로브",
+   "seen": "그라운드",
+   "side": "아래쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "A8": 1,
+    "B8": 0,
+    "C1": 0
+   },
+   "memo": ""
+  },
+  {
+   "item": "T092",
+   "meta": "슬라이스",
+   "seen": "드롭샷",
+   "side": "위쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "A8": 0,
+    "B8": 2,
+    "C1": 2
+   },
+   "memo": ""
+  },
+  {
+   "item": "T043",
+   "meta": "로브",
+   "seen": "슬라이스",
+   "side": "위쪽",
+   "type": "stroke",
+   "wing": "forehand",
+   "scores": {
+    "A8": 2,
+    "C1": 2,
+    "B8": 2
+   },
+   "memo": ""
+  },
+  {
+   "item": "T034",
+   "meta": "드롭샷",
+   "seen": "그라운드",
+   "side": "위쪽",
+   "type": "stroke",
+   "wing": "forehand",
+   "scores": {
+    "A8": 0,
+    "B8": 1,
+    "C1": 2
+   },
+   "memo": "상대 발리에 대한 수비성 리턴(러닝 스트로크)"
+  },
+  {
+   "item": "T045",
+   "meta": "로브",
+   "seen": "슬라이스",
+   "side": "아래쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "B8": 2,
+    "A8": 0,
+    "C1": 0
+   },
+   "memo": "수비성 러닝 백핸드 슬라이스"
+  },
+  {
+   "item": "T059",
+   "meta": "로브",
+   "seen": "슬라이스",
+   "side": "아래쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "B8": 2,
+    "A8": 0,
+    "C1": 0
+   },
+   "memo": "수비성 러닝 백핸드 슬라이스"
+  },
+  {
+   "item": "T051",
+   "meta": "로브",
+   "seen": "슬라이스",
+   "side": "아래쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "B8": 2,
+    "A8": 1,
+    "C1": 0
+   },
+   "memo": "수비성 러닝 백핸드 슬라이스"
+  },
+  {
+   "item": "T031",
+   "meta": "드롭샷",
+   "seen": "슬라이스",
+   "side": "아래쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "A8": 0,
+    "C1": 2,
+    "B8": 2
+   },
+   "memo": ""
+  },
+  {
+   "item": "T044",
+   "meta": "로브",
+   "seen": "그라운드",
+   "side": "아래쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "B8": 2,
+    "C1": 2,
+    "A8": 1
+   },
+   "memo": ""
+  },
+  {
+   "item": "T099",
+   "meta": "슬라이스",
+   "seen": "드롭샷",
+   "side": "위쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "B8": 2,
+    "A8": 0,
+    "C1": 0
+   },
+   "memo": ""
+  },
+  {
+   "item": "T087",
+   "meta": "슬라이스",
+   "seen": "그라운드",
+   "side": "위쪽",
+   "type": "return",
+   "wing": "forehand",
+   "scores": {
+    "A8": 1,
+    "B8": 2,
+    "C1": 2
+   },
+   "memo": ""
+  },
+  {
+   "item": "T021",
+   "meta": "드롭샷",
+   "seen": "그라운드",
+   "side": "아래쪽",
+   "type": "stroke",
+   "wing": "forehand",
+   "scores": {
+    "A8": 0,
+    "C1": 2,
+    "B8": 2
+   },
+   "memo": ""
+  },
+  {
+   "item": "T047",
+   "meta": "로브",
+   "seen": "그라운드",
+   "side": "위쪽",
+   "type": "stroke",
+   "wing": "forehand",
+   "scores": {
+    "B8": 2,
+    "C1": 2,
+    "A8": 0
+   },
+   "memo": ""
+  },
+  {
+   "item": "T053",
+   "meta": "로브",
+   "seen": "슬라이스",
+   "side": "위쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "B8": 2,
+    "A8": 0,
+    "C1": 1
+   },
+   "memo": "수비성 러닝 백핸드 슬라이스"
+  },
+  {
+   "item": "T060",
+   "meta": "로브",
+   "seen": "슬라이스",
+   "side": "아래쪽",
+   "type": "stroke",
+   "wing": "backhand",
+   "scores": {
+    "C1": 2,
+    "A8": 0,
+    "B8": 2
+   },
+   "memo": "수비성 러닝 백핸드 슬라이스"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+2026-12-03 01:57:06 SERVICE_FIT_WATCH START pid=364085 log=logs/service_fit_watch.log
+2026-12-03 01:57:06 WEB_8780 START pid=364087 log=ext-label-tool-20261201/logs/server_8780.log
+2026-12-03 01:57:06 WEB_8781 START pid=364090 log=inference-web-20261201/logs/server_8781.log
+2026-12-03 01:57:06 REPORT_WAIT_START pid=364095
+2026-12-03 01:57:06 MASTER_START pid=364096 sid= 364096 ppid=1
+2026-12-03 01:57:06 chain_B_s43_eval START pid=364120 log=logs/chain_B_s43_eval_1203_0157.log
+2026-12-03 01:57:39 PID_NOTE 실제 서버 PID: 8780=364091, 8781=364093 (위 WEB_* pid 는 setsid 래퍼). 서비스 갱신 감시=364097, 보고 대기=364095, 마스터=364096, B s43 평가 python=364124. 모두 PPID 1/별도 세션(Claude 세션 sid 364237 과 분리)
+2026-12-03 04:07:59 chain_B_s43_eval EXIT rc=0
+2026-12-03 04:08:29 chain_D_s43 START pid=370385 log=logs/chain_D_s43_1203_0408.log
+2026-12-03 04:20:44 REPORT_B_s43 EXIT rc=0 (results/pre_test/B_s43_REPORT.md)
+2026-12-03 10:14:13 G0_WAIT_START pid=416050 sid= 416050 ppid=1
+2026-12-03 10:14:13 S43_ENSEMBLE_WAIT_START pid=416051 sid= 416051 ppid=1
+2026-12-03 10:20:48 FINAL_SEL_WAIT_START pid=416531 sid= 416531 ppid=416528
+2026-12-03 11:58:58 FTBA_WAIT_START pid=421070 sid= 421070 ppid=1
+2026-12-03 17:05:19 chain_D_s43 EXIT rc=0
+2026-12-03 17:05:49 chain_L1 START pid=435865 log=logs/chain_L1_1203_1705.log
+2026-12-03 17:15:44 S43_ENSEMBLE EXIT rc=0 (explore_1203/results/s43/REPORT.md)
+2026-12-03 17:15:44 S43_COMPARE EXIT rc=0 (explore_1203/results/COMPARE_s42_s43.md)
+2026-12-03 17:17:50 FINAL_SELECTION EXIT rc=0 (results/pre_test/FINAL_SELECTION.md, approved_by_user=false)
+2026-12-03 21:44:26 chain_L1 EXIT rc=0
+2026-12-03 21:44:26 MASTER_DONE
+2026-12-03 21:47:15 G0 GPU 반환 확인(52 MiB 사용, 60초 연속 비어 있음)
+2026-12-03 21:47:15 G0 START pid=448517 log=logs/g0_run_1203_2147.log
+2026-12-03 23:08:59 G0 EXIT rc=0
+2026-12-03 23:08:59 G0_DONE (g0/results/G0_REPORT.md)
+qa/QA_PREREG.md: OK
+qa/qa_questions.json: OK
+scripts/select_qa_clips.py: OK
+scripts/qa_compare.py: OK
+scripts/run_base_valB.py: OK
+qa/qa_clips.json: OK
+qa/EVAL_CRITERIA_PREREG.md: OK
+scripts/ftba_analyze.py: OK
+scripts/build_qa_report.py: OK
+scripts/run_ftba_after_G0.sh: OK
+qa/EVAL_CRITERIA_PREREG.v1.md: OK
+qa/EVAL_CRITERIA_PREREG.v1.sha256: OK
+scripts/build_qa_report.v1.py: OK
+2026-12-03 23:12:00 FTBA GPU 반환 확인(52 MiB, 60초 연속 비어 있음)
+2026-12-03 23:12:00 G1 START log=logs/ftba_G1_1203_2312.log
+2026-12-03 23:43:39 G1 EXIT rc=0
+2026-12-03 23:43:42 G1_POST 4/4 OK (log=logs/ftba_post_1203_2312.log)
+2026-12-03 23:44:43 G2 START log=logs/ftba_G2_1203_2312.log
+2026-12-04 00:00:11 G2 EXIT rc=0
+2026-12-04 00:00:12 G2_REPORT rc=0
+2026-12-04 00:00:42 FTBA_DONE GPU 반환 확인(52 MiB)

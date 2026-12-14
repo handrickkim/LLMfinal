@@ -1,0 +1,50 @@
+{
+ "id": "fa4e34d52ebc",
+ "step": "done",
+ "original_name": "20250605-W-Roland_Garros-SF-Iga_Swiatek-Aryna_Sabalenka_131687_131834.mp4",
+ "video_file": "input.mp4",
+ "sha256": "6aa7dcaf4d8896791a7f0dcbe1b022ac7bcaff4aba8e3d1be7e9c0a65951ee6e",
+ "bytes": 1383819,
+ "history": [
+  {
+   "step": "uploaded",
+   "at": "16:14:36"
+  },
+  {
+   "step": "validating",
+   "at": "16:14:36"
+  },
+  {
+   "step": "extracting",
+   "at": "16:14:36"
+  },
+  {
+   "step": "inferring",
+   "at": "16:14:37"
+  },
+  {
+   "step": "commentary",
+   "at": "16:14:41"
+  },
+  {
+   "step": "done",
+   "at": "16:14:41"
+  }
+ ],
+ "video": {
+  "frames": 148,
+  "fps": 25.0,
+  "duration": 5.92,
+  "width": 1280,
+  "height": 720,
+  "fourcc": "h264",
+  "browser_playable": true
+ },
+ "frames_n": 12,
+ "frame_rule": {
+  "T": 5.92,
+  "N": 12,
+  "layout": "head 3 in 1.48s / mid 6 / tail 3 in 1.48s"
+ },
+ "mock": false
+}

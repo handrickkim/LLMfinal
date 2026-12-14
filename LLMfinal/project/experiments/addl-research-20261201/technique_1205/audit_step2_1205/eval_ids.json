@@ -1,0 +1,1644 @@
+[
+{
+"clip": "20230126-W-Australian_Open-SF-Elena_Rybakina-Victoria_Azarenka_2510_2585",
+"label": "서브",
+"source": "audit_confirmed",
+"item": "T101",
+"meta": "서브",
+"label_en": "serve"
+},
+{
+"clip": "20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem_32256_32406",
+"label": "서브",
+"source": "audit_confirmed",
+"item": "T102",
+"meta": "서브",
+"label_en": "serve"
+},
+{
+"clip": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_100588_100676",
+"label": "서브",
+"source": "audit_confirmed",
+"item": "T103",
+"meta": "서브",
+"label_en": "serve"
+},
+{
+"clip": "20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka_165251_165339",
+"label": "서브",
+"source": "audit_confirmed",
+"item": "T104",
+"meta": "서브",
+"label_en": "serve"
+},
+{
+"clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_224211_224301",
+"label": "서브",
+"source": "audit_confirmed",
+"item": "T105",
+"meta": "서브",
+"label_en": "serve"
+},
+{
+"clip": "20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek_119242_119317",
+"label": "서브",
+"source": "audit_confirmed",
+"item": "T106",
+"meta": "서브",
+"label_en": "serve"
+},
+{
+"clip": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_117508_117596",
+"label": "서브",
+"source": "audit_confirmed",
+"item": "T107",
+"meta": "서브",
+"label_en": "serve"
+},
+{
+"clip": "20240114-W-Australian_Open-R128-Aryna_Sabalenka-Ella_Seidel_25392_25467",
+"label": "서브",
+"source": "audit_confirmed",
+"item": "T108",
+"meta": "서브",
+"label_en": "serve"
+},
+{
+"clip": "20200909-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev_26191_26279",
+"label": "서브",
+"source": "audit_confirmed",
+"item": "T109",
+"meta": "서브",
+"label_en": "serve"
+},
+{
+"clip": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_6937_7012",
+"label": "서브",
+"source": "audit_confirmed",
+"item": "T110",
+"meta": "서브",
+"label_en": "serve"
+},
+{
+"clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_266515_266605",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_170891_171043",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_44046_44121",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina_100748_100821",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_210122_210236",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva_105786_105861",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_5109_5184",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_116651_116726",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe_118411_118527",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_180776_180851",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_210803_210920",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_44005_44093",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_18872_18945",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_96946_97021",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_123659_123747",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_159313_159388",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_132204_132279",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_92467_92542",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_30411_30527",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_76922_76997",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_203947_204042",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka_95790_95911",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek_80879_80954",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic_222107_222285",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_160058_160146",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_134220_134417",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_158550_158641",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_244559_244652",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_330185_330273",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_199434_199509",
+"label": "서브",
+"source": "meta_unverified",
+"label_en": "serve"
+},
+{
+"clip": "20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic_407163_407674",
+"label": "그라운드",
+"source": "audit_corrected",
+"item": "T021",
+"meta": "드롭샷",
+"label_en": "ground"
+},
+{
+"clip": "20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe_204785_204967",
+"label": "그라운드",
+"source": "audit_corrected",
+"item": "T034",
+"meta": "드롭샷",
+"label_en": "ground"
+},
+{
+"clip": "20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe_255643_255872",
+"label": "그라운드",
+"source": "audit_corrected",
+"item": "T056",
+"meta": "로브",
+"label_en": "ground"
+},
+{
+"clip": "20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem_198046_198196",
+"label": "그라운드",
+"source": "audit_corrected",
+"item": "T082",
+"meta": "슬라이스",
+"label_en": "ground"
+},
+{
+"clip": "20240114-W-Australian_Open-R128-Aryna_Sabalenka-Ella_Seidel_77403_77478",
+"label": "그라운드",
+"source": "audit_corrected",
+"item": "T087",
+"meta": "슬라이스",
+"label_en": "ground"
+},
+{
+"clip": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_320265_320444",
+"label": "그라운드",
+"source": "audit_corrected",
+"item": "T088",
+"meta": "슬라이스",
+"label_en": "ground"
+},
+{
+"clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_242693_243039",
+"label": "그라운드",
+"source": "audit_confirmed",
+"item": "T111",
+"meta": "그라운드",
+"label_en": "ground"
+},
+{
+"clip": "20230126-W-Australian_Open-SF-Elena_Rybakina-Victoria_Azarenka_100399_100618",
+"label": "그라운드",
+"source": "audit_confirmed",
+"item": "T112",
+"meta": "그라운드",
+"label_en": "ground"
+},
+{
+"clip": "20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur_67582_68035",
+"label": "그라운드",
+"source": "audit_confirmed",
+"item": "T113",
+"meta": "그라운드",
+"label_en": "ground"
+},
+{
+"clip": "20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari_22914_23158",
+"label": "그라운드",
+"source": "audit_confirmed",
+"item": "T114",
+"meta": "그라운드",
+"label_en": "ground"
+},
+{
+"clip": "20220907-W-US_Open-QF-Karolina_Pliskova-Aryna_Sabalenka_78969_79338",
+"label": "그라운드",
+"source": "audit_confirmed",
+"item": "T115",
+"meta": "그라운드",
+"label_en": "ground"
+},
+{
+"clip": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_18107_18218",
+"label": "그라운드",
+"source": "audit_confirmed",
+"item": "T116",
+"meta": "그라운드",
+"label_en": "ground"
+},
+{
+"clip": "20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem_399338_399488",
+"label": "그라운드",
+"source": "audit_confirmed",
+"item": "T117",
+"meta": "그라운드",
+"label_en": "ground"
+},
+{
+"clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_32335_32458",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari_108401_108518",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_55202_55442",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_112684_112797",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_57700_57874",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20230126-W-Australian_Open-SF-Elena_Rybakina-Victoria_Azarenka_48358_48599",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_76306_76481",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_124076_124273",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_72257_72400",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_129673_129841",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_116811_116971",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva_77817_77940",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_54102_54414",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_187165_187425",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_86473_87628",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_176343_176443",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_186280_186355",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_165294_165385",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_97017_97222",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_61830_62031",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_12775_13085",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_123768_123967",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek_219211_219413",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_73249_73324",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_259594_259835",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_95482_95704",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_99848_99939",
+"label": "그라운드",
+"source": "meta_unverified",
+"label_en": "ground"
+},
+{
+"clip": "20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek_105295_105478",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T061",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka_81704_81977",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T062",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20240114-W-Australian_Open-R128-Aryna_Sabalenka-Ella_Seidel_55220_55469",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T063",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_60046_60221",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T065",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_147882_147972",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T066",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_72158_72454",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T067",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari_39061_39417",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T068",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20240904-W-US_Open-QF-Karolina_Muchova-Beatriz_Haddad_Maia_59641_60086",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T069",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_248495_248607",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T070",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_260514_260651",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T071",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_51800_51946",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T072",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka_220165_220352",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T073",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20220907-W-US_Open-QF-Karolina_Pliskova-Aryna_Sabalenka_27407_27563",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T074",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_198250_198343",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T075",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_56638_57078",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T076",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_51271_51695",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T077",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_159254_159462",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T079",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_143730_143861",
+"label": "발리",
+"source": "audit_confirmed",
+"item": "T080",
+"meta": "발리",
+"label_en": "volley"
+},
+{
+"clip": "20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek_130407_130920",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_36562_36753",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_194913_195240",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_132661_132861",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_160124_160301",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_200266_200424",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_74282_74463",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_218413_218525",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_148989_149217",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_25175_25294",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_113684_113873",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_269014_269170",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_168199_168472",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_78803_78956",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_128717_128982",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_491145_491636",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_259375_259500",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina_28831_29043",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_67193_67581",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_66991_67262",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_137233_137325",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_263057_263248",
+"label": "발리",
+"source": "meta_unverified",
+"label_en": "volley"
+},
+{
+"clip": "20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva_100321_100586",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T001",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_25481_25846",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T002",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_383027_383302",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T003",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_271384_271623",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T004",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur_50824_51087",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T005",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_172109_172401",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T006",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_78457_78629",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T007",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_82775_82974",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T008",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina_37826_38369",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T009",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_220913_221122",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T010",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_209616_210187",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T011",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_31113_31392",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T012",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_80961_81236",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T013",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek_41468_41701",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T014",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula_21236_21676",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T015",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_124718_125056",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T016",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_60402_60927",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T017",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe_83740_83982",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T018",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_155124_155531",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T019",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_124691_125053",
+"label": "스매시",
+"source": "audit_confirmed",
+"item": "T020",
+"meta": "스매시",
+"label_en": "smash"
+},
+{
+"clip": "20200909-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev_118435_118946",
+"label": "스매시",
+"source": "audit_corrected",
+"item": "T064",
+"meta": "발리",
+"label_en": "smash"
+},
+{
+"clip": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_158104_158330",
+"label": "스매시",
+"source": "audit_corrected",
+"item": "T078",
+"meta": "발리",
+"label_en": "smash"
+},
+{
+"clip": "20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_96490_96699",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_81611_81830",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_35284_35486",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur_65411_65872",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_272195_272449",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem_315610_315814",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek_45484_45704",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur_51921_52172",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe_206449_207005",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_486982_487165",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_225948_226249",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_80101_80307",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_185174_185577",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_166456_166752",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_166512_166732",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_31156_31329",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_131829_132186",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_205909_206079",
+"label": "스매시",
+"source": "meta_unverified",
+"label_en": "smash"
+},
+{
+"clip": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_97445_97635",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T022",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_87525_87857",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T023",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_44608_45182",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T024",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20230907-W-US_Open-SF-Coco_Gauff-Karolina_Muchova_32248_32436",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T025",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20240904-W-US_Open-QF-Karolina_Muchova-Beatriz_Haddad_Maia_54392_54701",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T026",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_40760_40906",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T027",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_18946_19060",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T028",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_139725_139971",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T029",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari_56558_56924",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T030",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_28109_28308",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T032",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_468364_468510",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T033",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_130688_130763",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T035",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina_11694_12222",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T036",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_75179_75685",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T037",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_198510_198624",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T038",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_71426_71850",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T039",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur_122443_122716",
+"label": "드롭샷",
+"source": "audit_confirmed",
+"item": "T040",
+"meta": "드롭샷",
+"label_en": "drop"
+},
+{
+"clip": "20240904-W-US_Open-QF-Karolina_Muchova-Beatriz_Haddad_Maia_12584_13079",
+"label": "드롭샷",
+"source": "audit_corrected",
+"item": "T092",
+"meta": "슬라이스",
+"label_en": "drop"
+},
+{
+"clip": "20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek_88907_89310",
+"label": "드롭샷",
+"source": "audit_corrected",
+"item": "T099",
+"meta": "슬라이스",
+"label_en": "drop"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_404854_405043",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe_148742_149015",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_177038_177418",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_131598_131809",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20230907-W-US_Open-SF-Coco_Gauff-Karolina_Muchova_107824_107952",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_145428_145688",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_73260_73871",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_168741_169059",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_198305_198694",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_74409_74577",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_157523_158450",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_143973_144131",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_78240_78601",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_131942_132134",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_197549_197743",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_272995_273136",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_43315_43791",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_160653_160782",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_10525_11267",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_80949_81078",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_36032_36287",
+"label": "드롭샷",
+"source": "meta_unverified",
+"label_en": "drop"
+},
+{
+"clip": "20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka_167250_167402",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T041",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20220907-W-US_Open-QF-Karolina_Pliskova-Aryna_Sabalenka_10853_11060",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T042",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_116527_117095",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T043",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic_201306_201709",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T044",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_58971_59276",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T045",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_168148_168444",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T046",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula_151806_152351",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T047",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_171365_171754",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T048",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_238107_238330",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T049",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20230907-W-US_Open-SF-Coco_Gauff-Karolina_Muchova_139317_139873",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T050",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_154258_154543",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T051",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_132929_133227",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T052",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva_157897_158177",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T053",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek_24524_24796",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T054",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_163129_163368",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T055",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_101864_102136",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T057",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_32359_32562",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T058",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_54043_54505",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T059",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_99458_99672",
+"label": "로브",
+"source": "audit_confirmed",
+"item": "T060",
+"meta": "로브",
+"label_en": "lob"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_354758_355365",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_180341_180530",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_201365_201743",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva_206644_206925",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_69096_69572",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_52789_53198",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_2358_2940",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_125179_125701",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_121968_122342",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_97506_97693",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_3657_3923",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_19308_19536",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_142069_142424",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_39441_39719",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_33037_33416",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_511904_512335",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_194247_194525",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_177542_177823",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_92579_92829",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_56573_56791",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+},
+{
+"clip": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_74855_75023",
+"label": "로브",
+"source": "meta_unverified",
+"label_en": "lob"
+}
+]

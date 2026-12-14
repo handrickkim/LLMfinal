@@ -1,0 +1,22 @@
+﻿item,화면번호(1부터),메타라벨,블라인드판정,필요입력,재평가 시 바뀌는 판정
+T078,8,발리,스매시,label_agree(+불일치면 corrected_technique),평가 부분집합 정답(유지 클래스)
+T088,9,슬라이스,발리,label_agree(+불일치면 corrected_technique),슬라이스 유지 여부
+T048,15,로브,슬라이스,label_agree(+불일치면 corrected_technique),로브 유지 여부
+T091,27,슬라이스,그라운드,label_agree(+불일치면 corrected_technique),슬라이스 유지 여부
+T082,32,슬라이스,그라운드,label_agree(+불일치면 corrected_technique),슬라이스 유지 여부
+T064,33,발리,스매시,label_agree(+불일치면 corrected_technique),평가 부분집합 정답(유지 클래스)
+T056,40,로브,그라운드,label_agree(+불일치면 corrected_technique),로브 유지 여부
+T092,50,슬라이스,드롭샷,label_agree(+불일치면 corrected_technique),슬라이스 유지 여부
+T043,60,로브,슬라이스,label_agree(+불일치면 corrected_technique),로브 유지 여부
+T034,64,드롭샷,그라운드,label_agree(+불일치면 corrected_technique),평가 부분집합 정답(유지 클래스)
+T045,70,로브,슬라이스,label_agree(+불일치면 corrected_technique),로브 유지 여부
+T059,74,로브,슬라이스,label_agree(+불일치면 corrected_technique),로브 유지 여부
+T051,85,로브,슬라이스,label_agree(+불일치면 corrected_technique),로브 유지 여부
+T031,87,드롭샷,슬라이스,label_agree(+불일치면 corrected_technique),평가 부분집합 정답(유지 클래스)
+T044,88,로브,그라운드,label_agree(+불일치면 corrected_technique),로브 유지 여부
+T099,102,슬라이스,드롭샷,label_agree(+불일치면 corrected_technique),슬라이스 유지 여부
+T087,103,슬라이스,그라운드,label_agree(+불일치면 corrected_technique),슬라이스 유지 여부
+T021,104,드롭샷,그라운드,label_agree(+불일치면 corrected_technique),평가 부분집합 정답(유지 클래스)
+T047,105,로브,그라운드,label_agree(+불일치면 corrected_technique),로브 유지 여부
+T053,108,로브,슬라이스,label_agree(+불일치면 corrected_technique),로브 유지 여부
+T060,113,로브,슬라이스,label_agree(+불일치면 corrected_technique),로브 유지 여부

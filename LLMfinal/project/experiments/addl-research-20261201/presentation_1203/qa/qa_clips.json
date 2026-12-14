@@ -1,0 +1,143 @@
+{
+ "seed": 20261203,
+ "source": "protocol/val_B.jsonl",
+ "strata": [
+  [
+   "서브 종료",
+   null,
+   2
+  ],
+  [
+   "랠리 종료",
+   "포핸드",
+   3
+  ],
+  [
+   "랠리 종료",
+   "백핸드",
+   3
+  ]
+ ],
+ "clips": [
+  {
+   "clip_id": "20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova_111267_111380",
+   "match_id": "20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova",
+   "stratum": "서브 종료/-",
+   "gold": {
+    "server": "아래쪽",
+    "shot_count": 2,
+    "last_shot": "포핸드",
+    "end_phase": "서브 종료",
+    "point_winner": "아래쪽"
+   },
+   "server_name": "Amanda Anisimova",
+   "returner_name": "Aryna Sabalenka",
+   "tennisvl_reference_en": "She goes for the kick out wide... and Sabalenka overhits it! That’s a loose unforced error on the forehand return. Sabalenka had a look at a second serve there but sends it long, handing Anisimova three game points at 40-love."
+  },
+  {
+   "clip_id": "20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_244399_244663",
+   "match_id": "20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev",
+   "stratum": "서브 종료/-",
+   "gold": {
+    "server": "위쪽",
+    "shot_count": 2,
+    "last_shot": "백핸드",
+    "end_phase": "서브 종료",
+    "point_winner": "위쪽"
+   },
+   "server_name": "Borna Coric",
+   "returner_name": "Alexander Zverev",
+   "tennisvl_reference_en": "Coric needs to stop the bleeding immediately. He finds a good first serve down the T, drawing a forced error from the Zverev backhand. Good start to his opening service game."
+  },
+  {
+   "clip_id": "20200131-M-Australian_Open-SF-Dominic_Thiem-Alexander_Zverev_41372_41487",
+   "match_id": "20200131-M-Australian_Open-SF-Dominic_Thiem-Alexander_Zverev",
+   "stratum": "랠리 종료/포핸드",
+   "gold": {
+    "server": "아래쪽",
+    "shot_count": 2,
+    "last_shot": "포핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "위쪽"
+   },
+   "server_name": "Dominic Thiem",
+   "returner_name": "Alexander Zverev",
+   "tennisvl_reference_en": "Thiem is in trouble immediately. Zverev lands a return with incredible depth right at the server's feet, jamming Thiem completely. The Austrian nets the backhand, and the pressure is piling up at 0-15."
+  },
+  {
+   "clip_id": "20210909-W-US_Open-SF-Emma_Raducanu-Maria_Sakkari_24740_24966",
+   "match_id": "20210909-W-US_Open-SF-Emma_Raducanu-Maria_Sakkari",
+   "stratum": "랠리 종료/포핸드",
+   "gold": {
+    "server": "아래쪽",
+    "shot_count": 5,
+    "last_shot": "포핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "위쪽"
+   },
+   "server_name": "Emma Raducanu",
+   "returner_name": "Maria Sakkari",
+   "tennisvl_reference_en": "But Sakkari keeps coming! She drives a deep return and follows up with a heavy forehand crosscourt that forces the error from Raducanu. It is Advantage Sakkari—a fourth opportunity to break back."
+  },
+  {
+   "clip_id": "20200201-W-Australian_Open-F-Sofia_Kenin-Garbine_Muguruza_54959_55121",
+   "match_id": "20200201-W-Australian_Open-F-Sofia_Kenin-Garbine_Muguruza",
+   "stratum": "랠리 종료/포핸드",
+   "gold": {
+    "server": "아래쪽",
+    "shot_count": 4,
+    "last_shot": "포핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "위쪽"
+   },
+   "server_name": "Garbine Muguruza",
+   "returner_name": "Sofia Kenin",
+   "tennisvl_reference_en": "That is the response Kenin needed! She steps in on a central ball and whips a forehand inside-out winner past a stationary Muguruza. Aggressive play to get on the board at 30-15."
+  },
+  {
+   "clip_id": "20210830-M-US_Open-R128-Stefanos_Tsitsipas-Andy_Murray_199713_200106",
+   "match_id": "20210830-M-US_Open-R128-Stefanos_Tsitsipas-Andy_Murray",
+   "stratum": "랠리 종료/백핸드",
+   "gold": {
+    "server": "위쪽",
+    "shot_count": 9,
+    "last_shot": "백핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "아래쪽"
+   },
+   "server_name": "Andy Murray",
+   "returner_name": "Stefanos Tsitsipas",
+   "tennisvl_reference_en": "Tsitsipas saves the first one. A solid baseline rallies ends with Murray sailing a backhand just long. A small blemish, but Murray is still firmly in command at 40-15."
+  },
+  {
+   "clip_id": "20190124-M-Australian_Open-SF-Stefanos_Tsitsipas-Rafael_Nadal_81577_81704",
+   "match_id": "20190124-M-Australian_Open-SF-Stefanos_Tsitsipas-Rafael_Nadal",
+   "stratum": "랠리 종료/백핸드",
+   "gold": {
+    "server": "위쪽",
+    "shot_count": 4,
+    "last_shot": "백핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "위쪽"
+   },
+   "server_name": "Rafael Nadal",
+   "returner_name": "Stefanos Tsitsipas",
+   "tennisvl_reference_en": "Oh, that is absolutely magical! Nadal dictates with the heavy groundstrokes and then feathers a delicate drop shot winner down the line. He has the youngster on a string right now!"
+  },
+  {
+   "clip_id": "20220909-M-US_Open-SF-Casper_Ruud-Karen_Khachanov_199600_199823",
+   "match_id": "20220909-M-US_Open-SF-Casper_Ruud-Karen_Khachanov",
+   "stratum": "랠리 종료/백핸드",
+   "gold": {
+    "server": "위쪽",
+    "shot_count": 3,
+    "last_shot": "백핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "위쪽"
+   },
+   "server_name": "Karen Khachanov",
+   "returner_name": "Casper Ruud",
+   "tennisvl_reference_en": "Stunning response! Khachanov steps in and flattens out that backhand down the line, catching the very edge of the sideline. Absolutely no chance for Ruud on that one."
+  }
+ ]
+}

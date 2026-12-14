@@ -1,0 +1,50 @@
+﻿file,kind,source,contains_broadcast_or_tennisvl_video,note
+01_r1_train_loss/r1_train_loss_1558_steps.csv,CSV,experiments/tennisvl-qlora-20261128/runs/r1/steps.jsonl,아니오,"클립 ID(examples) 열 제외, 50-step 이동평균 열 추가"
+01_r1_train_loss/r1_train_loss_ko.png,그래프 PNG 300dpi,experiments/tennisvl-qlora-20261128/runs/r1/steps.jsonl,아니오,
+01_r1_train_loss/r1_train_loss_en.png,그래프 PNG 300dpi,experiments/tennisvl-qlora-20261128/runs/r1/steps.jsonl,아니오,
+04_vlm_input_output/P27_frames_and_json.png,PNG 300dpi,"frames_variable16/20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_123426_123537/, tvl_val__r1-epoch2.jsonl",예(TennisVL 프레임),이용 권한 확인 필요
+04_vlm_input_output/P27_json_card_text_only.png,PNG 300dpi,demo_cases.json,아니오,
+04_vlm_input_output/P07_frames_and_json.png,PNG 300dpi,"frames_variable16/20200130-M-Australian_Open-SF-Roger_Federer-Novak_Djokovic_71271_72038/, tvl_val__r1-epoch2.jsonl",예(TennisVL 프레임),이용 권한 확인 필요
+04_vlm_input_output/P07_json_card_text_only.png,PNG 300dpi,demo_cases.json,아니오,
+04_vlm_input_output/P21_frames_and_json.png,PNG 300dpi,"frames_variable16/20210909-W-US_Open-SF-Emma_Raducanu-Maria_Sakkari_106595_106744/, tvl_val__r1-epoch2.jsonl",예(TennisVL 프레임),이용 권한 확인 필요
+04_vlm_input_output/P21_json_card_text_only.png,PNG 300dpi,demo_cases.json,아니오,
+04_vlm_input_output/vlm_io_cases.json,JSON,"demo_cases.json, frames meta, config",아니오,
+05_P27_P07_P21_v1_v2/P27_P07_P21_v1_v2.csv,CSV,"demo_cases.json, ab_comparison.csv, commentary_v1_v2.jsonl",아니오,
+05_P27_P07_P21_v1_v2/P27_P07_P21_v1_v2_card.png,PNG 300dpi,"ab_comparison.csv, demo_cases.json",아니오,
+07_v2_saved_outputs/v2_outputs_val340_pos.csv,CSV,experiments/tennisvl-commentary-bridge-v2-20261128/results/commentary_v1_v2.jsonl,아니오,위치 표기(배포 설정) · 340행 · 정답 라벨 열 제외
+07_v2_saved_outputs/v2_outputs_val340_name.csv,CSV,experiments/tennisvl-commentary-bridge-v2-20261128/results/commentary_v1_v2.jsonl,아니오,이름 표기 변형 · 340행 · 정답 라벨 열 제외
+07_v2_saved_outputs/v2_outputs_summary.json,JSON,"commentary_v1_v2.jsonl, compare.json, test_bridge_v2.json",아니오,
+07_v2_saved_outputs/v2_saved_outputs_examples.png,PNG 300dpi,commentary_v1_v2.jsonl,아니오,
+02_labeling_web_AF_ZA/02a_AF_label_af_web_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8765/label-af#AF2_S1_P001A (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),"AF(알카라스–프리츠) 라벨링 화면 /label-af (8765, 실행 중 서버, 읽기 전용 조회)"
+02_labeling_web_AF_ZA/02a_AF_label_af_web_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8765/label-af#AF2_S1_P001A (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,"AF(알카라스–프리츠) 라벨링 화면 /label-af (8765, 실행 중 서버, 읽기 전용 조회)"
+02_labeling_web_AF_ZA/02b_AF_label_af_web_fullpage_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8765/label-af#AF2_S1_P001A (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),AF 라벨링 화면 전체 페이지
+02_labeling_web_AF_ZA/02b_AF_label_af_web_fullpage_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8765/label-af#AF2_S1_P001A (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,AF 라벨링 화면 전체 페이지
+02_labeling_web_AF_ZA/02c_ZA_match_web_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8765/match?point=ZA_S1_P03 (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),ZA(즈베레프–알카라스) 전체 경기 라벨링 화면 /match (8765)
+02_labeling_web_AF_ZA/02c_ZA_match_web_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8765/match?point=ZA_S1_P03 (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,ZA(즈베레프–알카라스) 전체 경기 라벨링 화면 /match (8765)
+02_labeling_web_AF_ZA/02d_ZA_match_web_fullpage_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8765/match?point=ZA_S1_P03 (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),ZA 라벨링 화면 전체 페이지
+02_labeling_web_AF_ZA/02d_ZA_match_web_fullpage_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8765/match?point=ZA_S1_P03 (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,ZA 라벨링 화면 전체 페이지
+03_tennisvl_label_review/03a_tennisvl_label_decomposition_review_8773_item_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8773/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),TennisVL 라벨 분해 검토: 주석 득점자(A) vs 점수 전이(C) 불일치 사람 판정 화면 — 첫 항목
+03_tennisvl_label_review/03a_tennisvl_label_decomposition_review_8773_item_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8773/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,TennisVL 라벨 분해 검토: 주석 득점자(A) vs 점수 전이(C) 불일치 사람 판정 화면 — 첫 항목
+03_tennisvl_label_review/03a_tennisvl_label_decomposition_review_8773_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8773/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),TennisVL 라벨 분해 검토: 주석 득점자(A) vs 점수 전이(C) 불일치 사람 판정 화면
+03_tennisvl_label_review/03a_tennisvl_label_decomposition_review_8773_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8773/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,TennisVL 라벨 분해 검토: 주석 득점자(A) vs 점수 전이(C) 불일치 사람 판정 화면
+03_tennisvl_label_review/03b_tennisvl_label_review7_8775_item_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8775/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),TennisVL 검증 라벨 의심 7건 블라인드 사람 검수 화면 — 첫 항목
+03_tennisvl_label_review/03b_tennisvl_label_review7_8775_item_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8775/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,TennisVL 검증 라벨 의심 7건 블라인드 사람 검수 화면 — 첫 항목
+03_tennisvl_label_review/03b_tennisvl_label_review7_8775_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8775/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),TennisVL 검증 라벨 의심 7건 블라인드 사람 검수 화면
+03_tennisvl_label_review/03b_tennisvl_label_review7_8775_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8775/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,TennisVL 검증 라벨 의심 7건 블라인드 사람 검수 화면
+03_tennisvl_label_review/03c_tennisvl_visual_audit_8774_item_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8774/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),TennisVL 시각 감사(학습 포인트 판정) 화면 — 첫 항목
+03_tennisvl_label_review/03c_tennisvl_visual_audit_8774_item_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8774/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,TennisVL 시각 감사(학습 포인트 판정) 화면 — 첫 항목
+03_tennisvl_label_review/03c_tennisvl_visual_audit_8774_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8774/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),TennisVL 시각 감사(학습 포인트 판정) 화면
+03_tennisvl_label_review/03c_tennisvl_visual_audit_8774_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8774/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,TennisVL 시각 감사(학습 포인트 판정) 화면
+06_demo_8771/06a_demo8771_home_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8771/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),8771 데모 첫 화면(저장 예측 + 해설 연결기 v1 배너)
+06_demo_8771/06a_demo8771_home_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8771/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오,8771 데모 첫 화면(저장 예측 + 해설 연결기 v1 배너)
+06_demo_8771/06b_demo8771_P07_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8771/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),8771 데모 P07 클립 상세(저장된 r1 epoch2 예측 + v1 해설)
+06_demo_8771/06b_demo8771_P07_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8771/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,8771 데모 P07 클립 상세(저장된 r1 epoch2 예측 + v1 해설)
+06_demo_8771/06b_demo8771_P21_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8771/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),8771 데모 P21 클립 상세(저장된 r1 epoch2 예측 + v1 해설)
+06_demo_8771/06b_demo8771_P21_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8771/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,8771 데모 P21 클립 상세(저장된 r1 epoch2 예측 + v1 해설)
+06_demo_8771/06b_demo8771_P27_novideo.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8771/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",아니오(영상·프레임 가림),8771 데모 P27 클립 상세(저장된 r1 epoch2 예측 + v1 해설)
+06_demo_8771/06b_demo8771_P27_original.png,"화면 PNG(1600×1000, 헤드리스 Firefox)","http://127.0.0.1:8771/ (2026-11-29 실행 중 서버, 읽기 전용 조회)",예,8771 데모 P27 클립 상세(저장된 r1 epoch2 예측 + v1 해설)
+06_demo_8771/existing_20261127_01_val_point_playing.png,기존 화면 PNG(2026-11-27 browser_check),service-demo-tvl-20261128/browser_check/shots/01_val_point_playing.png,예,데모 개발 당시 브라우저 점검 스크린샷
+06_demo_8771/existing_20261127_02_val_point_switched.png,기존 화면 PNG(2026-11-27 browser_check),service-demo-tvl-20261128/browser_check/shots/02_val_point_switched.png,예,데모 개발 당시 브라우저 점검 스크린샷
+06_demo_8771/existing_20261127_03_live_bridge_panel.png,기존 화면 PNG(2026-11-27 browser_check),service-demo-tvl-20261128/browser_check/shots/03_live_bridge_panel.png,예,데모 개발 당시 브라우저 점검 스크린샷
+06_demo_8771/existing_20261127_04_gs_ocr_unknown_hold.png,기존 화면 PNG(2026-11-27 browser_check),service-demo-tvl-20261128/browser_check/shots/04_gs_ocr_unknown_hold.png,예,데모 개발 당시 브라우저 점검 스크린샷
+06_demo_8771/8771_demo_scope_notice.png,PNG 300dpi,"service-demo-tvl-20261128/README.md, build_demo_tvl.py",아니오,

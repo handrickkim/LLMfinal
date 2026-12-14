@@ -1,0 +1,17 @@
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/B/runs/B_s42/adapters/epoch2/adapter_model.safetensors: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/B/runs/B_s42/adapters/epoch2/adapter_config.json: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/tennisvl-qlora-20261128/scripts/evaluate.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/tennisvl-qlora-20261128/scripts/train.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/multimodal-core3-20261122/core3_fold.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/finetune-20261121-d9de859ba5/common.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/commentary-bridge-tvl-20261128/bridge.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/tennisvl-commentary-bridge-v2-20261128/bridge_v2.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/scripts/pre_test/commentary_policy_eval.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/results/pre_test/COMMENTARY_POLICY_FREEZE.md: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/scripts/pre_test/run_testB_final.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/scripts/compare_models.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/protocol/PROTOCOL.md: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/protocol/test_B_ids.jsonl: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/pool/data/frame_manifest.json: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/results/pre_test/FINAL_SELECTION.md: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/results/pre_test/FINAL_SELECTION.json: OK

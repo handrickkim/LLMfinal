@@ -1,0 +1,48 @@
+2026-12-04 02:06:19 TESTB_WAIT pid=459140 sid= 459140
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/B/runs/B_s42/adapters/epoch2/adapter_model.safetensors: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/B/runs/B_s42/adapters/epoch2/adapter_config.json: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/tennisvl-qlora-20261128/scripts/evaluate.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/tennisvl-qlora-20261128/scripts/train.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/multimodal-core3-20261122/core3_fold.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/finetune-20261121-d9de859ba5/common.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/commentary-bridge-tvl-20261128/bridge.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/tennisvl-commentary-bridge-v2-20261128/bridge_v2.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/scripts/pre_test/commentary_policy_eval.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/results/pre_test/COMMENTARY_POLICY_FREEZE.md: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/scripts/pre_test/run_testB_final.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/scripts/compare_models.py: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/protocol/PROTOCOL.md: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/protocol/test_B_ids.jsonl: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/pool/data/frame_manifest.json: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/results/pre_test/FINAL_SELECTION.md: OK
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/results/pre_test/FINAL_SELECTION.json: OK
+2026-12-04 02:07:20 TESTB GPU 반환 확인(52 MiB, 60초 연속 비어 있음)
+2026-12-04 02:07:20 TESTB START log=logs/testB_final_1204_0207.log
+2026-12-04 02:13:29 M1_WAIT pid=459736 sid= 459736
+2026-12-04 02:56:41 TESTB EXIT rc=0
+2026-12-04 02:56:43 TESTB_POST COMPARE_OK POLICY_FINAL_OK POLICY_R1_OK 
+2026-12-04 02:57:13 TESTB_DONE GPU 반환 확인(52 MiB)
+multitask_1203/M1_PREREG.md: OK
+multitask_1203/MULTITASK_DESIGN.md: OK
+multitask_1203/MULTITASK_DESIGN_ADDENDUM.md: OK
+multitask_1203/scripts/mt_prep.py: OK
+multitask_1203/scripts/mt_claims.py: OK
+scripts/m1/build_m1_data.py: OK
+scripts/m1/run_m1.py: OK
+scripts/m1/m1_analyze.py: OK
+M1/data/train.jsonl: OK
+presentation_1203/scripts/rating_tools.py: OK
+2026-12-04 02:58:30 M1 PROBE GPU 반환 확인(52 MiB) START log=logs/m1_probe_1204_0257.log
+2026-12-04 02:58:58 M1 PROBE EXIT rc=0
+2026-12-04 02:58:58 M1 PROBE ok True max_reserved 10.795 max_alloc 9.486
+2026-12-04 02:59:59 M1 TRAIN GPU 반환 확인 START log=logs/m1_train_1204_0257.log
+2026-12-04 02:59:59 M1 TRAIN pid=462266
+2026-12-04 03:05:59 M1 50STEP 평균 6.98s/step, 예상 학습 3.02 h, 최대 reserved 10.812 GiB, allocated 9.490 GiB
+2026-12-04 06:02:59 M1 TRAIN EXIT rc=0
+2026-12-04 06:02:59 M1 TRAIN steps 1557 sec 10967.4 watchdog_max 10.812 reload {'saved': 504, 'bitwise_equal': 504, 'all_equal': True}
+2026-12-04 06:04:00 M1 EVALJ GPU 반환 확인(52 MiB) START log=logs/m1_evalj_1204_0257.log
+2026-12-04 06:49:02 M1 EVALJ EXIT rc=0
+2026-12-04 06:50:03 M1 GEN GPU 반환 확인(52 MiB) START log=logs/m1_gen_1204_0257.log
+2026-12-04 07:57:32 M1 GEN EXIT rc=0
+2026-12-04 07:57:38 M1_POST ANALYZE_OK RATING_SHEET_OK 
+2026-12-04 07:58:08 M1_DONE GPU 반환 확인(52 MiB)

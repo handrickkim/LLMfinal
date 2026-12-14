@@ -1,0 +1,35 @@
+{
+ "source": "tennisvl-commentary-bridge-v2-20261128/results/commentary_v1_v2.jsonl (저장 결과, 2026-11-28)",
+ "n_outputs_pos": 340,
+ "distinct_templates_used": 21,
+ "top_template_share": 0.1206,
+ "fallback_safe_sentence": 0,
+ "from_compare_json": {
+  "fact_server": [
+   0.9971,
+   340
+  ],
+  "fact_winner": [
+   0.7118,
+   340
+  ],
+  "fact_phase": [
+   0.9647,
+   340
+  ],
+  "all_stated_facts_ok": 0.4618,
+  "unsupported_vs_input(점검 규칙 위반 문장 수)": 0,
+  "name_repeated_in_commentary": 0
+ },
+ "exhaustive_test": {
+  "counts": {
+   "total": 9216,
+   "fh_bh_mentioned(검증된 입력)": 2160,
+   "hold_same_as_v1": 3,
+   "qlora_v2_route_same": 1
+  },
+  "fail_count": 0,
+  "fail_examples": [],
+  "templates_in_bank": 36
+ }
+}

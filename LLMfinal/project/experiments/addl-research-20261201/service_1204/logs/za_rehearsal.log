@@ -1,0 +1,3 @@
+job ffd71f540b45
+{"step": "done", "wall_seconds": 300.2, "summary": {"auto": 33, "auto_adjusted": 0, "user_added": 0, "active": 33, "deleted": 0, "excluded_by_rule": 0, "analyzed": 33, "failed": 0, "stale": 0}}
+REHEARSAL_OK

@@ -1,0 +1,3 @@
+﻿system,winner_acc,winner_macro_f1,pred_server_win_rate,server_acc,end_phase_acc,shot_exact,shot_within1,last_shot_acc,last_shot_macro_f1,all_5_fields,parse_failure_rate,server_win_P,server_win_R,server_win_F1,receiver_win_P,receiver_win_R,receiver_win_F1,backhand_P,backhand_R,backhand_F1,forehand_F1,serve_F1,pred_backhand_n,commentary_all_facts,acc_diff_vs_ref,mf1_diff_vs_ref,mf1_ci95,mcnemar_p
+s42,0.7353,0.7044,0.6676,0.9941,0.9456,0.7,0.9618,0.5441,0.5979,0.3176,0.0,0.793,0.8072,0.8,0.6195,0.5983,0.6087,0.4755,0.7312,0.5763,0.3967,0.8208,429,0.5221,,,,
+s43,0.7103,0.6801,0.6515,0.9824,0.9176,0.6544,0.9574,0.5603,0.4969,0.2838,0.0,0.781,0.7758,0.7784,0.5781,0.5855,0.5817,0.0,0.0,0.0,0.6824,0.8083,0,0.4779,-0.025,-0.0243,"[-0.0559, 0.0079]",0.1521

@@ -1,0 +1,109 @@
+{
+  "model": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+  ],
+  "status": "failed",
+  "phase": "build_model",
+  "steps_planned": 5,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules_regex": "model\\.language_model\\.layers\\.\\d+\\.(self_attn\\.(q_proj|k_proj|v_proj|o_proj)|mlp\\.(gate_proj|up_proj|down_proj))",
+    "vision_encoder": "frozen"
+  },
+  "learning_rate": 0.0001,
+  "gradient_accumulation": 4,
+  "max_grad_norm": 1.0,
+  "limit_gib": 11.0,
+  "steps": [],
+  "clips": [
+    {
+      "clip_id": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_101646_102044",
+      "frames": 16
+    },
+    {
+      "clip_id": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_128129_128514",
+      "frames": 16
+    },
+    {
+      "clip_id": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_13507_13775",
+      "frames": 16
+    },
+    {
+      "clip_id": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_3444_3882",
+      "frames": 16
+    },
+    {
+      "clip_id": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_216154_216506",
+      "frames": 16
+    },
+    {
+      "clip_id": "20220906-W-US_Open-QF-Ajla_Tomljanovic-Ons_Jabeur_25810_26089",
+      "frames": 12
+    },
+    {
+      "clip_id": "20230127-M-Australian_Open-SF-Novak_Djokovic-Tommy_Paul_101271_101504",
+      "frames": 12
+    },
+    {
+      "clip_id": "20200909-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev_125338_125536",
+      "frames": 12
+    },
+    {
+      "clip_id": "20210218-W-Australian_Open-SF-Jennifer_Brady-Karolina_Muchova_79192_79419",
+      "frames": 12
+    },
+    {
+      "clip_id": "20230126-W-Australian_Open-SF-Aryna_Sabalenka-Magda_Linette_40643_40915",
+      "frames": 16
+    },
+    {
+      "clip_id": "20200903-M-US_Open-R64-Felix_Auger_Aliassime-Andy_Murray_16817_16983",
+      "frames": 12
+    },
+    {
+      "clip_id": "20200130-W-Australian_Open-SF-Ashleigh_Barty-Sofia_Kenin_30019_30156",
+      "frames": 12
+    },
+    {
+      "clip_id": "20250123-W-Australian_Open-SF-Paula_Badosa-Aryna_Sabalenka_89502_89577",
+      "frames": 8
+    },
+    {
+      "clip_id": "20210908-W-US_Open-QF-Emma_Raducanu-Belinda_Bencic_73365_73521",
+      "frames": 12
+    },
+    {
+      "clip_id": "20210210-M-Australian_Open-R64-Ugo_Humbert-Nick_Kyrgios_51561_51664",
+      "frames": 8
+    },
+    {
+      "clip_id": "20210221-M-Australian_Open-F-Novak_Djokovic-Daniil_Medvedev_141542_141822",
+      "frames": 16
+    },
+    {
+      "clip_id": "20250605-W-Roland_Garros-SF-Iga_Swiatek-Aryna_Sabalenka_210906_211123",
+      "frames": 12
+    },
+    {
+      "clip_id": "20210908-W-US_Open-QF-Emma_Raducanu-Belinda_Bencic_115495_115604",
+      "frames": 8
+    },
+    {
+      "clip_id": "20200130-W-Australian_Open-SF-Simona_Halep-Garbine_Muguruza_136818_136915",
+      "frames": 8
+    },
+    {
+      "clip_id": "20200910-W-US_Open-SF-Victoria_Azarenka-Serena_Williams_86882_87041",
+      "frames": 12
+    }
+  ],
+  "error_type": "OutOfMemoryError",
+  "error": "Traceback (most recent call last):\n  File \"$TENNIS_WORKSPACE/tennis-commentary/experiments/qwen8b-prep-20261202/scripts/feasibility_8b.py\", line 86, in train_probe\n    rep['phase'] = 'build_model'; torch.cuda.reset_peak_memory_stats(0); t0 = time.perf_counter(); model = T.build_model()\n                                                                                                           ^^^^^^^^^^^^^^^\n  File \"$TENNIS_WORKSPACE/tennis-commentary/experiments/tennisvl-qlora-20261128/scripts/train.py\", line 65, in build_model\n    model = prepare_model_for_kbit_training(ft.load_base(training=True), use_gradient_checkpointing=True, gradient_checkpointing_kwargs={'use_reentrant': False})\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$TENNIS_WORKSPACE/tennis-vlm-env/lib/python3.11/site-packages/peft/utils/other.py\", line 209, in prepare_model_for_kbit_training\n    param.data = param.data.to(torch.float32)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.32 GiB. GPU 0 has a total capacity of 11.60 GiB of which 2.16 GiB is free. Including non-PyTorch memory, this process has 9.38 GiB memory in use. Of the allocated memory 8.96 GiB is allocated by PyTorch, and 251.46 MiB is reserved by PyTorch but unallocated.\n",
+  "peak_reserved_gib": 10.4,
+  "peak_allocated_gib": 10.122,
+  "watchdog_tripped": false,
+  "watchdog_max_reserved_gib": 10.4
+}

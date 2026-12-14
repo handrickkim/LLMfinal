@@ -1,0 +1,1078 @@
+{
+ "status": "임시 연구 자료(v0). 정답은 채점 전용. 모델 입력 = 프레임 + (C·D) B_s42_e2 실제 예측 raw_output.",
+ "selection_rule": "영상 평가 세트(ZA 1세트 10포인트) 구성 — CPU, 읽기만. 정답은 채점용으로만 저장하고 모델 입력에는 B_s42_e2 실제 예측만 쓴다.\n선정 규칙(사전 고정): eval_za 짝지은 30포인트(모두 tIoU 1.0) 중 종료 유형별로 포인트 번호 순 첫 번째·마지막(서비스 위너·더블폴트는 1개).",
+ "points": [
+  {
+   "id": "ZA_S1_P03",
+   "point_id": "P003",
+   "manifest": {
+    "frames": [
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f00_0001420.png",
+      "source_index": 1420,
+      "time_seconds": 47.333,
+      "png_sha256": "a7d476451bd5ce96e96f612582cfa6210ea891873c4a244dea4f98cf82b194d5",
+      "rgb_sha256": "76f719a0a20ee1a0aea7109825d88bd4aba7ceb15e62cb6355ac766d2cac8d9a"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f01_0001439.png",
+      "source_index": 1439,
+      "time_seconds": 47.967,
+      "png_sha256": "c52b727ac02b3583db8b2dbb9f5f034ead7b9d10d409cc6211b60d9a4ec98c33",
+      "rgb_sha256": "e8d911102c6e2998443d7eaa50153936deace3d83338619213ff8d50ad219949"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f02_0001458.png",
+      "source_index": 1458,
+      "time_seconds": 48.6,
+      "png_sha256": "6071e9975f14952b9da2ca61c37836bd08dcbdd9e12210193252eed4cc2c5eed",
+      "rgb_sha256": "c80a54c8220c6e5c63e8bbf399b44517403c0e18c04d1bbc1904d3dafd2e6090"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f03_0001476.png",
+      "source_index": 1476,
+      "time_seconds": 49.2,
+      "png_sha256": "9ae1930a32f6a10384e1d6d87d3daba339d065f614833bc63f611020f2f7fa39",
+      "rgb_sha256": "39eefa974c39ca82fdc346cda60c7f633e761603478d66f0e3c7255377de5623"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f04_0001532.png",
+      "source_index": 1532,
+      "time_seconds": 51.067,
+      "png_sha256": "87b070a0f200824bc9dd1b02b6da9c46b18827c4df1c0ae000c3f4f87339e0b3",
+      "rgb_sha256": "335234767ccabd2c19892c38e25e30c647e998c16779871089d73a2359eda784"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f05_0001569.png",
+      "source_index": 1569,
+      "time_seconds": 52.3,
+      "png_sha256": "d8fd21c6a8435ab88ebfbebd4d233cc21a54c3c4cf58ef5cd779e6ca719d84d8",
+      "rgb_sha256": "eb10242641864e559f054a22117a663f7be50d72f4d6a04e2723092a8582337a"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f06_0001606.png",
+      "source_index": 1606,
+      "time_seconds": 53.533,
+      "png_sha256": "5ebb038b87ce1ae5bd5a1c0372d8141211d5334724d436a7bddc06bd1db6d6c1",
+      "rgb_sha256": "2978c865ce05ea0ceb76acc43c91f7122f0b5a47d1e9d3bf9b51424236108d00"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f07_0001643.png",
+      "source_index": 1643,
+      "time_seconds": 54.767,
+      "png_sha256": "67ab9c7a8b7a44c30f14db0c0b11fb8bd47bdda1ab4e2979db62f57d96054df0",
+      "rgb_sha256": "6d4a14297329a4dd1afb9f10b329f27ee4ddba9148d2d10a77ffdc9d05ed1766"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f08_0001680.png",
+      "source_index": 1680,
+      "time_seconds": 56.0,
+      "png_sha256": "bc384d4e1a41bac566789bcfc55962580f0069897639f629e2c263abbb531c1f",
+      "rgb_sha256": "e94365e890cd298a3a1efecf5cac0cea0d34cdcf4f697eb511539d352c2deccc"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f09_0001717.png",
+      "source_index": 1717,
+      "time_seconds": 57.233,
+      "png_sha256": "5b9063febd12f644032819e21dc2b1e40835630c711afc7216b4a2a1ab34ca39",
+      "rgb_sha256": "8e3a6fb817647fbce35e33cafb332046fed8f16aaa32b41fca0eb8b48c64cba5"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f10_0001754.png",
+      "source_index": 1754,
+      "time_seconds": 58.467,
+      "png_sha256": "3db11957be7a7a5357ae652b6b43cd4c00b8159fe56bde6e36c182416cca2219",
+      "rgb_sha256": "e85223a4c71cd6658f379f13931cb8bb82387ce54eb7400c956189ace5281d35"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f11_0001791.png",
+      "source_index": 1791,
+      "time_seconds": 59.7,
+      "png_sha256": "7baa3a00eaeb23437eff30cb506b51c0f45b0e79600f21a9c3c2563b8a962296",
+      "rgb_sha256": "78534e4db9d7298c7aac0f2713c32c7999e938df8dc50d9fbe89dd47ae320d1e"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f12_0001847.png",
+      "source_index": 1847,
+      "time_seconds": 61.567,
+      "png_sha256": "2c8a7a84130fbd21ecd69c98ca4ff6979fad91dde55a0a4c65cf27eac82f588b",
+      "rgb_sha256": "2be772734f6f94076e9eb7cc3bcebfadacbe1199f7b2d107df9954031498fa90"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f13_0001866.png",
+      "source_index": 1866,
+      "time_seconds": 62.2,
+      "png_sha256": "a42416e97d6ba671fc0475a0e7ca407bc18b39b14b538c3b088c015a01a760fc",
+      "rgb_sha256": "579533e857882388efcda1af3e7c7b6ac8bed129610d6713ccd9c54a4aca5fa8"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f14_0001884.png",
+      "source_index": 1884,
+      "time_seconds": 62.8,
+      "png_sha256": "3995880dd8151a208430020ada511474e489f448ab20ec187f0855a76ad49ad4",
+      "rgb_sha256": "6e3716cbd7267d7e5ee4e5f0a2fce1cdca979606ff024d21eb62d59a656cad82"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P003_r0/f15_0001903.png",
+      "source_index": 1903,
+      "time_seconds": 63.433,
+      "png_sha256": "74ff5be2e4c6fd29b0264c6507317bedbc2eb1f7cb7d863c88bd092091fb0943",
+      "rgb_sha256": "6a9d3359aa6401bdb2d4928ce586e8373cb6a20a8bd5e740ad927797a102697a"
+     }
+    ],
+    "source_frames": 14682,
+    "source_fps": 30.0
+   },
+   "b_pred_raw": "{\"server\":\"아래쪽\",\"shot_count\":5,\"last_shot\":\"백핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"아래쪽\"}",
+   "b_pred": {
+    "server": "아래쪽",
+    "shot_count": 5,
+    "last_shot": "백핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "아래쪽"
+   },
+   "gold": {
+    "server": "아래쪽",
+    "point_winner": "아래쪽",
+    "finish_type": "아웃",
+    "shot_count": 10,
+    "last_shot": "백핸드 슬라이스",
+    "last_hitter": "위쪽"
+   }
+  },
+  {
+   "id": "ZA_S1_P04",
+   "point_id": "P004",
+   "manifest": {
+    "frames": [
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P004_r0/f00_0001976.png",
+      "source_index": 1976,
+      "time_seconds": 65.867,
+      "png_sha256": "be342498a3f41bc7453bfe4ab85b01c8656818f347b5f28fcf4e3f7918742619",
+      "rgb_sha256": "80ec36a8f2fd5b79716cda498cff524eafe831bf7cfbc32781c9e3f2c7c33348"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P004_r0/f01_0001992.png",
+      "source_index": 1992,
+      "time_seconds": 66.4,
+      "png_sha256": "40683f734e95ac1333cda45632a806ee68bdf0ddf70a4ebd918cabdc8351c168",
+      "rgb_sha256": "1bc52c624a1cab82a3083b7f67bc5806e6dd2438572e7e11b48f5d1c97726c29"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P004_r0/f02_0002007.png",
+      "source_index": 2007,
+      "time_seconds": 66.9,
+      "png_sha256": "6c7617841f782deec1c1d0c0cce46eaaa88ee99f7169002cdebfb25cf43b6e2d",
+      "rgb_sha256": "be1b73a4f301b33ebc33c50cd39d0cd4f1741d928ca5dda575b0cd7c58fb99b1"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P004_r0/f03_0002023.png",
+      "source_index": 2023,
+      "time_seconds": 67.433,
+      "png_sha256": "b7545e4ef3d2d3c9996b10d55505a77391a53002448d593274c7bfbc000a86eb",
+      "rgb_sha256": "9af36d6d8d607e60f4529ca61a9db36bb1cec41ec45e44526cf4f6b520ca39cf"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P004_r0/f04_0002039.png",
+      "source_index": 2039,
+      "time_seconds": 67.967,
+      "png_sha256": "325410f225e93d3eb58e98ff91a95dad27ad22b72649cb85fe57cf4147afdca2",
+      "rgb_sha256": "43bce5cc8facf2e76525b5bbc272dadcfba44633cfb3dce4365051beb6195e2a"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P004_r0/f05_0002055.png",
+      "source_index": 2055,
+      "time_seconds": 68.5,
+      "png_sha256": "56057f6744d4c6ba5abfb714b55f28c66afa24216b4ee59a02b18c8877ef544d",
+      "rgb_sha256": "c468ec2ac7437f33104566aad0ca743ba113b283861b585d5d3ec14210fae457"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P004_r0/f06_0002070.png",
+      "source_index": 2070,
+      "time_seconds": 69.0,
+      "png_sha256": "f1e9fea339cbec35e8558fe1803b2e79a89b6de901876aecc1ddfdf8bdecb07f",
+      "rgb_sha256": "406f2b3cd9dc9de46efb7a3eb739cd2b61333afb218899afdc75a7b2ffb01d15"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P004_r0/f07_0002086.png",
+      "source_index": 2086,
+      "time_seconds": 69.533,
+      "png_sha256": "bee7062821299f9b0e5e10884c39837d1608718e801fee2d4cb4c4129413818c",
+      "rgb_sha256": "640ea11c046d86d44e1603ad2b9e1718f5922359ad8fdd14d0936f1601993258"
+     }
+    ],
+    "source_frames": 14682,
+    "source_fps": 30.0
+   },
+   "b_pred_raw": "{\"server\":\"아래쪽\",\"shot_count\":2,\"last_shot\":\"백핸드\",\"end_phase\":\"서브 종료\",\"point_winner\":\"아래쪽\"}",
+   "b_pred": {
+    "server": "아래쪽",
+    "shot_count": 2,
+    "last_shot": "백핸드",
+    "end_phase": "서브 종료",
+    "point_winner": "아래쪽"
+   },
+   "gold": {
+    "server": "아래쪽",
+    "point_winner": "위쪽",
+    "finish_type": "위너",
+    "shot_count": 2,
+    "last_shot": "포핸드 리턴 위너",
+    "last_hitter": "위쪽"
+   }
+  },
+  {
+   "id": "ZA_S1_P06",
+   "point_id": "P006",
+   "manifest": {
+    "frames": [
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P006_r0/f00_0002506.png",
+      "source_index": 2506,
+      "time_seconds": 83.533,
+      "png_sha256": "59cf8adf44b42c4cc57a29e9f18d057cf38298b1b2312ae8d6c4c1368e25b584",
+      "rgb_sha256": "b0e04d1e49d1d1187d77dde47f36b5391f387c9576ae925cbabe5e9f9e73db39"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P006_r0/f01_0002520.png",
+      "source_index": 2520,
+      "time_seconds": 84.0,
+      "png_sha256": "f03063fdb5c6946b13300049d8110a10783ff0b79b6bf33d35354b896692dc1e",
+      "rgb_sha256": "ea05f24807d396ce7abbc306875c3087d3a6f3d900dd7afa6f97368c79f5718b"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P006_r0/f02_0002534.png",
+      "source_index": 2534,
+      "time_seconds": 84.467,
+      "png_sha256": "ee4ca128a9a95713b65aa4ef0c688a8598c10fccff989dba8d324b71db314012",
+      "rgb_sha256": "7feda6d1fb210e3f642c286ca9783770e1dc8f499b76bed6ad0a6938081e1ac3"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P006_r0/f03_0002548.png",
+      "source_index": 2548,
+      "time_seconds": 84.933,
+      "png_sha256": "fdc4ac4f9ca3f21909832a4180f26793db62679ab3c352eda51391f69cf0a5ce",
+      "rgb_sha256": "57f19049076a391eb651d80eca5b3463365d79b63865ba01ffd91f7e5e640d77"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P006_r0/f04_0002562.png",
+      "source_index": 2562,
+      "time_seconds": 85.4,
+      "png_sha256": "da13d21b5db163cf6982c8203d59f80c1354effa23129fff31aadbbe1f6130fe",
+      "rgb_sha256": "d83a7bdeec96932b197c18a96c95bdcb00449fbe2545658e2e650d3dd37d6c54"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P006_r0/f05_0002576.png",
+      "source_index": 2576,
+      "time_seconds": 85.867,
+      "png_sha256": "f0b3b608c695993c41c9b8beefad15200796e93563aa2e29e024e58793913963",
+      "rgb_sha256": "f2d064a3abf7093f51b34c1107e6d273ae90d0b670b0488f3360b049607b9782"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P006_r0/f06_0002590.png",
+      "source_index": 2590,
+      "time_seconds": 86.333,
+      "png_sha256": "3f9e39d62c8fd4618e02eaf9932319ef5a47f4f1f92d7ada7afc14340474c8d4",
+      "rgb_sha256": "be26bf9f97beb4a4a2dd067e37f6fe5015b3a2ced3202ca3c3b35776ce570509"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P006_r0/f07_0002604.png",
+      "source_index": 2604,
+      "time_seconds": 86.8,
+      "png_sha256": "1b9c5181127b075c44ea9fb896bb91b45b5759808436bfc42dc43902dc134934",
+      "rgb_sha256": "89209da4d816e13feed2d76257e95ec67b3ca8d52a26a7d854477827a3f2e386"
+     }
+    ],
+    "source_frames": 14682,
+    "source_fps": 30.0
+   },
+   "b_pred_raw": "{\"server\":\"아래쪽\",\"shot_count\":1,\"last_shot\":\"서브\",\"end_phase\":\"서브 종료\",\"point_winner\":\"아래쪽\"}",
+   "b_pred": {
+    "server": "아래쪽",
+    "shot_count": 1,
+    "last_shot": "서브",
+    "end_phase": "서브 종료",
+    "point_winner": "아래쪽"
+   },
+   "gold": {
+    "server": "아래쪽",
+    "point_winner": "아래쪽",
+    "finish_type": "서브 에이스",
+    "shot_count": 1,
+    "last_shot": "서브",
+    "last_hitter": "아래쪽"
+   }
+  },
+  {
+   "id": "ZA_S1_P10",
+   "point_id": "P010",
+   "manifest": {
+    "frames": [
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P010_r0/f00_0003830.png",
+      "source_index": 3830,
+      "time_seconds": 127.667,
+      "png_sha256": "638e8982c8af60dd518be93149111ca80f4c27a1e998e0e21fec5e7b4fe17379",
+      "rgb_sha256": "1d6fed05a1ecaf98c18827a59d06cec78db44b6c2b4e2fe7d94cc92971da9c1a"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P010_r0/f01_0003845.png",
+      "source_index": 3845,
+      "time_seconds": 128.167,
+      "png_sha256": "7b305426c8b53726d34d8d5cc6b6ad711fe81b1511901e2bd680620f8f3ec9a7",
+      "rgb_sha256": "3462fb73175012a6bb9cfe37b5bc51f9b2175620c9df3fb8e6e82d475493a155"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P010_r0/f02_0003861.png",
+      "source_index": 3861,
+      "time_seconds": 128.7,
+      "png_sha256": "17cc84ee2d2cda878041caca47608a656e3d3ba0d2428757853d31e3729ae93e",
+      "rgb_sha256": "f218836f8231126057cb0cc0dad00c6f61de596b2c1629bd99ad163b8635c5ec"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P010_r0/f03_0003876.png",
+      "source_index": 3876,
+      "time_seconds": 129.2,
+      "png_sha256": "80fc4aaa8bd1a55b363fbfd452bf338fca507bdc3659ac1bd7e518b622322f5f",
+      "rgb_sha256": "d15dc4bdd334016f51cab0eaaf57d7116491c14e4eecc1aa1b370b8362477310"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P010_r0/f04_0003892.png",
+      "source_index": 3892,
+      "time_seconds": 129.733,
+      "png_sha256": "16a18617380ae55647a42ff649f59330f412f92068970ab71d8920cc568aabb5",
+      "rgb_sha256": "cb07dd95c5b963efaa49b4781637d4e1b34168a9bd7cc9ead389f40472e0e3e4"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P010_r0/f05_0003907.png",
+      "source_index": 3907,
+      "time_seconds": 130.233,
+      "png_sha256": "9717f5f315b822b066633a0afdcb09a909f7b103b8d6a8e0c4425e7ad6c7946c",
+      "rgb_sha256": "55ef449b6bc859df03ee5e25c1a865d1b9304172693a0dbb987608d88a4ff468"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P010_r0/f06_0003923.png",
+      "source_index": 3923,
+      "time_seconds": 130.767,
+      "png_sha256": "f0f238fdfa547e5d3f7ad1c8be8bedcc0a5078c0aa7f85db26ad102f52cb89f4",
+      "rgb_sha256": "0ac0e6eac2032ab7e318e4097c02697074ec5721d848a65fbd844122e840a10c"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P010_r0/f07_0003938.png",
+      "source_index": 3938,
+      "time_seconds": 131.267,
+      "png_sha256": "175569794512d46758a99531d197023055e5bbbdf8b8c8d26bf6a2216c354296",
+      "rgb_sha256": "7f442e7c6a0ace0710acaa29d98fd3318bf07981bf5556ae1c852455a752c2bf"
+     }
+    ],
+    "source_frames": 14682,
+    "source_fps": 30.0
+   },
+   "b_pred_raw": "{\"server\":\"아래쪽\",\"shot_count\":2,\"last_shot\":\"백핸드\",\"end_phase\":\"서브 종료\",\"point_winner\":\"아래쪽\"}",
+   "b_pred": {
+    "server": "아래쪽",
+    "shot_count": 2,
+    "last_shot": "백핸드",
+    "end_phase": "서브 종료",
+    "point_winner": "아래쪽"
+   },
+   "gold": {
+    "server": "아래쪽",
+    "point_winner": "아래쪽",
+    "finish_type": "서비스 위너",
+    "shot_count": 1,
+    "last_shot": "서브",
+    "last_hitter": "아래쪽"
+   }
+  },
+  {
+   "id": "ZA_S1_P14",
+   "point_id": "P014",
+   "manifest": {
+    "frames": [
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P014_r0/f00_0004870.png",
+      "source_index": 4870,
+      "time_seconds": 162.333,
+      "png_sha256": "21f5d09d2cbd710d3237a28ea03102e37aad82a3d94e7e4e836554a99b18828c",
+      "rgb_sha256": "1e753a044f3b2b613a7fedd16d84353849688658d16b4fb58f074e682b02fd8b"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P014_r0/f01_0004892.png",
+      "source_index": 4892,
+      "time_seconds": 163.067,
+      "png_sha256": "42b1c2e274fdc919d1f621a045907d1809bf1468f44a80e1526ec8bc9b74fd6a",
+      "rgb_sha256": "943b0e5ea5941f83f4f328cfa81cec0071b133f2389d745d9102cbc0ef58ae00"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P014_r0/f02_0004913.png",
+      "source_index": 4913,
+      "time_seconds": 163.767,
+      "png_sha256": "374a4c199c573b3d12cee94a80de8e632da73c7294934bb21232638a0a1fbb58",
+      "rgb_sha256": "a5d1cf921bfaa2e3749b3474d6624af525a1b414f82e05aa267c3fb254f1ac85"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P014_r0/f03_0004953.png",
+      "source_index": 4953,
+      "time_seconds": 165.1,
+      "png_sha256": "4575c09c973aa762d80edf12b877982997a7d6d6cd5c3b757d7fb9a28f372f2f",
+      "rgb_sha256": "8c81c1f143ce690a9c6dd39587e71f44a433ca7c6e702b63cd35b24ed56f428e"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P014_r0/f04_0004972.png",
+      "source_index": 4972,
+      "time_seconds": 165.733,
+      "png_sha256": "2f0b104715cabf5f3e11697a77ea8b11a200cbe8158064001571548a44bcf9cd",
+      "rgb_sha256": "d380bc51a1d87a94470d9bb0553d54ae88227507040c4833816d2e549219c874"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P014_r0/f05_0004990.png",
+      "source_index": 4990,
+      "time_seconds": 166.333,
+      "png_sha256": "0f37e7b9c8fe91f126c937d32b4ff6fc89bd09cb69185ed76dc1e30193f21dfe",
+      "rgb_sha256": "7b93c695c177cba022e48fd9345964b34b1c418c929ad8fcc6f313a11a180f39"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P014_r0/f06_0005009.png",
+      "source_index": 5009,
+      "time_seconds": 166.967,
+      "png_sha256": "f1a12d2db945bf3bf44388eec2a5ef025dc5b3b42bea0fac4b0e09d9413347d8",
+      "rgb_sha256": "44e736b5df4a2aba8e159be6934cd6270f03c5524707c82c2d8509fd5fd143e4"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P014_r0/f07_0005027.png",
+      "source_index": 5027,
+      "time_seconds": 167.567,
+      "png_sha256": "ce6a6402d8a403ddcd112d0b7732d05d82460579c82062050c880d76dda928be",
+      "rgb_sha256": "a7325cf76010fd5ca63c5733baed91f3c51bd06b53aab76d659afb592e5e965f"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P014_r0/f08_0005046.png",
+      "source_index": 5046,
+      "time_seconds": 168.2,
+      "png_sha256": "7dff0cc623e313ef1c5ee97b44cc2a799251f5c59293ac08c8516ef772d4e98f",
+      "rgb_sha256": "f4824fa5fe43d13a5b518ed1d6619b1175a8b2bb5b11979e6a83837b18618db3"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P014_r0/f09_0005086.png",
+      "source_index": 5086,
+      "time_seconds": 169.533,
+      "png_sha256": "e9a397c33f8a09ade78ed36e646ad52bac2ee900ff116a6a3a6e5d9e243c3754",
+      "rgb_sha256": "1d959728799808a19afcf683b3ed5c8ac1940f590f62cd8237284a6ae8fe0a06"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P014_r0/f10_0005107.png",
+      "source_index": 5107,
+      "time_seconds": 170.233,
+      "png_sha256": "258712f738263da8315a35ab7cace8fe048b6ecad617ec611ecab3e3738ef2d1",
+      "rgb_sha256": "a4749935973dce5643bfe16b9ca3941592e0796a82d811348c332a0a871a3ee5"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P014_r0/f11_0005129.png",
+      "source_index": 5129,
+      "time_seconds": 170.967,
+      "png_sha256": "0860cad771d1b1f6e91850191fc76fbab89e630ed4205ff661e021df69c5ef42",
+      "rgb_sha256": "c47b0ac083541724dad6da2765456afe2eee01f90f134629201d7bbcbb275450"
+     }
+    ],
+    "source_frames": 14682,
+    "source_fps": 30.0
+   },
+   "b_pred_raw": "{\"server\":\"아래쪽\",\"shot_count\":8,\"last_shot\":\"포핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"아래쪽\"}",
+   "b_pred": {
+    "server": "아래쪽",
+    "shot_count": 8,
+    "last_shot": "포핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "아래쪽"
+   },
+   "gold": {
+    "server": "아래쪽",
+    "point_winner": "아래쪽",
+    "finish_type": "네트 실수",
+    "shot_count": 6,
+    "last_shot": "포핸드 스트로크",
+    "last_hitter": "위쪽"
+   }
+  },
+  {
+   "id": "ZA_S1_P27",
+   "point_id": "P027",
+   "manifest": {
+    "frames": [
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P027_r0/f00_0009486.png",
+      "source_index": 9486,
+      "time_seconds": 316.2,
+      "png_sha256": "beeb4f828c20301dbbc773d8eb9a88023f13845351f0d6f92be0208f6334b625",
+      "rgb_sha256": "9c04dccf6e4d10ffbcb439c17153306733ed564b57261e7f9a7ff49c084d46d9"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P027_r0/f01_0009500.png",
+      "source_index": 9500,
+      "time_seconds": 316.667,
+      "png_sha256": "543f9c8e28b4630d7b8e7fc849ef2fc44c5f56ecf1016a2026059a5001206c2a",
+      "rgb_sha256": "c5d63b38c46aebfa2564f936045f1d628a8980566cc8b3ad8ccc6b867c0867cb"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P027_r0/f02_0009515.png",
+      "source_index": 9515,
+      "time_seconds": 317.167,
+      "png_sha256": "cb43c5c75b2a02059514f618ddd4b06349c0b182e22ec405d72f93ccb78c7cef",
+      "rgb_sha256": "9d62371f0b94696dcfbde886aee5c6b9861a3d8743d202a9a3314d9487a51ec8"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P027_r0/f03_0009542.png",
+      "source_index": 9542,
+      "time_seconds": 318.067,
+      "png_sha256": "dbf3433a99fc07632c1cabcb79c172a1191abbece5f42681bdc1c265f4dcdf23",
+      "rgb_sha256": "3935804083d9375bb4d334b154dc9cd0e4149b76cc8caf6d54ec455d132b80bb"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P027_r0/f04_0009554.png",
+      "source_index": 9554,
+      "time_seconds": 318.467,
+      "png_sha256": "736feaa6d57182c37de3fd398fb98d528f091f0abb7c2de222ea8184f88b7162",
+      "rgb_sha256": "c73c0d30f72e64fd0a0fd5e00e7416110b3bbd63a22d4f4e8bce2915c6747812"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P027_r0/f05_0009567.png",
+      "source_index": 9567,
+      "time_seconds": 318.9,
+      "png_sha256": "2b0fa96f0abc86fcb9021fababb04af7ec4b8282c8867cd65177afe2fa1b7f76",
+      "rgb_sha256": "f5ae8e236daf78422efbd8fb124894afc957e2ad84dca6a37e9ec1feee83f2e8"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P027_r0/f06_0009579.png",
+      "source_index": 9579,
+      "time_seconds": 319.3,
+      "png_sha256": "dd5d483db797fc2e594017428c7437630701b4a288caf35be2b3aaaa877bc185",
+      "rgb_sha256": "1c8f97a61b1c89e65c330c4d7d05542ae725899ba79eca9f451ef3e292ef7584"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P027_r0/f07_0009592.png",
+      "source_index": 9592,
+      "time_seconds": 319.733,
+      "png_sha256": "a02be0819ba2fd87944dd3d2214aa7f13256ed044e4b23b7b601d721d8be8cbe",
+      "rgb_sha256": "de2277a0a34e467b96647800da709d75a10223c29f51eff6d2baa579be703e91"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P027_r0/f08_0009604.png",
+      "source_index": 9604,
+      "time_seconds": 320.133,
+      "png_sha256": "a85251172f0cdeac7c14e298fa0e3eaf2702de39b0fd82d345f4b66bfe2cd5c0",
+      "rgb_sha256": "2ed94d3ad46fcff6df254c89e8a70f7e9d387971e2c041a430308ea190520d30"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P027_r0/f09_0009631.png",
+      "source_index": 9631,
+      "time_seconds": 321.033,
+      "png_sha256": "9f61359ae5dff2c1d9aad617460cfe6e0cdf5b496558f2959f4443a4417bdda2",
+      "rgb_sha256": "e492d1479776aeba6fa8ff6a0723742901acde1c34c99b8ae58ea1303b53e3b7"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P027_r0/f10_0009646.png",
+      "source_index": 9646,
+      "time_seconds": 321.533,
+      "png_sha256": "6748d4e0c533e3175ff12a309d25ca0b8f0c3e05f2158c268ea1e772a9e06e7f",
+      "rgb_sha256": "a9d24c1a9f2848835804f0c33f4bfe51a8d3b941d5d0501079d16d49cd142dc5"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P027_r0/f11_0009660.png",
+      "source_index": 9660,
+      "time_seconds": 322.0,
+      "png_sha256": "cf913a4c9ab370a2ebfe8af16dc92cca9337476428ced08c4ac07cec7536f5f2",
+      "rgb_sha256": "de1c11e4c0606ac0611ce0ce06181f646504ad19c6d381b67c81395d47fe6da1"
+     }
+    ],
+    "source_frames": 14682,
+    "source_fps": 30.0
+   },
+   "b_pred_raw": "{\"server\":\"아래쪽\",\"shot_count\":12,\"last_shot\":\"포핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"위쪽\"}",
+   "b_pred": {
+    "server": "아래쪽",
+    "shot_count": 12,
+    "last_shot": "포핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "위쪽"
+   },
+   "gold": {
+    "server": "아래쪽",
+    "point_winner": "위쪽",
+    "finish_type": "더블폴트",
+    "shot_count": null,
+    "last_shot": "서브",
+    "last_hitter": "아래쪽"
+   }
+  },
+  {
+   "id": "ZA_S1_P29",
+   "point_id": "P029",
+   "manifest": {
+    "frames": [
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f00_0009931.png",
+      "source_index": 9931,
+      "time_seconds": 331.033,
+      "png_sha256": "b0767c6c52b35c3de6a611b9d8428c58d1485a11d7551d175ae30cc27305371d",
+      "rgb_sha256": "22f4549645ed4a8e84f99488d56ad7fa3e56d67f4508ab3c683398a6c94b0283"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f01_0009950.png",
+      "source_index": 9950,
+      "time_seconds": 331.667,
+      "png_sha256": "80d2ff35a9f7f431021d8cf7332021173720bba9a3953293e79d1e132c4ce828",
+      "rgb_sha256": "b5e6e0a1ef05494df18a44576a3b3bd75ef7215943e5c831c5548c805292fd08"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f02_0009968.png",
+      "source_index": 9968,
+      "time_seconds": 332.267,
+      "png_sha256": "0e9af66831a6e326c9cb0d305975988f3643d7ca0744c3a72929919b0790d134",
+      "rgb_sha256": "eebafb0efe98282130c3b162bbbfdcd5e34fd2c95dd24c5a1e25b4db1d6284a1"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f03_0009987.png",
+      "source_index": 9987,
+      "time_seconds": 332.9,
+      "png_sha256": "c49221e4e73d9b90c8a1af5b87837acc32ba055f456e16f4dc5327f1266de00f",
+      "rgb_sha256": "25bf6ccb8718e498f2618f863e720893c55bd2280a58b8c911b94a4cd5f19238"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f04_0010040.png",
+      "source_index": 10040,
+      "time_seconds": 334.667,
+      "png_sha256": "27d71ea1fd5553ddc91842c4a5ca3daaaf6a38e321796cbdeb4cf2c3c74c7f4b",
+      "rgb_sha256": "f0ab79f68cc5f6a265aa83be85798a1c528c8e27ebb82b26238a40b243134cf5"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f05_0010074.png",
+      "source_index": 10074,
+      "time_seconds": 335.8,
+      "png_sha256": "e49ce0ee3bc45ea368e12683ad11a1627b3803e15248c4f96df7d79e2b9c4dd6",
+      "rgb_sha256": "7bc90ec9bbca6cbf152179c0c9ba9c19eb51aea4fcc3f42b80041c01eaa9141e"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f06_0010108.png",
+      "source_index": 10108,
+      "time_seconds": 336.933,
+      "png_sha256": "7a15ebc4d4b69364e1f65b44da7b867966e3c10e73f74d9b7fccb4d62f1cf6a9",
+      "rgb_sha256": "83409ef41000edf9e4eaa752750843427a6ee5fc5adaf2deb869d78f1c7d0847"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f07_0010142.png",
+      "source_index": 10142,
+      "time_seconds": 338.067,
+      "png_sha256": "e05831b97d6323e7837843c7b9161270c7ef7613746f5639e0826485569a8e6f",
+      "rgb_sha256": "b2ee39e3b359a76eb37767c601c2979a66293747dc87919875492edbd0cb4499"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f08_0010175.png",
+      "source_index": 10175,
+      "time_seconds": 339.167,
+      "png_sha256": "39ce2216d45b04c828264cb520c95d928ef5540ff6c1e16c841e40e34e38bf05",
+      "rgb_sha256": "3523ed93d701bc56c676e48b2f991be261af6ab7a98daee17eb1233df29052d6"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f09_0010209.png",
+      "source_index": 10209,
+      "time_seconds": 340.3,
+      "png_sha256": "9ed4b5cda3bb63049c5b585274e98bab29ae6f1875335e0640c6b75de3854a09",
+      "rgb_sha256": "a29f7b00ab6c584318b914a0ba7b9e57a3240ef6962ce1913a7a721db099390b"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f10_0010243.png",
+      "source_index": 10243,
+      "time_seconds": 341.433,
+      "png_sha256": "5a696b4176f99e7ac8b0b13fc3b6b54e2fdd31fe45bbff5ab69a2004ea313b4a",
+      "rgb_sha256": "6e91406eac127b10cf7683b48a78e1ba2c52ef3ce69263a0e39d6dfedf3493f5"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f11_0010277.png",
+      "source_index": 10277,
+      "time_seconds": 342.567,
+      "png_sha256": "9d81ac1a39b7765d147949cca2818e6d59b7fed29bd32465515e0c4603bd8724",
+      "rgb_sha256": "c93723634d9cf5201291657c94268ea3eb375fd266a0f14b16d3a482f05b7e80"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f12_0010330.png",
+      "source_index": 10330,
+      "time_seconds": 344.333,
+      "png_sha256": "c8ace7eb3699d73310e95a63644cf6a4f7f44fca41b17781fa705e5aeb45743c",
+      "rgb_sha256": "e4caae4b7eadbbdafbe76f032e9eea86d0718509250b89407197e7a110b1ce25"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f13_0010348.png",
+      "source_index": 10348,
+      "time_seconds": 344.933,
+      "png_sha256": "e35b20554bb53c76497ae7797cf1abbe9f338d3bcea341e961b40f22e823f63b",
+      "rgb_sha256": "af44d105b976f2ba87506ebfeb52ef11cc5303d6ab3c3c859610007279e8fc2b"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f14_0010367.png",
+      "source_index": 10367,
+      "time_seconds": 345.567,
+      "png_sha256": "37e8192817f1cb89696810b00cc4dbcd12fed90921dc85fe3f303881dee4f16e",
+      "rgb_sha256": "34fc0583b88095154a60ff3318e2320934b856fce0840a6fb68fe4920c9d9244"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P029_r0/f15_0010386.png",
+      "source_index": 10386,
+      "time_seconds": 346.2,
+      "png_sha256": "9c21d736ebaebe8045fba58f40eb3328effab6662931aa1afbd7477dfba60fb8",
+      "rgb_sha256": "2cc3ec8dac1934f11692bd75ebac482cc701329d387dbc37dcb509f8347dac0c"
+     }
+    ],
+    "source_frames": 14682,
+    "source_fps": 30.0
+   },
+   "b_pred_raw": "{\"server\":\"위쪽\",\"shot_count\":3,\"last_shot\":\"백핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"위쪽\"}",
+   "b_pred": {
+    "server": "위쪽",
+    "shot_count": 3,
+    "last_shot": "백핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "위쪽"
+   },
+   "gold": {
+    "server": "위쪽",
+    "point_winner": "아래쪽",
+    "finish_type": "네트 실수",
+    "shot_count": 9,
+    "last_shot": "스매시",
+    "last_hitter": "위쪽"
+   }
+  },
+  {
+   "id": "ZA_S1_P31",
+   "point_id": "P031",
+   "manifest": {
+    "frames": [
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f00_0013420.png",
+      "source_index": 13420,
+      "time_seconds": 447.333,
+      "png_sha256": "ce38f995210a2752d9f4df1d5863f55b808da2f02e1fec7b355346d04479a41b",
+      "rgb_sha256": "4bc5f1e733737717b3875bfe223ab42023e86d930ff3be09b5ee44426cf3f1a3"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f01_0013439.png",
+      "source_index": 13439,
+      "time_seconds": 447.967,
+      "png_sha256": "7c30ec1982d203d8accc42104026cab4792911804a57103f4284e0fd3e7f160e",
+      "rgb_sha256": "b7789672b83359ac2162e4ebe16b6265e6b7634a817520b38563655052d0e3c9"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f02_0013458.png",
+      "source_index": 13458,
+      "time_seconds": 448.6,
+      "png_sha256": "4af63f20fd9f30b04efa9b116e96658f08ffdba26185fe749cb00b067fb5562f",
+      "rgb_sha256": "aed4af643d35d01c680e2a5cf144361e97fb1e3a5e243a07e3a876eb8ee8bdc9"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f03_0013476.png",
+      "source_index": 13476,
+      "time_seconds": 449.2,
+      "png_sha256": "68df10e5b2b02ad37ab2c5ce86eb77bc842838581c07abec9e23c401558d913b",
+      "rgb_sha256": "2d26278b5a15788f84ccc5cea66f14f3b192d317199fa13dcb033a2745c36dd2"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f04_0013533.png",
+      "source_index": 13533,
+      "time_seconds": 451.1,
+      "png_sha256": "45349dddf71ab35300e18beabcc3d1cf00cfaae1ba9f7ed73f3bef8bff88ab24",
+      "rgb_sha256": "dc221a98d646b76e0f4cdb303888a540bf705fd6c65d012ccb528f3b1e10dbcd"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f05_0013571.png",
+      "source_index": 13571,
+      "time_seconds": 452.367,
+      "png_sha256": "7dc4fbf1e5bff8d9b33459827e50db7887bf5739b714c9bfa9f08135850216d5",
+      "rgb_sha256": "9849829f5143341b8ca56c0106adb14d1cd12e275f0a8fab8a5f288cf0c842ec"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f06_0013610.png",
+      "source_index": 13610,
+      "time_seconds": 453.667,
+      "png_sha256": "2a795a62aaaba52b7d7ba6e510992ac8ec52f04c7e711374fd77b3ac7cb2b0fa",
+      "rgb_sha256": "1826c059c8b3d24dfd0a0e81de0dce37cf2ef2ebb4e97e4e6e797f83293e1c54"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f07_0013648.png",
+      "source_index": 13648,
+      "time_seconds": 454.933,
+      "png_sha256": "371e4b934755bc7afa32dfeb2d73d13c11d9159d3b5389489e5b9e4ce860ceda",
+      "rgb_sha256": "b5f94605019b7a70f72838c6e738a553969ec453ea44772569a638d81b8151a6"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f08_0013686.png",
+      "source_index": 13686,
+      "time_seconds": 456.2,
+      "png_sha256": "b405b2328f697799956a7da7f72ccc9edbe3b55ba4aaafddcb713f7e2ee7b5ff",
+      "rgb_sha256": "09502653a01c4c9b74148359db9b0a221bb9e7432a8fd27a8f5b91a0f6773417"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f09_0013724.png",
+      "source_index": 13724,
+      "time_seconds": 457.467,
+      "png_sha256": "83957d9b9796839bef7f8d340e63f2f33065fc32f3ce88fcce968765229f934b",
+      "rgb_sha256": "a4adc51b1bd47282bc94cc6a24df751ab3826616e1b4718029c6f909b00a5212"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f10_0013763.png",
+      "source_index": 13763,
+      "time_seconds": 458.767,
+      "png_sha256": "a387ce79f968b755de47e3f1ec3133fbd80c31df9a8526b91f87ee4619b52b73",
+      "rgb_sha256": "ed6213402eb280cff216704327be5da571e7271f66ceabc6924518771c5972a0"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f11_0013801.png",
+      "source_index": 13801,
+      "time_seconds": 460.033,
+      "png_sha256": "67db7765390926844a9262cfe8653f29225cdb558223ddbbfadd98e12cb8c23e",
+      "rgb_sha256": "c7a391205d027035bd19da6ef690ed46c8658c0e51feaf536bcb26b60db194ee"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f12_0013858.png",
+      "source_index": 13858,
+      "time_seconds": 461.933,
+      "png_sha256": "698bfadbf3d1407ea6488faaecad9d646e4db1470d36351e7ae26ae9d88c3fe0",
+      "rgb_sha256": "5f2a997cc0d2abc36d6506ce1c864dfed12883cb0e34325a346b08244d3b8d28"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f13_0013876.png",
+      "source_index": 13876,
+      "time_seconds": 462.533,
+      "png_sha256": "f85e8dfeb89f6a661c9f767f4aa241137a992a89f7882a5a3e520da71c2d3429",
+      "rgb_sha256": "23fc30f49fc8a8cfcf3ad21ee83fcb8b50df52510df4f1031ed434f9f98e42f2"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f14_0013895.png",
+      "source_index": 13895,
+      "time_seconds": 463.167,
+      "png_sha256": "285843faf88a6891b2bc112e5746d48d34b62c0c64d4c03b62530743e058b7a1",
+      "rgb_sha256": "e4bea5ff16a16a1469277975d90a38e86b60b054f7d93b90cf7366a0c70f51b8"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P031_r0/f15_0013914.png",
+      "source_index": 13914,
+      "time_seconds": 463.8,
+      "png_sha256": "238fa984d880fb322e4bb70d0b8ab499c377a198b37c21dddd10add283348167",
+      "rgb_sha256": "fb769fef3944675bb7445621ea8a334b1c026a1415e10b42bf9540482ce2e574"
+     }
+    ],
+    "source_frames": 14682,
+    "source_fps": 30.0
+   },
+   "b_pred_raw": "{\"server\":\"위쪽\",\"shot_count\":4,\"last_shot\":\"백핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"아래쪽\"}",
+   "b_pred": {
+    "server": "위쪽",
+    "shot_count": 4,
+    "last_shot": "백핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "아래쪽"
+   },
+   "gold": {
+    "server": "위쪽",
+    "point_winner": "아래쪽",
+    "finish_type": "아웃",
+    "shot_count": 11,
+    "last_shot": "백핸드 스트로크",
+    "last_hitter": "위쪽"
+   }
+  },
+  {
+   "id": "ZA_S1_P32",
+   "point_id": "P032",
+   "manifest": {
+    "frames": [
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P032_r0/f00_0013983.png",
+      "source_index": 13983,
+      "time_seconds": 466.1,
+      "png_sha256": "7350195ccd643d63f4dbb19bda18c3b4cd389a73fd56a4de9fe64ccd4c3c5eda",
+      "rgb_sha256": "ebfc6fe7a872b5049f02ea9d18af5639eaad0283f926f3c2b5bb9dedf037198e"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P032_r0/f01_0014004.png",
+      "source_index": 14004,
+      "time_seconds": 466.8,
+      "png_sha256": "97ebddab0d392dfc78c6cb0710d9b671047be218d3cac76117158db88a64c253",
+      "rgb_sha256": "edd0c2e943e84a54020e04f6f8a3f6480758ba55f2be97cc41c8ce2fb64c972f"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P032_r0/f02_0014025.png",
+      "source_index": 14025,
+      "time_seconds": 467.5,
+      "png_sha256": "96ad15010fcb1d257cdff9e69ce3e1c80075b7f04de04d8fba348a796eeb9976",
+      "rgb_sha256": "bf6986b5816604feb5595a4e0263f9dd40debcff34ca245f15855c9c0986d73f"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P032_r0/f03_0014046.png",
+      "source_index": 14046,
+      "time_seconds": 468.2,
+      "png_sha256": "4f8c008c13a80384fe2c5f72effb4059e362b9726db0061eb2886e047db06db1",
+      "rgb_sha256": "c4ba99093253628223cd9ad515b567a82853e117a803749ed29ccb6b188b2b8c"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P032_r0/f04_0014067.png",
+      "source_index": 14067,
+      "time_seconds": 468.9,
+      "png_sha256": "4a40e41e3c5c60169c85d9f498621c749872a5eb6fe7e84f3759bb5b10e21a59",
+      "rgb_sha256": "112ac7e2906b636ddcf5c3a95a3ad6fbd9aa622496f65209fa6c8743ae214432"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P032_r0/f05_0014088.png",
+      "source_index": 14088,
+      "time_seconds": 469.6,
+      "png_sha256": "34ac978e29c9dadd1ad82adafd342e27da15f7e47cf9890d366d10e7c7336c42",
+      "rgb_sha256": "8522f7d5011242414cb192b5ffacfca5a233fed5b7829d478b66a0716758de30"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P032_r0/f06_0014109.png",
+      "source_index": 14109,
+      "time_seconds": 470.3,
+      "png_sha256": "a1b156fd3c13c93f8953ea824624aa2d23834ab3209e3170804409aec9f1db8e",
+      "rgb_sha256": "408a03d3851ec26ea1f1799cb9b0afb90d29906f67ee278a12a61bcc4cc78bc9"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P032_r0/f07_0014130.png",
+      "source_index": 14130,
+      "time_seconds": 471.0,
+      "png_sha256": "90c53b9cec41431569eadc339c20bfbda24090f87ed5ac8b2e6ae56b9b41483b",
+      "rgb_sha256": "0155e172a07ea12f0e72eaac4fe22f0104c071b66f625e091cdecc14d51b3e79"
+     }
+    ],
+    "source_frames": 14682,
+    "source_fps": 30.0
+   },
+   "b_pred_raw": "{\"server\":\"위쪽\",\"shot_count\":3,\"last_shot\":\"포핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"위쪽\"}",
+   "b_pred": {
+    "server": "위쪽",
+    "shot_count": 3,
+    "last_shot": "포핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "위쪽"
+   },
+   "gold": {
+    "server": "위쪽",
+    "point_winner": "위쪽",
+    "finish_type": "위너",
+    "shot_count": 3,
+    "last_shot": "포핸드 스트로크 위너",
+    "last_hitter": "위쪽"
+   }
+  },
+  {
+   "id": "ZA_S1_P33",
+   "point_id": "P033",
+   "manifest": {
+    "frames": [
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P033_r0/f00_0014231.png",
+      "source_index": 14231,
+      "time_seconds": 474.367,
+      "png_sha256": "b57daee745d34b59c2031d35d637360327ffe682208320260c924d90fb2dcff9",
+      "rgb_sha256": "d531d769fb303231303e91915d66342db5c36abdb15a3d9205b2df3bbb936f46"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P033_r0/f01_0014247.png",
+      "source_index": 14247,
+      "time_seconds": 474.9,
+      "png_sha256": "d3e73c6e18f8191db8646bddca1beb6319bfd6420dc3bb1a71d454a39b538d5b",
+      "rgb_sha256": "255b16612c08690c4d49a19619adf4aa1821f8bd3c393427e22aa057c9ea3c12"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P033_r0/f02_0014264.png",
+      "source_index": 14264,
+      "time_seconds": 475.467,
+      "png_sha256": "ac607e8d49da2851074d157ea706e927a758715d4d6c8f71512aa5f1406e498d",
+      "rgb_sha256": "7f3eacb8d480fdcb98dffcc36fe02f4307e6a94df1e6cecad733a08c203249e2"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P033_r0/f03_0014294.png",
+      "source_index": 14294,
+      "time_seconds": 476.467,
+      "png_sha256": "879fa625015ec44c315b2dc47348b4b3d367f73d2030e398e18e808bb2e3a499",
+      "rgb_sha256": "12d994f4612e19dddac262bd800da6959cbf817af433310f481d4f4f710e5a80"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P033_r0/f04_0014308.png",
+      "source_index": 14308,
+      "time_seconds": 476.933,
+      "png_sha256": "5ae7e54c62db83e00823bb6bafd586fc5a0c24788d75073b9ca5ff836b532e8f",
+      "rgb_sha256": "690dc04e4cbffcaaa89060167fc86b564c5e9c2b1c6adc8ca3145372284e9273"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P033_r0/f05_0014322.png",
+      "source_index": 14322,
+      "time_seconds": 477.4,
+      "png_sha256": "f57c6fb2e1f17fed216517b47ccc6a56c8079819831c004b2cb87ca91b5ea33b",
+      "rgb_sha256": "0c5f1fb1961262ce24b55c7da35a2bb5a7e7c4fb499e20907123309c79d62fe4"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P033_r0/f06_0014337.png",
+      "source_index": 14337,
+      "time_seconds": 477.9,
+      "png_sha256": "98a79445d94129fb17c0592c80c2581e0a115537b91ade19dbaf07aeef35077b",
+      "rgb_sha256": "7c2fb46da6aceba0438e905eb0f6b405a5edc88f4ff669759599ad3b095dfbfe"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P033_r0/f07_0014351.png",
+      "source_index": 14351,
+      "time_seconds": 478.367,
+      "png_sha256": "7b9af8c20acfbda64a997d0dc35b46c00242b3b2c24e38ddbcab0b23e865b768",
+      "rgb_sha256": "e43f22a35aa368f9d6bc4d467296465f17ec6759600c2285435dd1cb654b89f8"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P033_r0/f08_0014365.png",
+      "source_index": 14365,
+      "time_seconds": 478.833,
+      "png_sha256": "79b69ac1d09edbbd440de5991cac459599fd954a9fa08e278faccd7ad4b2db02",
+      "rgb_sha256": "5e69948541e02c0dedb8a890d68df391da00b535e761d6a7a069b6f4fd0465d7"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P033_r0/f09_0014395.png",
+      "source_index": 14395,
+      "time_seconds": 479.833,
+      "png_sha256": "0b79d26fba2113d2581ab52281d0b2738169adf6755cad41132bbc1c3afdb43f",
+      "rgb_sha256": "b2076b200a9a70061ded1ec30ec9f55271a0a9796d9ec49d9d8b7c831bfaf838"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P033_r0/f10_0014412.png",
+      "source_index": 14412,
+      "time_seconds": 480.4,
+      "png_sha256": "0f092526b4332552af74961b459b1a1ce7c3a50124b4e572f6c730e1bd35bb82",
+      "rgb_sha256": "76114eb9be0a15a72b9961872d1c9dae7475b915b58f7626aea2cdc2504b52ba"
+     },
+     {
+      "file": "$TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/final_test_1204/jobs/ffd71f540b45/frames/P033_r0/f11_0014428.png",
+      "source_index": 14428,
+      "time_seconds": 480.933,
+      "png_sha256": "a4f28d833ac5216194948f2d981b729a7e5842d9336bb0cf861ee0be7c9b7ac4",
+      "rgb_sha256": "8598a4300c655995f177fafa601d6f56ca6f44c2ade57aae85eeb7891dccfb3b"
+     }
+    ],
+    "source_frames": 14682,
+    "source_fps": 30.0
+   },
+   "b_pred_raw": "{\"server\":\"위쪽\",\"shot_count\":3,\"last_shot\":\"포핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"위쪽\"}",
+   "b_pred": {
+    "server": "위쪽",
+    "shot_count": 3,
+    "last_shot": "포핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "위쪽"
+   },
+   "gold": {
+    "server": "위쪽",
+    "point_winner": "위쪽",
+    "finish_type": "서브 에이스",
+    "shot_count": 1,
+    "last_shot": "서브",
+    "last_hitter": "위쪽"
+   }
+  }
+ ]
+}

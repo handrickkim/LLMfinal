@@ -1,0 +1,11 @@
+{
+ "final_system": "B_s42/epoch2",
+ "adapter": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/B/runs/B_s42/adapters/epoch2",
+ "n_records": 170,
+ "expected_records": 170,
+ "stopped": null,
+ "load_seconds": 3.2,
+ "gen_seconds": 946.6,
+ "peak_reserved_gib": 4.23,
+ "at": "2026-12-05 02:35:36"
+}

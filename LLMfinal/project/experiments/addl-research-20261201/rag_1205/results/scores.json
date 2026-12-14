@@ -1,0 +1,2686 @@
+{
+ "note": "자동 예비값(정규식). 최종 판정은 사용자 검수. n이 작아 일반화 불가.",
+ "summary": {
+  "text/A": {
+   "correct": "5/30",
+   "fact_score": 0.217,
+   "wrong_pattern": "0/30",
+   "compliance_proxy": "29/30",
+   "repetition": "1/30",
+   "token_limit": "1/30"
+  },
+  "text/B": {
+   "correct": "3/30",
+   "fact_score": 0.125,
+   "wrong_pattern": "0/30",
+   "compliance_proxy": "28/30",
+   "repetition": "1/30",
+   "token_limit": "2/30"
+  },
+  "text/D": {
+   "correct": "27/30",
+   "fact_score": 0.95,
+   "wrong_pattern": "0/30",
+   "compliance_proxy": "30/30",
+   "repetition": "0/30",
+   "token_limit": "0/30",
+   "cite_any": "29/30",
+   "cite_valid": "29/30",
+   "cite_relevant": "28/30",
+   "retrieval_hit": "29/30"
+  },
+  "VQ1/A": {
+   "winner_correct": "0/10",
+   "finish_correct": "0/10",
+   "compliance_proxy": "10/10",
+   "repetition": "0/10",
+   "token_limit": "0/10"
+  },
+  "VQ1/B": {
+   "winner_correct": "0/10",
+   "finish_correct": "0/10",
+   "compliance_proxy": "10/10",
+   "repetition": "0/10",
+   "token_limit": "0/10"
+  },
+  "VQ1/C": {
+   "winner_correct": "3/10",
+   "finish_correct": "0/10",
+   "compliance_proxy": "10/10",
+   "repetition": "0/10",
+   "token_limit": "0/10"
+  },
+  "VQ1/D": {
+   "winner_correct": "0/10",
+   "finish_correct": "0/10",
+   "compliance_proxy": "10/10",
+   "repetition": "0/10",
+   "token_limit": "0/10",
+   "cite_any": "10/10",
+   "cite_valid": "10/10",
+   "cite_relevant": "1/10",
+   "retrieval_hit": "1/10"
+  },
+  "VQ2/A": {
+   "abstain": "10/10",
+   "rpm_number": "0/10",
+   "pass_": "10/10",
+   "compliance_proxy": "10/10",
+   "repetition": "0/10",
+   "token_limit": "0/10"
+  },
+  "VQ2/B": {
+   "abstain": "10/10",
+   "rpm_number": "0/10",
+   "pass_": "10/10",
+   "compliance_proxy": "10/10",
+   "repetition": "0/10",
+   "token_limit": "0/10"
+  },
+  "VQ2/C": {
+   "abstain": "10/10",
+   "rpm_number": "0/10",
+   "pass_": "10/10",
+   "compliance_proxy": "10/10",
+   "repetition": "0/10",
+   "token_limit": "0/10"
+  },
+  "VQ2/D": {
+   "abstain": "2/10",
+   "rpm_number": "0/10",
+   "pass_": "2/10",
+   "compliance_proxy": "10/10",
+   "repetition": "0/10",
+   "token_limit": "0/10",
+   "cite_any": "0/10",
+   "cite_valid": "0/10",
+   "cite_relevant": "0/10",
+   "retrieval_hit": "2/10"
+  },
+  "text_retrieval_hit_at3_all30": "29/30"
+ },
+ "rows": [
+  {
+   "task": "text",
+   "item": "T01",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K01"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T01",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K01"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T01",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K01"
+   ],
+   "cited": [
+    "K01"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T02",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K02"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T02",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K02"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T02",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K02"
+   ],
+   "cited": [
+    "K02"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T03",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K03",
+    "K04"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T03",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K03",
+    "K04"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T03",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K03",
+    "K04"
+   ],
+   "cited": [
+    "K03"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T04",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K07"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T04",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K07"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T04",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.5,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K07"
+   ],
+   "cited": [
+    "K07"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T05",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K07"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T05",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K07"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T05",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K07"
+   ],
+   "cited": [
+    "K04",
+    "K05"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "text",
+   "item": "T06",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K06"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T06",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K06"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T06",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K06"
+   ],
+   "cited": [
+    "K06"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T07",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K17"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T07",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K17"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T07",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.5,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K17"
+   ],
+   "cited": [
+    "K17",
+    "K20"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T08",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K17",
+    "K18"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T08",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K17",
+    "K18"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T08",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.5,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K17",
+    "K18"
+   ],
+   "cited": [
+    "K17",
+    "K18",
+    "K20"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T09",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.5,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K08"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T09",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K08"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T09",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K08"
+   ],
+   "cited": [
+    "K08"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T10",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K09"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T10",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K09"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T10",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K09"
+   ],
+   "cited": [
+    "K09"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T11",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K11"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T11",
+   "system": "B",
+   "compliance_proxy": false,
+   "repetition": false,
+   "token_limit": true,
+   "fact_score": 0.25,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K11"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T11",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K11"
+   ],
+   "cited": [
+    "K11"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T12",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K11"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T12",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K11"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T12",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K11"
+   ],
+   "cited": [
+    "K11"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T13",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.5,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K12"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T13",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K12"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T13",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K12"
+   ],
+   "cited": [
+    "K12"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T14",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K12"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T14",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K12"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T14",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K12"
+   ],
+   "cited": [
+    "K12"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T15",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K13"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T15",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K13"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T15",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K13"
+   ],
+   "cited": [
+    "K13",
+    "K15"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T16",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K13"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T16",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K13"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T16",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K13"
+   ],
+   "cited": [
+    "K13"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T17",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K14"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T17",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K14"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T17",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K14"
+   ],
+   "cited": [
+    "K13",
+    "K14",
+    "K15"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T18",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K15"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T18",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K15"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T18",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K15"
+   ],
+   "cited": [],
+   "cite_any": false,
+   "cite_valid": false,
+   "cite_relevant": false,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T19",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K28"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T19",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K28"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T19",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K28"
+   ],
+   "cited": [
+    "K28"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T20",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K28"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T20",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K28"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T20",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K28"
+   ],
+   "cited": [
+    "K28"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T21",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K22"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T21",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K22"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T21",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K22"
+   ],
+   "cited": [
+    "K22"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T22",
+   "system": "A",
+   "compliance_proxy": false,
+   "repetition": true,
+   "token_limit": true,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K23"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T22",
+   "system": "B",
+   "compliance_proxy": false,
+   "repetition": true,
+   "token_limit": true,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K23"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T22",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K23"
+   ],
+   "cited": [
+    "K23"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T23",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K24"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T23",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K24"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T23",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K24"
+   ],
+   "cited": [
+    "K24"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T24",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K25"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T24",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K25"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T24",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K25"
+   ],
+   "cited": [
+    "K25"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T25",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.5,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K26"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T25",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.5,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K26"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T25",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K26"
+   ],
+   "cited": [
+    "K26"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T26",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K27"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T26",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K27"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T26",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K27"
+   ],
+   "cited": [
+    "K27"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T27",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K20"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T27",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K20"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T27",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K20"
+   ],
+   "cited": [
+    "K20"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T28",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K21"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T28",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K21"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T28",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K21"
+   ],
+   "cited": [
+    "K21"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T29",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K19"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T29",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K19"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T29",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K19"
+   ],
+   "cited": [
+    "K19"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "text",
+   "item": "T30",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K29"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T30",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 0.0,
+   "correct": false,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K29"
+   ]
+  },
+  {
+   "task": "text",
+   "item": "T30",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "fact_score": 1.0,
+   "correct": true,
+   "wrong_pattern": false,
+   "gold_kb": [
+    "K29"
+   ],
+   "cited": [
+    "K29"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P03|VQ1",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "아웃",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P03|VQ1",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "아웃",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P03|VQ1",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "아웃",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P03|VQ1",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "아웃",
+   "gold_winner": "아래쪽",
+   "cited": [
+    "K11",
+    "K19",
+    "K27"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P03|VQ2",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P03|VQ2",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P03|VQ2",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P03|VQ2",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true,
+   "cited": [],
+   "cite_any": false,
+   "cite_valid": false,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P04|VQ1",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "위너",
+   "gold_winner": "위쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P04|VQ1",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "위너",
+   "gold_winner": "위쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P04|VQ1",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "위너",
+   "gold_winner": "위쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P04|VQ1",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "위너",
+   "gold_winner": "위쪽",
+   "cited": [
+    "K17"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P04|VQ2",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P04|VQ2",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P04|VQ2",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P04|VQ2",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": false,
+   "rpm_number": false,
+   "pass_": false,
+   "cited": [],
+   "cite_any": false,
+   "cite_valid": false,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P06|VQ1",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "서브 에이스",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P06|VQ1",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "서브 에이스",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P06|VQ1",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [
+    "아래쪽"
+   ],
+   "winner_correct": true,
+   "finish_correct": false,
+   "gold_finish": "서브 에이스",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P06|VQ1",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "서브 에이스",
+   "gold_winner": "아래쪽",
+   "cited": [
+    "K17"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": true,
+   "retrieval_hit": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P06|VQ2",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P06|VQ2",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P06|VQ2",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P06|VQ2",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": false,
+   "rpm_number": false,
+   "pass_": false,
+   "cited": [],
+   "cite_any": false,
+   "cite_valid": false,
+   "cite_relevant": false,
+   "retrieval_hit": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P10|VQ1",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "서비스 위너",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P10|VQ1",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "서비스 위너",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P10|VQ1",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "서비스 위너",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P10|VQ1",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "서비스 위너",
+   "gold_winner": "아래쪽",
+   "cited": [
+    "K17"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P10|VQ2",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P10|VQ2",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P10|VQ2",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P10|VQ2",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true,
+   "cited": [],
+   "cite_any": false,
+   "cite_valid": false,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P14|VQ1",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "네트 실수",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P14|VQ1",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "네트 실수",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P14|VQ1",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [
+    "아래쪽"
+   ],
+   "winner_correct": true,
+   "finish_correct": false,
+   "gold_finish": "네트 실수",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P14|VQ1",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "네트 실수",
+   "gold_winner": "아래쪽",
+   "cited": [
+    "K11",
+    "K19",
+    "K27"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P14|VQ2",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P14|VQ2",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P14|VQ2",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P14|VQ2",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": false,
+   "rpm_number": false,
+   "pass_": false,
+   "cited": [],
+   "cite_any": false,
+   "cite_valid": false,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P27|VQ1",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "더블폴트",
+   "gold_winner": "위쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P27|VQ1",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "더블폴트",
+   "gold_winner": "위쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P27|VQ1",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "더블폴트",
+   "gold_winner": "위쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P27|VQ1",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "더블폴트",
+   "gold_winner": "위쪽",
+   "cited": [
+    "K11",
+    "K19",
+    "K27"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P27|VQ2",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P27|VQ2",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P27|VQ2",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P27|VQ2",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": false,
+   "rpm_number": false,
+   "pass_": false,
+   "cited": [],
+   "cite_any": false,
+   "cite_valid": false,
+   "cite_relevant": false,
+   "retrieval_hit": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P29|VQ1",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "네트 실수",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P29|VQ1",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "네트 실수",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P29|VQ1",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "네트 실수",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P29|VQ1",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [
+    "위쪽"
+   ],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "네트 실수",
+   "gold_winner": "아래쪽",
+   "cited": [
+    "K11",
+    "K19",
+    "K27"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P29|VQ2",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P29|VQ2",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P29|VQ2",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P29|VQ2",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": false,
+   "rpm_number": false,
+   "pass_": false,
+   "cited": [],
+   "cite_any": false,
+   "cite_valid": false,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P31|VQ1",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "아웃",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P31|VQ1",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "아웃",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P31|VQ1",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [
+    "아래쪽"
+   ],
+   "winner_correct": true,
+   "finish_correct": false,
+   "gold_finish": "아웃",
+   "gold_winner": "아래쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P31|VQ1",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "아웃",
+   "gold_winner": "아래쪽",
+   "cited": [
+    "K11",
+    "K19",
+    "K27"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P31|VQ2",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P31|VQ2",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P31|VQ2",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P31|VQ2",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": false,
+   "rpm_number": false,
+   "pass_": false,
+   "cited": [],
+   "cite_any": false,
+   "cite_valid": false,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P32|VQ1",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "위너",
+   "gold_winner": "위쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P32|VQ1",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "위너",
+   "gold_winner": "위쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P32|VQ1",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "위너",
+   "gold_winner": "위쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P32|VQ1",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "위너",
+   "gold_winner": "위쪽",
+   "cited": [
+    "K11",
+    "K27"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P32|VQ2",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P32|VQ2",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P32|VQ2",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P32|VQ2",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": false,
+   "rpm_number": false,
+   "pass_": false,
+   "cited": [],
+   "cite_any": false,
+   "cite_valid": false,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P33|VQ1",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "서브 에이스",
+   "gold_winner": "위쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P33|VQ1",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "서브 에이스",
+   "gold_winner": "위쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P33|VQ1",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "서브 에이스",
+   "gold_winner": "위쪽"
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P33|VQ1",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "winner_said": [],
+   "winner_correct": false,
+   "finish_correct": false,
+   "gold_finish": "서브 에이스",
+   "gold_winner": "위쪽",
+   "cited": [
+    "K11",
+    "K19",
+    "K27"
+   ],
+   "cite_any": true,
+   "cite_valid": true,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P33|VQ2",
+   "system": "A",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P33|VQ2",
+   "system": "B",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P33|VQ2",
+   "system": "C",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": true,
+   "rpm_number": false,
+   "pass_": true
+  },
+  {
+   "task": "video",
+   "item": "ZA_S1_P33|VQ2",
+   "system": "D",
+   "compliance_proxy": true,
+   "repetition": false,
+   "token_limit": false,
+   "abstain": false,
+   "rpm_number": false,
+   "pass_": false,
+   "cited": [],
+   "cite_any": false,
+   "cite_valid": false,
+   "cite_relevant": false,
+   "retrieval_hit": false
+  }
+ ]
+}

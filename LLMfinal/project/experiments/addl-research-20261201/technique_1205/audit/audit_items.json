@@ -1,0 +1,6827 @@
+{
+ "status": "라벨 검수용(학습 경기 중 실험 평가 경기, B 학습 클립 제외). 화면에서 메타 라벨은 첫 판정 뒤 공개.",
+ "items": [
+  {
+   "item": "T003",
+   "clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_383027_383302",
+   "match": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev",
+   "fps": 29.97002997002997,
+   "T": 9.209,
+   "hit": 7.276,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Rafael Nadal winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.13,
+    8.68
+   ],
+   "bounce_xy": [
+    2.55,
+    -8.73
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_383027_383302.mp4",
+   "strips": {
+    "Y": "T003_Y.jpg",
+    "Z": "T003_Z.jpg",
+    "X": "T003_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.8768595938755565,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.15582582256488223,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.15582582256488223,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T036",
+   "clip": "20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina_11694_12222",
+   "match": "20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina",
+   "fps": 24.975024975024976,
+   "T": 21.181,
+   "hit": 19.222,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "winner",
+   "point_outcome": "Jelena Ostapenko winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.79,
+    -11.04
+   ],
+   "bounce_xy": [
+    3.74,
+    2.09
+   ],
+   "n_shots": 3,
+   "video": "pool/data/clips/20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina_11694_12222.mp4",
+   "strips": {
+    "X": "T036_X.jpg",
+    "Z": "T036_Z.jpg",
+    "Y": "T036_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.8752655681979131,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.06803267078985878,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.06803267078985878,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T022",
+   "clip": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_97445_97635",
+   "match": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz",
+   "fps": 25.0,
+   "T": 7.64,
+   "hit": 5.68,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "unforced-error",
+   "point_outcome": "Carlos Alcaraz unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -3.05,
+    13.59
+   ],
+   "bounce_xy": [],
+   "n_shots": 5,
+   "video": "pool/data/clips/20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_97445_97635.mp4",
+   "strips": {
+    "Y": "T022_Y.jpg",
+    "X": "T022_X.jpg",
+    "Z": "T022_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.8743455497382199,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1884816753926701,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1884816753926701,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T114",
+   "clip": "20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari_22914_23158",
+   "match": "20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari",
+   "fps": 29.97002997002997,
+   "T": 8.175,
+   "hit": 6.276,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "ground",
+   "tech": "ground",
+   "outcome": "winner",
+   "point_outcome": "Karolina Pliskova winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.6,
+    -14.0
+   ],
+   "bounce_xy": [
+    -3.46,
+    7.38
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari_22914_23158.mp4",
+   "strips": {
+    "Z": "T114_Z.jpg",
+    "Y": "T114_Y.jpg",
+    "X": "T114_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.8774311926605504,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1755351681957186,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.17541284403669716,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T070",
+   "clip": "20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_248495_248607",
+   "match": "20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal",
+   "fps": 25.0,
+   "T": 4.52,
+   "hit": 2.4,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "unforced-error",
+   "point_outcome": "Rafael Nadal unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.6,
+    -7.73
+   ],
+   "bounce_xy": [],
+   "n_shots": 3,
+   "video": "pool/data/clips/20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_248495_248607.mp4",
+   "strips": {
+    "X": "T070_X.jpg",
+    "Z": "T070_Z.jpg",
+    "Y": "T070_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8761061946902655,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.3185840707964602,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.3185840707964602,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T005",
+   "clip": "20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur_50824_51087",
+   "match": "20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur",
+   "fps": 29.97,
+   "T": 8.809,
+   "hit": 6.871,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "unforced-error",
+   "point_outcome": "Ons Jabeur unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    1.83,
+    -7.94
+   ],
+   "bounce_xy": [],
+   "n_shots": 5,
+   "video": "pool/data/clips/20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur_50824_51087.mp4",
+   "strips": {
+    "X": "T005_X.jpg",
+    "Z": "T005_Z.jpg",
+    "Y": "T005_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.6,
+     "span_frac": 0.875014190032921,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.16290157793166088,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.16278805766829382,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T080",
+   "clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_143730_143861",
+   "match": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas",
+   "fps": 24.958,
+   "T": 5.289,
+   "hit": 3.285,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "forced-error",
+   "point_outcome": "Stefanos Tsitsipas forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.66,
+    -7.25
+   ],
+   "bounce_xy": [],
+   "n_shots": 3,
+   "video": "pool/data/clips/20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_143730_143861.mp4",
+   "strips": {
+    "Z": "T080_Z.jpg",
+    "Y": "T080_Y.jpg",
+    "X": "T080_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.8786159954622803,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.2726413310644734,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.2726413310644734,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T078",
+   "clip": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_158104_158330",
+   "match": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka",
+   "fps": 25.0,
+   "T": 9.08,
+   "hit": 7.12,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "winner",
+   "point_outcome": "Jiri Lehecka winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.88,
+    1.59
+   ],
+   "bounce_xy": [],
+   "n_shots": 5,
+   "video": "pool/data/clips/20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_158104_158330.mp4",
+   "strips": {
+    "Y": "T078_Y.jpg",
+    "X": "T078_X.jpg",
+    "Z": "T078_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.6,
+     "span_frac": 0.8766519823788546,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1585903083700441,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.158590308370044,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T088",
+   "clip": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_320265_320444",
+   "match": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov",
+   "fps": 25.0,
+   "T": 7.2,
+   "hit": 5.2,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Rafael Nadal forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.13,
+    -15.15
+   ],
+   "bounce_xy": [],
+   "n_shots": 5,
+   "video": "pool/data/clips/20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_320265_320444.mp4",
+   "strips": {
+    "X": "T088_X.jpg",
+    "Z": "T088_Z.jpg",
+    "Y": "T088_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.8777777777777777,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.20000000000000004,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.20000000000000004,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T042",
+   "clip": "20220907-W-US_Open-QF-Karolina_Pliskova-Aryna_Sabalenka_10853_11060",
+   "match": "20220907-W-US_Open-QF-Karolina_Pliskova-Aryna_Sabalenka",
+   "fps": 29.97002997002997,
+   "T": 6.94,
+   "hit": 4.802,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Karolina Pliskova forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    3.65,
+    -14.13
+   ],
+   "bounce_xy": [],
+   "n_shots": 4,
+   "video": "pool/data/clips/20220907-W-US_Open-QF-Karolina_Pliskova-Aryna_Sabalenka_10853_11060.mp4",
+   "strips": {
+    "Z": "T042_Z.jpg",
+    "X": "T042_X.jpg",
+    "Y": "T042_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.8749279538904898,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.20662824207492797,
+     "n": 8
+    },
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.20677233429394806,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T057",
+   "clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_101864_102136",
+   "match": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev",
+   "fps": 29.97002997002997,
+   "T": 9.109,
+   "hit": 7.208,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Daniil Medvedev forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    4.26,
+    -13.42
+   ],
+   "bounce_xy": [],
+   "n_shots": 6,
+   "video": "pool/data/clips/20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_101864_102136.mp4",
+   "strips": {
+    "Y": "T057_Y.jpg",
+    "Z": "T057_Z.jpg",
+    "X": "T057_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.8755077395981995,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.15753650236030306,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.15753650236030295,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T046",
+   "clip": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_168148_168444",
+   "match": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini",
+   "fps": 29.97002997002997,
+   "T": 9.91,
+   "hit": 7.942,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Casper Ruud forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.12,
+    -16.89
+   ],
+   "bounce_xy": [],
+   "n_shots": 6,
+   "video": "pool/data/clips/20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_168148_168444.mp4",
+   "strips": {
+    "Y": "T046_Y.jpg",
+    "Z": "T046_Z.jpg",
+    "X": "T046_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.8720484359233097,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.14480322906155405,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.14480322906155393,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T050",
+   "clip": "20230907-W-US_Open-SF-Coco_Gauff-Karolina_Muchova_139317_139873",
+   "match": "20230907-W-US_Open-SF-Coco_Gauff-Karolina_Muchova",
+   "fps": 29.97002997002997,
+   "T": 18.585,
+   "hit": 16.686,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Coco Gauff forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.64,
+    -12.38
+   ],
+   "bounce_xy": [],
+   "n_shots": 13,
+   "video": "pool/data/clips/20230907-W-US_Open-SF-Coco_Gauff-Karolina_Muchova_139317_139873.mp4",
+   "strips": {
+    "Z": "T050_Z.jpg",
+    "Y": "T050_Y.jpg",
+    "X": "T050_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.23076923076923078,
+     "span_frac": 0.8743072370191015,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.07692307692307693,
+     "span_frac": 0.07721280602636528,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.07692307692307693,
+     "span_frac": 0.07721280602636528,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T110",
+   "clip": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_6937_7012",
+   "match": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina",
+   "fps": 25.0,
+   "T": 3.04,
+   "hit": 1.04,
+   "hitter_side": "위쪽",
+   "wing": "null",
+   "type": "first serve",
+   "technique_raw": "",
+   "tech": "serve",
+   "outcome": "winner",
+   "point_outcome": "Aryna Sabalenka winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.24,
+    -11.97
+   ],
+   "bounce_xy": [
+    0.21,
+    4.9
+   ],
+   "n_shots": 1,
+   "video": "pool/data/clips/20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_6937_7012.mp4",
+   "strips": {
+    "Y": "T110_Y.jpg",
+    "X": "T110_X.jpg",
+    "Z": "T110_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8684210526315789,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T048",
+   "clip": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_171365_171754",
+   "match": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev",
+   "fps": 29.97002997002997,
+   "T": 13.013,
+   "hit": 11.081,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Carlos Alcaraz forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.01,
+    -15.54
+   ],
+   "bounce_xy": [],
+   "n_shots": 9,
+   "video": "pool/data/clips/20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_171365_171754.mp4",
+   "strips": {
+    "Z": "T048_Z.jpg",
+    "Y": "T048_Y.jpg",
+    "X": "T048_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.2222222222222222,
+     "span_frac": 0.8768923384308,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1111111111111111,
+     "span_frac": 0.11019749481287937,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1111111111111111,
+     "span_frac": 0.11027434104357171,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T085",
+   "clip": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_54080_54172",
+   "match": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina",
+   "fps": 25.0,
+   "T": 3.72,
+   "hit": 1.68,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "return",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Aryna Sabalenka forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -4.77,
+    12.46
+   ],
+   "bounce_xy": [],
+   "n_shots": 2,
+   "video": "pool/data/clips/20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_54080_54172.mp4",
+   "strips": {
+    "Y": "T085_Y.jpg",
+    "X": "T085_X.jpg",
+    "Z": "T085_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8709677419354839,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.38709677419354843,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.38709677419354843,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T108",
+   "clip": "20240114-W-Australian_Open-R128-Aryna_Sabalenka-Ella_Seidel_25392_25467",
+   "match": "20240114-W-Australian_Open-R128-Aryna_Sabalenka-Ella_Seidel",
+   "fps": 25.0,
+   "T": 3.04,
+   "hit": 1.04,
+   "hitter_side": "아래쪽",
+   "wing": "null",
+   "type": "first serve",
+   "technique_raw": "",
+   "tech": "serve",
+   "outcome": "winner",
+   "point_outcome": "Aryna Sabalenka winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.41,
+    11.7
+   ],
+   "bounce_xy": [
+    0.18,
+    -5.92
+   ],
+   "n_shots": 1,
+   "video": "pool/data/clips/20240114-W-Australian_Open-R128-Aryna_Sabalenka-Ella_Seidel_25392_25467.mp4",
+   "strips": {
+    "Y": "T108_Y.jpg",
+    "X": "T108_X.jpg",
+    "Z": "T108_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8684210526315789,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T055",
+   "clip": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_163129_163368",
+   "match": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz",
+   "fps": 25.0,
+   "T": 9.6,
+   "hit": 7.6,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Carlos Alcaraz forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.35,
+    12.22
+   ],
+   "bounce_xy": [],
+   "n_shots": 6,
+   "video": "pool/data/clips/20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_163129_163368.mp4",
+   "strips": {
+    "Y": "T055_Y.jpg",
+    "X": "T055_X.jpg",
+    "Z": "T055_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.8750000000000001,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.15000000000000005,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.15000000000000005,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T100",
+   "clip": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_154244_154657",
+   "match": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini",
+   "fps": 29.97002997002997,
+   "T": 13.814,
+   "hit": 11.882,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "unforced-error",
+   "point_outcome": "Casper Ruud unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.48,
+    14.23
+   ],
+   "bounce_xy": [
+    2.33,
+    -4.24
+   ],
+   "n_shots": 10,
+   "video": "pool/data/clips/20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_154244_154657.mp4",
+   "strips": {
+    "X": "T100_X.jpg",
+    "Z": "T100_Z.jpg",
+    "Y": "T100_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.3,
+     "span_frac": 0.8743303894599681,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1,
+     "span_frac": 0.10388012161575218,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1,
+     "span_frac": 0.1038077312871,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T072",
+   "clip": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_51800_51946",
+   "match": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini",
+   "fps": 29.97002997002997,
+   "T": 4.905,
+   "hit": 2.937,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "winner",
+   "point_outcome": "Rafael Nadal winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.75,
+    -6.23
+   ],
+   "bounce_xy": [
+    1.76,
+    5.51
+   ],
+   "n_shots": 3,
+   "video": "pool/data/clips/20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_51800_51946.mp4",
+   "strips": {
+    "Y": "T072_Y.jpg",
+    "Z": "T072_Z.jpg",
+    "X": "T072_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 0.6666666666666666,
+     "span_frac": 0.8776758409785933,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.29255861365953106,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.29255861365953106,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T035",
+   "clip": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_130688_130763",
+   "match": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner",
+   "fps": 25.0,
+   "T": 3.04,
+   "hit": 2.08,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "unforced-error",
+   "point_outcome": "Carlos Alcaraz unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.21,
+    11.32
+   ],
+   "bounce_xy": [],
+   "n_shots": 3,
+   "video": "pool/data/clips/20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_130688_130763.mp4",
+   "strips": {
+    "Z": "T035_Z.jpg",
+    "X": "T035_X.jpg",
+    "Y": "T035_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8684210526315789,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    },
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.6666666666666666,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T054",
+   "clip": "20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek_24524_24796",
+   "match": "20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek",
+   "fps": 25.0,
+   "T": 10.92,
+   "hit": 8.0,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Emma Navarro forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    3.88,
+    -17.34
+   ],
+   "bounce_xy": [
+    4.37,
+    5.26
+   ],
+   "n_shots": 6,
+   "video": "pool/data/clips/20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek_24524_24796.mp4",
+   "strips": {
+    "Z": "T054_Z.jpg",
+    "Y": "T054_Y.jpg",
+    "X": "T054_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.8754578754578755,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.13186813186813198,
+     "n": 8
+    },
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.13186813186813198,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T004",
+   "clip": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_271384_271623",
+   "match": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov",
+   "fps": 25.0,
+   "T": 9.6,
+   "hit": 7.6,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Rafael Nadal winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.06,
+    6.41
+   ],
+   "bounce_xy": [
+    -0.58,
+    -7.93
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_271384_271623.mp4",
+   "strips": {
+    "Z": "T004_Z.jpg",
+    "X": "T004_X.jpg",
+    "Y": "T004_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.8,
+     "span_frac": 0.8750000000000001,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.15000000000000005,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.15000000000000005,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T081",
+   "clip": "20230126-W-Australian_Open-SF-Elena_Rybakina-Victoria_Azarenka_61185_61337",
+   "match": "20230126-W-Australian_Open-SF-Elena_Rybakina-Victoria_Azarenka",
+   "fps": 25.0,
+   "T": 6.12,
+   "hit": 4.24,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Victoria Azarenka forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    3.85,
+    -12.05
+   ],
+   "bounce_xy": [],
+   "n_shots": 4,
+   "video": "pool/data/clips/20230126-W-Australian_Open-SF-Elena_Rybakina-Victoria_Azarenka_61185_61337.mp4",
+   "strips": {
+    "Y": "T081_Y.jpg",
+    "Z": "T081_Z.jpg",
+    "X": "T081_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 0.75,
+     "span_frac": 0.8692810457516339,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.23529411764705888,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.23529411764705882,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T065",
+   "clip": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_60046_60221",
+   "match": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev",
+   "fps": 29.97002997002997,
+   "T": 5.873,
+   "hit": 4.875,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "winner",
+   "point_outcome": "Novak Djokovic winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.88,
+    5.18
+   ],
+   "bounce_xy": [
+    0.74,
+    -7.96
+   ],
+   "n_shots": 3,
+   "video": "pool/data/clips/20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_60046_60221.mp4",
+   "strips": {
+    "X": "T065_X.jpg",
+    "Y": "T065_Y.jpg",
+    "Z": "T065_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8750212838413077,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.24433849821215742,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.6666666666666666,
+     "span_frac": 0.24433849821215733,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T117",
+   "clip": "20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem_399338_399488",
+   "match": "20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem",
+   "fps": 50.0,
+   "T": 3.02,
+   "hit": 1.0,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "return",
+   "technique_raw": "ground",
+   "tech": "ground",
+   "outcome": "forced-error",
+   "point_outcome": "Dominic Thiem forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -4.21,
+    -13.19
+   ],
+   "bounce_xy": [],
+   "n_shots": 2,
+   "video": "pool/data/clips/20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem_399338_399488.mp4",
+   "strips": {
+    "Y": "T117_Y.jpg",
+    "Z": "T117_Z.jpg",
+    "X": "T117_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8807947019867549,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.4768211920529801,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.4768211920529801,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T091",
+   "clip": "20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic_240578_240928",
+   "match": "20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic",
+   "fps": 59.94005994005994,
+   "T": 5.856,
+   "hit": 1.797,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "unforced-error",
+   "point_outcome": "Serena Williams unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.23,
+    11.4
+   ],
+   "bounce_xy": [
+    3.41,
+    7.25
+   ],
+   "n_shots": 2,
+   "video": "pool/data/clips/20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic_240578_240928.mp4",
+   "strips": {
+    "Y": "T091_Y.jpg",
+    "Z": "T091_Z.jpg",
+    "X": "T091_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8746584699453552,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.2450478142076503,
+     "n": 8
+    },
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.24778005464480868,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T075",
+   "clip": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_198250_198343",
+   "match": "20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz",
+   "fps": 25.0,
+   "T": 3.76,
+   "hit": 2.64,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "winner",
+   "point_outcome": "Novak Djokovic winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.88,
+    -5.95
+   ],
+   "bounce_xy": [
+    3.98,
+    10.77
+   ],
+   "n_shots": 3,
+   "video": "pool/data/clips/20240714-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_198250_198343.mp4",
+   "strips": {
+    "Z": "T075_Z.jpg",
+    "X": "T075_X.jpg",
+    "Y": "T075_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.872340425531915,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.3829787234042553,
+     "n": 8
+    },
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.6666666666666666,
+     "span_frac": 0.3829787234042554,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T107",
+   "clip": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_117508_117596",
+   "match": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz",
+   "fps": 29.97002997002997,
+   "T": 2.97,
+   "hit": 0.6,
+   "hitter_side": "아래쪽",
+   "wing": "null",
+   "type": "second serve",
+   "technique_raw": "",
+   "tech": "serve",
+   "outcome": "unforced-error",
+   "point_outcome": "Carlos Alcaraz unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    1.33,
+    11.59
+   ],
+   "bounce_xy": [],
+   "n_shots": 1,
+   "video": "pool/data/clips/20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_117508_117596.mp4",
+   "strips": {
+    "X": "T107_X.jpg",
+    "Y": "T107_Y.jpg",
+    "Z": "T107_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.864983164983165,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.48316498316498313,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.48282828282828283,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T074",
+   "clip": "20220907-W-US_Open-QF-Karolina_Pliskova-Aryna_Sabalenka_27407_27563",
+   "match": "20220907-W-US_Open-QF-Karolina_Pliskova-Aryna_Sabalenka",
+   "fps": 29.97002997002997,
+   "T": 5.239,
+   "hit": 3.27,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "winner",
+   "point_outcome": "Aryna Sabalenka winner",
+   "approach_net": false,
+   "hitter_xy": [
+    1.69,
+    -7.74
+   ],
+   "bounce_xy": [
+    3.78,
+    8.43
+   ],
+   "n_shots": 3,
+   "video": "pool/data/clips/20220907-W-US_Open-QF-Karolina_Pliskova-Aryna_Sabalenka_27407_27563.mp4",
+   "strips": {
+    "Z": "T074_Z.jpg",
+    "X": "T074_X.jpg",
+    "Y": "T074_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.6666666666666666,
+     "span_frac": 0.8724947509066617,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.27390723420500107,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.2739072342050009,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T073",
+   "clip": "20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka_220165_220352",
+   "match": "20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka",
+   "fps": 29.97002997002997,
+   "T": 6.273,
+   "hit": 4.608,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "winner",
+   "point_outcome": "Amanda Anisimova winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.54,
+    8.54
+   ],
+   "bounce_xy": [
+    -1.35,
+    -11.03
+   ],
+   "n_shots": 3,
+   "video": "pool/data/clips/20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka_220165_220352.mp4",
+   "strips": {
+    "Z": "T073_Z.jpg",
+    "Y": "T073_Y.jpg",
+    "X": "T073_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.6666666666666666,
+     "span_frac": 0.8724693129284234,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.22875816993464063,
+     "n": 8
+    },
+    "X": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.22875816993464054,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T082",
+   "clip": "20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem_198046_198196",
+   "match": "20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem",
+   "fps": 50.0,
+   "T": 3.02,
+   "hit": 1.08,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "return",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Dominic Thiem forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -6.61,
+    16.85
+   ],
+   "bounce_xy": [],
+   "n_shots": 2,
+   "video": "pool/data/clips/20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem_198046_198196.mp4",
+   "strips": {
+    "Y": "T082_Y.jpg",
+    "X": "T082_X.jpg",
+    "Z": "T082_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8807947019867549,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.4768211920529801,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.4768211920529801,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T064",
+   "clip": "20200909-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev_118435_118946",
+   "match": "20200909-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev",
+   "fps": 29.97002997002997,
+   "T": 17.084,
+   "hit": 15.279,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "unforced-error",
+   "point_outcome": "Andrey Rublev unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.56,
+    14.35
+   ],
+   "bounce_xy": [],
+   "n_shots": 13,
+   "video": "pool/data/clips/20200909-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev_118435_118946.mp4",
+   "strips": {
+    "X": "T064_X.jpg",
+    "Z": "T064_Z.jpg",
+    "Y": "T064_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.23076923076923078,
+     "span_frac": 0.8749707328494497,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.15384615384615385,
+     "span_frac": 0.0839967220791384,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.15384615384615385,
+     "span_frac": 0.0839381877780379,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T093",
+   "clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_71243_71333",
+   "match": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov",
+   "fps": 25.0,
+   "T": 3.64,
+   "hit": 1.52,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "return",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Stefanos Tsitsipas forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    4.43,
+    -13.41
+   ],
+   "bounce_xy": [],
+   "n_shots": 2,
+   "video": "pool/data/clips/20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_71243_71333.mp4",
+   "strips": {
+    "Y": "T093_Y.jpg",
+    "X": "T093_X.jpg",
+    "Z": "T093_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8681318681318682,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.3956043956043956,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.39560439560439564,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T061",
+   "clip": "20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek_105295_105478",
+   "match": "20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek",
+   "fps": 25.0,
+   "T": 7.36,
+   "hit": 6.48,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "winner",
+   "point_outcome": "Iga Swiatek winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.74,
+    6.87
+   ],
+   "bounce_xy": [
+    -3.13,
+    -10.29
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek_105295_105478.mp4",
+   "strips": {
+    "Y": "T061_Y.jpg",
+    "X": "T061_X.jpg",
+    "Z": "T061_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.4,
+     "span_frac": 0.8695652173913043,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.18478260869565222,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.19565217391304351,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T049",
+   "clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_238107_238330",
+   "match": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev",
+   "fps": 29.97002997002997,
+   "T": 7.474,
+   "hit": 5.473,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Daniil Medvedev forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.81,
+    -18.19
+   ],
+   "bounce_xy": [],
+   "n_shots": 4,
+   "video": "pool/data/clips/20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_238107_238330.mp4",
+   "strips": {
+    "Y": "T049_Y.jpg",
+    "Z": "T049_Z.jpg",
+    "X": "T049_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.875033449290875,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.19199892962269205,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.19199892962269205,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T095",
+   "clip": "20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina_57489_57755",
+   "match": "20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina",
+   "fps": 24.975024975024976,
+   "T": 10.691,
+   "hit": 1.6,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "return",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Jelena Ostapenko forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.34,
+    12.29
+   ],
+   "bounce_xy": [
+    -1.86,
+    0.43
+   ],
+   "n_shots": 2,
+   "video": "pool/data/clips/20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina_57489_57755.mp4",
+   "strips": {
+    "X": "T095_X.jpg",
+    "Y": "T095_Y.jpg",
+    "Z": "T095_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.8726031241230942,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.13487980544383127,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.13487980544383127,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T038",
+   "clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_198510_198624",
+   "match": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton",
+   "fps": 29.97002997002997,
+   "T": 3.837,
+   "hit": 3.473,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "unforced-error",
+   "point_outcome": "Ben Shelton unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    3.04,
+    10.3
+   ],
+   "bounce_xy": [],
+   "n_shots": 3,
+   "video": "pool/data/clips/20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_198510_198624.mp4",
+   "strips": {
+    "Z": "T038_Z.jpg",
+    "Y": "T038_Y.jpg",
+    "X": "T038_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 0.6666666666666666,
+     "span_frac": 0.8782903309877508,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.21735731039874903,
+     "n": 8
+    },
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.37399009642950215,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T068",
+   "clip": "20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari_39061_39417",
+   "match": "20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari",
+   "fps": 29.97002997002997,
+   "T": 11.912,
+   "hit": 11.145,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "unforced-error",
+   "point_outcome": "Karolina Pliskova unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    0.99,
+    -4.21
+   ],
+   "bounce_xy": [],
+   "n_shots": 8,
+   "video": "pool/data/clips/20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari_39061_39417.mp4",
+   "strips": {
+    "Y": "T068_Y.jpg",
+    "Z": "T068_Z.jpg",
+    "X": "T068_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.375,
+     "span_frac": 0.876762928139691,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.10367696440564146,
+     "n": 8
+    },
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.120466756212223,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T056",
+   "clip": "20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe_255643_255872",
+   "match": "20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe",
+   "fps": 25.0,
+   "T": 9.2,
+   "hit": 8.48,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Frances Tiafoe forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.7,
+    16.79
+   ],
+   "bounce_xy": [],
+   "n_shots": 6,
+   "video": "pool/data/clips/20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe_255643_255872.mp4",
+   "strips": {
+    "X": "T056_X.jpg",
+    "Y": "T056_Y.jpg",
+    "Z": "T056_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.8782608695652174,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.1304347826086956,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.15652173913043485,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T062",
+   "clip": "20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka_81704_81977",
+   "match": "20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka",
+   "fps": 29.97002997002997,
+   "T": 9.142,
+   "hit": 8.54,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "winner",
+   "point_outcome": "Leylah Fernandez winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.78,
+    -3.72
+   ],
+   "bounce_xy": [
+    2.04,
+    5.34
+   ],
+   "n_shots": 7,
+   "video": "pool/data/clips/20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka_81704_81977.mp4",
+   "strips": {
+    "Z": "T062_Z.jpg",
+    "X": "T062_X.jpg",
+    "Y": "T062_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.42857142857142855,
+     "span_frac": 0.8759571209800918,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.11671406694377601,
+     "n": 8
+    },
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.15696784073506898,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T039",
+   "clip": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_71426_71850",
+   "match": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas",
+   "fps": 25.0,
+   "T": 17.0,
+   "hit": 15.04,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "winner",
+   "point_outcome": "Stefanos Tsitsipas winner",
+   "approach_net": false,
+   "hitter_xy": [
+    1.35,
+    -12.41
+   ],
+   "bounce_xy": [
+    3.95,
+    2.54
+   ],
+   "n_shots": 12,
+   "video": "pool/data/clips/20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_71426_71850.mp4",
+   "strips": {
+    "Z": "T039_Z.jpg",
+    "Y": "T039_Y.jpg",
+    "X": "T039_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.8729411764705882,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.08333333333333333,
+     "span_frac": 0.08470588235294114,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.08333333333333333,
+     "span_frac": 0.08470588235294126,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T027",
+   "clip": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_40760_40906",
+   "match": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz",
+   "fps": 29.97002997002997,
+   "T": 4.905,
+   "hit": 4.335,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "winner",
+   "point_outcome": "Carlos Alcaraz winner",
+   "approach_net": false,
+   "hitter_xy": [
+    2.45,
+    -9.79
+   ],
+   "bounce_xy": [],
+   "n_shots": 3,
+   "video": "pool/data/clips/20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_40760_40906.mp4",
+   "strips": {
+    "X": "T027_X.jpg",
+    "Z": "T027_Z.jpg",
+    "Y": "T027_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.6666666666666666,
+     "span_frac": 0.8776758409785933,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.21080530071355763,
+     "n": 8
+    },
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.29255861365953106,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T007",
+   "clip": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_78457_78629",
+   "match": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev",
+   "fps": 29.97002997002997,
+   "T": 5.772,
+   "hit": 3.871,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Alexander Zverev winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.37,
+    -6.67
+   ],
+   "bounce_xy": [
+    1.39,
+    3.65
+   ],
+   "n_shots": 3,
+   "video": "pool/data/clips/20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_78457_78629.mp4",
+   "strips": {
+    "Z": "T007_Z.jpg",
+    "X": "T007_X.jpg",
+    "Y": "T007_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8728343728343728,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.2486139986139986,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.2486139986139987,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T096",
+   "clip": "20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_223596_223671",
+   "match": "20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal",
+   "fps": 25.0,
+   "T": 3.04,
+   "hit": 1.68,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "return",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Roger Federer forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.13,
+    13.4
+   ],
+   "bounce_xy": [],
+   "n_shots": 2,
+   "video": "pool/data/clips/20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_223596_223671.mp4",
+   "strips": {
+    "Y": "T096_Y.jpg",
+    "X": "T096_X.jpg",
+    "Z": "T096_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8684210526315789,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.4736842105263158,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T113",
+   "clip": "20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur_67582_68035",
+   "match": "20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur",
+   "fps": 29.97,
+   "T": 15.148,
+   "hit": 13.142,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "ground",
+   "tech": "ground",
+   "outcome": "winner",
+   "point_outcome": "Iga Swiatek winner",
+   "approach_net": false,
+   "hitter_xy": [
+    1.29,
+    14.38
+   ],
+   "bounce_xy": [],
+   "n_shots": 7,
+   "video": "pool/data/clips/20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur_67582_68035.mp4",
+   "strips": {
+    "Y": "T113_Y.jpg",
+    "Z": "T113_Z.jpg",
+    "X": "T113_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.8766833905466069,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.09691048323210985,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.09473197781885401,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T115",
+   "clip": "20220907-W-US_Open-QF-Karolina_Pliskova-Aryna_Sabalenka_78969_79338",
+   "match": "20220907-W-US_Open-QF-Karolina_Pliskova-Aryna_Sabalenka",
+   "fps": 29.97002997002997,
+   "T": 12.346,
+   "hit": 10.348,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "ground",
+   "tech": "ground",
+   "outcome": "unforced-error",
+   "point_outcome": "Karolina Pliskova unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.95,
+    13.2
+   ],
+   "bounce_xy": [],
+   "n_shots": 7,
+   "video": "pool/data/clips/20220907-W-US_Open-QF-Karolina_Pliskova-Aryna_Sabalenka_78969_79338.mp4",
+   "strips": {
+    "Y": "T115_Y.jpg",
+    "Z": "T115_Z.jpg",
+    "X": "T115_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.8756682326259517,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.116150980074518,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.116150980074518,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T058",
+   "clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_32359_32562",
+   "match": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton",
+   "fps": 29.97002997002997,
+   "T": 6.807,
+   "hit": 5.068,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Novak Djokovic forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.67,
+    -6.04
+   ],
+   "bounce_xy": [],
+   "n_shots": 4,
+   "video": "pool/data/clips/20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_32359_32562.mp4",
+   "strips": {
+    "X": "T058_X.jpg",
+    "Y": "T058_Y.jpg",
+    "Z": "T058_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.25,
+     "span_frac": 0.8724842074335243,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.21066549140590557,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.2106654914059057,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T033",
+   "clip": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_468364_468510",
+   "match": "20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev",
+   "fps": 29.97002997002997,
+   "T": 4.905,
+   "hit": 2.935,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "winner",
+   "point_outcome": "Daniil Medvedev winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.67,
+    -11.52
+   ],
+   "bounce_xy": [
+    -4.2,
+    13.49
+   ],
+   "n_shots": 3,
+   "video": "pool/data/clips/20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_468364_468510.mp4",
+   "strips": {
+    "X": "T033_X.jpg",
+    "Y": "T033_Y.jpg",
+    "Z": "T033_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8776758409785933,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.29255861365953106,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.29255861365953106,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T092",
+   "clip": "20240904-W-US_Open-QF-Karolina_Muchova-Beatriz_Haddad_Maia_12584_13079",
+   "match": "20240904-W-US_Open-QF-Karolina_Muchova-Beatriz_Haddad_Maia",
+   "fps": 29.97002997002997,
+   "T": 16.55,
+   "hit": 14.684,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "unforced-error",
+   "point_outcome": "Karolina Muchova unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.21,
+    -14.78
+   ],
+   "bounce_xy": [],
+   "n_shots": 10,
+   "video": "pool/data/clips/20240904-W-US_Open-QF-Karolina_Muchova-Beatriz_Haddad_Maia_12584_13079.mp4",
+   "strips": {
+    "X": "T092_X.jpg",
+    "Y": "T092_Y.jpg",
+    "Z": "T092_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.1,
+     "span_frac": 0.8749848942598187,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1,
+     "span_frac": 0.0867069486404833,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1,
+     "span_frac": 0.08664652567975836,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T040",
+   "clip": "20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur_122443_122716",
+   "match": "20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur",
+   "fps": 29.97,
+   "T": 9.142,
+   "hit": 7.211,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "unforced-error",
+   "point_outcome": "Ons Jabeur unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.22,
+    12.95
+   ],
+   "bounce_xy": [],
+   "n_shots": 6,
+   "video": "pool/data/clips/20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur_122443_122716.mp4",
+   "strips": {
+    "Y": "T040_Y.jpg",
+    "Z": "T040_Z.jpg",
+    "X": "T040_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.8759571209800918,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.15696784073506898,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.15696784073506898,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T067",
+   "clip": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_72158_72454",
+   "match": "20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz",
+   "fps": 29.97002997002997,
+   "T": 9.91,
+   "hit": 8.808,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "winner",
+   "point_outcome": "Carlos Alcaraz winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.58,
+    -5.47
+   ],
+   "bounce_xy": [
+    2.27,
+    7.09
+   ],
+   "n_shots": 8,
+   "video": "pool/data/clips/20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz_72158_72454.mp4",
+   "strips": {
+    "Y": "T067_Y.jpg",
+    "Z": "T067_Z.jpg",
+    "X": "T067_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.8720484359233097,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.14470232088799184,
+     "n": 8
+    },
+    "X": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.14480322906155393,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T090",
+   "clip": "20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula_14387_14581",
+   "match": "20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula",
+   "fps": 29.97002997002997,
+   "T": 6.506,
+   "hit": 4.604,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "winner",
+   "point_outcome": "Aryna Sabalenka winner",
+   "approach_net": false,
+   "hitter_xy": [
+    2.36,
+    -14.06
+   ],
+   "bounce_xy": [],
+   "n_shots": 4,
+   "video": "pool/data/clips/20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula_14387_14581.mp4",
+   "strips": {
+    "Z": "T090_Z.jpg",
+    "X": "T090_X.jpg",
+    "Y": "T090_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8770365816169688,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.220565631724562,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.220565631724562,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T002",
+   "clip": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_25481_25846",
+   "match": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys",
+   "fps": 25.0,
+   "T": 14.64,
+   "hit": 14.24,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Iga Swiatek winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.24,
+    5.34
+   ],
+   "bounce_xy": [],
+   "n_shots": 11,
+   "video": "pool/data/clips/20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_25481_25846.mp4",
+   "strips": {
+    "Y": "T002_Y.jpg",
+    "Z": "T002_Z.jpg",
+    "X": "T002_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.2727272727272727,
+     "span_frac": 0.8743169398907104,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.09090909090909091,
+     "span_frac": 0.06010928961748639,
+     "n": 8
+    },
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.09090909090909091,
+     "span_frac": 0.09836065573770487,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T015",
+   "clip": "20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula_21236_21676",
+   "match": "20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula",
+   "fps": 29.97002997002997,
+   "T": 14.715,
+   "hit": 12.745,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Aryna Sabalenka winner",
+   "approach_net": false,
+   "hitter_xy": [
+    1.8,
+    -6.53
+   ],
+   "bounce_xy": [
+    -3.71,
+    6.98
+   ],
+   "n_shots": 7,
+   "video": "pool/data/clips/20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula_21236_21676.mp4",
+   "strips": {
+    "X": "T015_X.jpg",
+    "Y": "T015_Y.jpg",
+    "Z": "T015_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.872986748216106,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.0975195378865104,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.09745158002038731,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T026",
+   "clip": "20240904-W-US_Open-QF-Karolina_Muchova-Beatriz_Haddad_Maia_54392_54701",
+   "match": "20240904-W-US_Open-QF-Karolina_Muchova-Beatriz_Haddad_Maia",
+   "fps": 29.97002997002997,
+   "T": 10.344,
+   "hit": 8.47,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "winner",
+   "point_outcome": "Karolina Muchova winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.54,
+    -12.13
+   ],
+   "bounce_xy": [
+    3.26,
+    4.27
+   ],
+   "n_shots": 7,
+   "video": "pool/data/clips/20240904-W-US_Open-QF-Karolina_Muchova-Beatriz_Haddad_Maia_54392_54701.mp4",
+   "strips": {
+    "X": "T026_X.jpg",
+    "Z": "T026_Z.jpg",
+    "Y": "T026_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.8571428571428571,
+     "span_frac": 0.877416860015468,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.14191802010827534,
+     "n": 8
+    },
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.13863109048723893,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T084",
+   "clip": "20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek_52255_52738",
+   "match": "20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek",
+   "fps": 25.0,
+   "T": 19.36,
+   "hit": 6.72,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Naomi Osaka forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.4,
+    14.44
+   ],
+   "bounce_xy": [],
+   "n_shots": 4,
+   "video": "pool/data/clips/20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek_52255_52738.mp4",
+   "strips": {
+    "X": "T084_X.jpg",
+    "Y": "T084_Y.jpg",
+    "Z": "T084_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.8760330578512397,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.07438016528925617,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.07438016528925627,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T102",
+   "clip": "20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem_32256_32406",
+   "match": "20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem",
+   "fps": 50.0,
+   "T": 3.02,
+   "hit": 1.0,
+   "hitter_side": "아래쪽",
+   "wing": "null",
+   "type": "second serve",
+   "technique_raw": "",
+   "tech": "serve",
+   "outcome": "unforced-error",
+   "point_outcome": "Dominic Thiem unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    0.76,
+    11.51
+   ],
+   "bounce_xy": [],
+   "n_shots": 1,
+   "video": "pool/data/clips/20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem_32256_32406.mp4",
+   "strips": {
+    "Y": "T102_Y.jpg",
+    "Z": "T102_Z.jpg",
+    "X": "T102_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8807947019867549,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.4768211920529801,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.4768211920529801,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T041",
+   "clip": "20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka_167250_167402",
+   "match": "20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka",
+   "fps": 29.97002997002997,
+   "T": 5.105,
+   "hit": 3.475,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Amanda Anisimova forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    1.31,
+    -13.56
+   ],
+   "bounce_xy": [],
+   "n_shots": 3,
+   "video": "pool/data/clips/20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka_167250_167402.mp4",
+   "strips": {
+    "Y": "T041_Y.jpg",
+    "X": "T041_X.jpg",
+    "Z": "T041_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.6666666666666666,
+     "span_frac": 0.8691478942213516,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.2810969637610185,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.2810969637610185,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T043",
+   "clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_116527_117095",
+   "match": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev",
+   "fps": 30.0,
+   "T": 18.967,
+   "hit": 17.267,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Daniil Medvedev forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -3.42,
+    -15.2
+   ],
+   "bounce_xy": [],
+   "n_shots": 12,
+   "video": "pool/data/clips/20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_116527_117095.mp4",
+   "strips": {
+    "X": "T043_X.jpg",
+    "Z": "T043_Z.jpg",
+    "Y": "T043_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.873464438234829,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.08333333333333333,
+     "span_frac": 0.07555227500395423,
+     "n": 8
+    },
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.08333333333333333,
+     "span_frac": 0.07555227500395423,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T014",
+   "clip": "20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek_41468_41701",
+   "match": "20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek",
+   "fps": 25.0,
+   "T": 9.36,
+   "hit": 7.36,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Iga Swiatek winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.05,
+    -6.03
+   ],
+   "bounce_xy": [
+    -2.28,
+    5.48
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek_41468_41701.mp4",
+   "strips": {
+    "X": "T014_X.jpg",
+    "Z": "T014_Z.jpg",
+    "Y": "T014_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.4,
+     "span_frac": 0.8717948717948719,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1538461538461539,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1538461538461539,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T071",
+   "clip": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_260514_260651",
+   "match": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner",
+   "fps": 29.97002997002997,
+   "T": 4.605,
+   "hit": 2.536,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "winner",
+   "point_outcome": "Jack Draper winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.37,
+    6.63
+   ],
+   "bounce_xy": [
+    3.57,
+    -4.03
+   ],
+   "n_shots": 3,
+   "video": "pool/data/clips/20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_260514_260651.mp4",
+   "strips": {
+    "X": "T071_X.jpg",
+    "Z": "T071_Z.jpg",
+    "Y": "T071_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 0.6666666666666666,
+     "span_frac": 0.8694896851248642,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.3116178067318132,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.3116178067318132,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T086",
+   "clip": "20200909-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev_114151_114759",
+   "match": "20200909-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev",
+   "fps": 29.97002997002997,
+   "T": 20.32,
+   "hit": 18.422,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Andrey Rublev forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.96,
+    15.67
+   ],
+   "bounce_xy": [],
+   "n_shots": 13,
+   "video": "pool/data/clips/20200909-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev_114151_114759.mp4",
+   "strips": {
+    "X": "T086_X.jpg",
+    "Y": "T086_Y.jpg",
+    "Z": "T086_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.07692307692307693,
+     "span_frac": 0.8751968503937008,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.07692307692307693,
+     "span_frac": 0.07062007874015741,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.07692307692307693,
+     "span_frac": 0.07062007874015759,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T034",
+   "clip": "20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe_204785_204967",
+   "match": "20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe",
+   "fps": 25.0,
+   "T": 7.32,
+   "hit": 5.12,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "unforced-error",
+   "point_outcome": "Lorenzo Musetti unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    0.73,
+    -6.95
+   ],
+   "bounce_xy": [],
+   "n_shots": 5,
+   "video": "pool/data/clips/20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe_204785_204967.mp4",
+   "strips": {
+    "X": "T034_X.jpg",
+    "Y": "T034_Y.jpg",
+    "Z": "T034_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.8797814207650272,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1967213114754099,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1967213114754099,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T017",
+   "clip": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_60402_60927",
+   "match": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas",
+   "fps": 25.0,
+   "T": 21.04,
+   "hit": 19.04,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Novak Djokovic winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.65,
+    -6.16
+   ],
+   "bounce_xy": [],
+   "n_shots": 13,
+   "video": "pool/data/clips/20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_60402_60927.mp4",
+   "strips": {
+    "Z": "T017_Z.jpg",
+    "Y": "T017_Y.jpg",
+    "X": "T017_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.15384615384615385,
+     "span_frac": 0.8745247148288973,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.07692307692307693,
+     "span_frac": 0.06844106463878333,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.07692307692307693,
+     "span_frac": 0.06844106463878333,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T116",
+   "clip": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_18107_18218",
+   "match": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini",
+   "fps": 29.97002997002997,
+   "T": 3.737,
+   "hit": 1.74,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "return",
+   "technique_raw": "ground",
+   "tech": "ground",
+   "outcome": "forced-error",
+   "point_outcome": "Rafael Nadal forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -3.66,
+    -17.36
+   ],
+   "bounce_xy": [],
+   "n_shots": 2,
+   "video": "pool/data/clips/20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_18107_18218.mp4",
+   "strips": {
+    "Y": "T116_Y.jpg",
+    "X": "T116_X.jpg",
+    "Z": "T116_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.875033449290875,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.38399785924538393,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.38399785924538393,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T052",
+   "clip": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_132929_133227",
+   "match": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka",
+   "fps": 25.0,
+   "T": 11.96,
+   "hit": 5.76,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Stefanos Tsitsipas forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -4.25,
+    17.01
+   ],
+   "bounce_xy": [],
+   "n_shots": 5,
+   "video": "pool/data/clips/20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_132929_133227.mp4",
+   "strips": {
+    "X": "T052_X.jpg",
+    "Z": "T052_Z.jpg",
+    "Y": "T052_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.8729096989966554,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.12040133779264209,
+     "n": 8
+    },
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.12040133779264209,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T097",
+   "clip": "20230907-W-US_Open-SF-Coco_Gauff-Karolina_Muchova_11587_11904",
+   "match": "20230907-W-US_Open-SF-Coco_Gauff-Karolina_Muchova",
+   "fps": 29.97002997002997,
+   "T": 10.611,
+   "hit": 8.74,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "unforced-error",
+   "point_outcome": "Karolina Muchova unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.26,
+    -12.7
+   ],
+   "bounce_xy": [],
+   "n_shots": 7,
+   "video": "pool/data/clips/20230907-W-US_Open-SF-Coco_Gauff-Karolina_Muchova_11587_11904.mp4",
+   "strips": {
+    "Z": "T097_Z.jpg",
+    "X": "T097_X.jpg",
+    "Y": "T097_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.8571428571428571,
+     "span_frac": 0.8741871642635001,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.13523701818867218,
+     "n": 8
+    },
+    "Y": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.13523701818867218,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T016",
+   "clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_124718_125056",
+   "match": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov",
+   "fps": 25.0,
+   "T": 13.56,
+   "hit": 11.52,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Karen Khachanov winner",
+   "approach_net": false,
+   "hitter_xy": [
+    1.44,
+    -7.1
+   ],
+   "bounce_xy": [
+    3.48,
+    8.85
+   ],
+   "n_shots": 9,
+   "video": "pool/data/clips/20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_124718_125056.mp4",
+   "strips": {
+    "Z": "T016_Z.jpg",
+    "X": "T016_X.jpg",
+    "Y": "T016_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.2222222222222222,
+     "span_frac": 0.8761061946902655,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1111111111111111,
+     "span_frac": 0.10619469026548682,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1111111111111111,
+     "span_frac": 0.10619469026548668,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T045",
+   "clip": "20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_58971_59276",
+   "match": "20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova",
+   "fps": 25.0,
+   "T": 12.24,
+   "hit": 7.68,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Ashleigh Barty forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.5,
+    16.64
+   ],
+   "bounce_xy": [
+    5.13,
+    -8.7
+   ],
+   "n_shots": 6,
+   "video": "pool/data/clips/20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_58971_59276.mp4",
+   "strips": {
+    "Y": "T045_Y.jpg",
+    "X": "T045_X.jpg",
+    "Z": "T045_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.8758169934640523,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.11764705882352944,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.11764705882352937,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T104",
+   "clip": "20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka_165251_165339",
+   "match": "20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka",
+   "fps": 29.97002997002997,
+   "T": 2.97,
+   "hit": 1.005,
+   "hitter_side": "위쪽",
+   "wing": "null",
+   "type": "first serve",
+   "technique_raw": "",
+   "tech": "serve",
+   "outcome": "winner",
+   "point_outcome": "Naomi Osaka winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.06,
+    -11.82
+   ],
+   "bounce_xy": [
+    0.51,
+    5.33
+   ],
+   "n_shots": 1,
+   "video": "pool/data/clips/20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka_165251_165339.mp4",
+   "strips": {
+    "X": "T104_X.jpg",
+    "Y": "T104_Y.jpg",
+    "Z": "T104_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.864983164983165,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.48316498316498313,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.48282828282828283,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T076",
+   "clip": "20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_56638_57078",
+   "match": "20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova",
+   "fps": 25.0,
+   "T": 17.64,
+   "hit": 15.6,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "unforced-error",
+   "point_outcome": "Petra Kvitova unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.44,
+    -6.09
+   ],
+   "bounce_xy": [
+    4.03,
+    13.06
+   ],
+   "n_shots": 9,
+   "video": "pool/data/clips/20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_56638_57078.mp4",
+   "strips": {
+    "Y": "T076_Y.jpg",
+    "X": "T076_X.jpg",
+    "Z": "T076_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.2222222222222222,
+     "span_frac": 0.8730158730158729,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2222222222222222,
+     "span_frac": 0.08163265306122446,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2222222222222222,
+     "span_frac": 0.08163265306122457,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T012",
+   "clip": "20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_31113_31392",
+   "match": "20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal",
+   "fps": 25.0,
+   "T": 11.2,
+   "hit": 9.12,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Roger Federer winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.6,
+    4.0
+   ],
+   "bounce_xy": [
+    -1.2,
+    -6.81
+   ],
+   "n_shots": 7,
+   "video": "pool/data/clips/20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_31113_31392.mp4",
+   "strips": {
+    "Z": "T012_Z.jpg",
+    "Y": "T012_Y.jpg",
+    "X": "T012_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5714285714285714,
+     "span_frac": 0.8714285714285714,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.12857142857142853,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.12857142857142853,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T059",
+   "clip": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_54043_54505",
+   "match": "20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas",
+   "fps": 25.0,
+   "T": 18.52,
+   "hit": 13.52,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Novak Djokovic forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.78,
+    16.5
+   ],
+   "bounce_xy": [
+    -6.29,
+    -6.4
+   ],
+   "n_shots": 10,
+   "video": "pool/data/clips/20230129-M-Australian_Open-F-Novak_Djokovic-Stefanos_Tsitsipas_54043_54505.mp4",
+   "strips": {
+    "Y": "T059_Y.jpg",
+    "X": "T059_X.jpg",
+    "Z": "T059_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.1,
+     "span_frac": 0.8747300215982721,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1,
+     "span_frac": 0.07775377969762426,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.07775377969762426,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T019",
+   "clip": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_155124_155531",
+   "match": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner",
+   "fps": 29.97002997002997,
+   "T": 13.614,
+   "hit": 10.609,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Jack Draper winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.48,
+    6.32
+   ],
+   "bounce_xy": [
+    -1.6,
+    -6.63
+   ],
+   "n_shots": 7,
+   "video": "pool/data/clips/20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_155124_155531.mp4",
+   "strips": {
+    "X": "T019_X.jpg",
+    "Z": "T019_Z.jpg",
+    "Y": "T019_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.42857142857142855,
+     "span_frac": 0.8749081827530483,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.10540619950051408,
+     "n": 8
+    },
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.1054061995005142,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T008",
+   "clip": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_82775_82974",
+   "match": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner",
+   "fps": 25.0,
+   "T": 8.0,
+   "hit": 6.0,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "unforced-error",
+   "point_outcome": "Jannik Sinner unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.52,
+    3.14
+   ],
+   "bounce_xy": [
+    -2.85,
+    -5.76
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_82775_82974.mp4",
+   "strips": {
+    "Z": "T008_Z.jpg",
+    "Y": "T008_Y.jpg",
+    "X": "T008_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.4,
+     "span_frac": 0.8799999999999999,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.18000000000000005,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.18000000000000005,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T013",
+   "clip": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_80961_81236",
+   "match": "20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina",
+   "fps": 25.0,
+   "T": 11.04,
+   "hit": 9.04,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Aryna Sabalenka winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.21,
+    -12.3
+   ],
+   "bounce_xy": [
+    3.47,
+    7.17
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_80961_81236.mp4",
+   "strips": {
+    "Z": "T013_Z.jpg",
+    "Y": "T013_Y.jpg",
+    "X": "T013_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.6,
+     "span_frac": 0.8768115942028986,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.13043478260869562,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.13043478260869562,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T011",
+   "clip": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_209616_210187",
+   "match": "20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini",
+   "fps": 29.97002997002997,
+   "T": 19.086,
+   "hit": 17.153,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "unforced-error",
+   "point_outcome": "Matteo Berrettini unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.67,
+    -9.17
+   ],
+   "bounce_xy": [],
+   "n_shots": 12,
+   "video": "pool/data/clips/20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_209616_210187.mp4",
+   "strips": {
+    "Y": "T011_Y.jpg",
+    "Z": "T011_Z.jpg",
+    "X": "T011_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.25,
+     "span_frac": 0.8741485905899613,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.08333333333333333,
+     "span_frac": 0.07518600020957764,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.08333333333333333,
+     "span_frac": 0.07513360578434441,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T020",
+   "clip": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_124691_125053",
+   "match": "20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka",
+   "fps": 25.0,
+   "T": 14.52,
+   "hit": 12.48,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Jiri Lehecka winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.73,
+    -7.26
+   ],
+   "bounce_xy": [
+    -2.01,
+    7.55
+   ],
+   "n_shots": 9,
+   "video": "pool/data/clips/20230124-M-Australian_Open-QF-Stefanos_Tsitsipas-Jiri_Lehecka_124691_125053.mp4",
+   "strips": {
+    "X": "T020_X.jpg",
+    "Y": "T020_Y.jpg",
+    "Z": "T020_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.4444444444444444,
+     "span_frac": 0.8732782369146006,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1111111111111111,
+     "span_frac": 0.09917355371900824,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1111111111111111,
+     "span_frac": 0.09917355371900835,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T063",
+   "clip": "20240114-W-Australian_Open-R128-Aryna_Sabalenka-Ella_Seidel_55220_55469",
+   "match": "20240114-W-Australian_Open-R128-Aryna_Sabalenka-Ella_Seidel",
+   "fps": 25.0,
+   "T": 10.0,
+   "hit": 8.88,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "unforced-error",
+   "point_outcome": "Ella Seidel unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.02,
+    6.42
+   ],
+   "bounce_xy": [],
+   "n_shots": 5,
+   "video": "pool/data/clips/20240114-W-Australian_Open-R128-Aryna_Sabalenka-Ella_Seidel_55220_55469.mp4",
+   "strips": {
+    "Z": "T063_Z.jpg",
+    "Y": "T063_Y.jpg",
+    "X": "T063_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.6,
+     "span_frac": 0.8719999999999999,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.14399999999999996,
+     "n": 8
+    },
+    "X": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.4,
+     "span_frac": 0.14400000000000013,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T029",
+   "clip": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_139725_139971",
+   "match": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev",
+   "fps": 29.97002997002997,
+   "T": 8.242,
+   "hit": 6.273,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "winner",
+   "point_outcome": "Novak Djokovic winner",
+   "approach_net": false,
+   "hitter_xy": [
+    2.97,
+    -12.17
+   ],
+   "bounce_xy": [
+    2.75,
+    2.25
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_139725_139971.mp4",
+   "strips": {
+    "Z": "T029_Z.jpg",
+    "Y": "T029_Y.jpg",
+    "X": "T029_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.8784275661247268,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.17410822615869928,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.17410822615869928,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T105",
+   "clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_224211_224301",
+   "match": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev",
+   "fps": 30.0,
+   "T": 3.033,
+   "hit": 1.27,
+   "hitter_side": "위쪽",
+   "wing": "null",
+   "type": "second serve",
+   "technique_raw": "",
+   "tech": "serve",
+   "outcome": "unforced-error",
+   "point_outcome": "Daniil Medvedev unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.68,
+    -12.15
+   ],
+   "bounce_xy": [],
+   "n_shots": 1,
+   "video": "pool/data/clips/20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_224211_224301.mp4",
+   "strips": {
+    "Z": "T105_Z.jpg",
+    "Y": "T105_Y.jpg",
+    "X": "T105_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8681173755357732,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.4724695021430927,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.4724695021430927,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T103",
+   "clip": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_100588_100676",
+   "match": "20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner",
+   "fps": 29.97002997002997,
+   "T": 2.97,
+   "hit": 1.064,
+   "hitter_side": "아래쪽",
+   "wing": "null",
+   "type": "second serve",
+   "technique_raw": "",
+   "tech": "serve",
+   "outcome": "unforced-error",
+   "point_outcome": "Jack Draper unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    0.32,
+    11.64
+   ],
+   "bounce_xy": [],
+   "n_shots": 1,
+   "video": "pool/data/clips/20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_100588_100676.mp4",
+   "strips": {
+    "X": "T103_X.jpg",
+    "Y": "T103_Y.jpg",
+    "Z": "T103_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.864983164983165,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.48282828282828283,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.48282828282828283,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T111",
+   "clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_242693_243039",
+   "match": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev",
+   "fps": 29.97002997002997,
+   "T": 11.578,
+   "hit": 9.544,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "ground",
+   "tech": "ground",
+   "outcome": "winner",
+   "point_outcome": "Daniil Medvedev winner",
+   "approach_net": false,
+   "hitter_xy": [
+    2.79,
+    -12.82
+   ],
+   "bounce_xy": [
+    4.59,
+    7.88
+   ],
+   "n_shots": 8,
+   "video": "pool/data/clips/20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_242693_243039.mp4",
+   "strips": {
+    "Y": "T111_Y.jpg",
+    "X": "T111_X.jpg",
+    "Z": "T111_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.8732078079115564,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.12394195888754524,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.12394195888754539,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T051",
+   "clip": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_154258_154543",
+   "match": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys",
+   "fps": 25.0,
+   "T": 11.44,
+   "hit": 10.72,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Madison Keys forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.71,
+    14.84
+   ],
+   "bounce_xy": [],
+   "n_shots": 8,
+   "video": "pool/data/clips/20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_154258_154543.mp4",
+   "strips": {
+    "Y": "T051_Y.jpg",
+    "X": "T051_X.jpg",
+    "Z": "T051_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.625,
+     "span_frac": 0.8741258741258742,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.10489510489510484,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.12587412587412583,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T006",
+   "clip": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_172109_172401",
+   "match": "20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton",
+   "fps": 29.97002997002997,
+   "T": 9.776,
+   "hit": 7.806,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Ben Shelton winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.11,
+    -13.04
+   ],
+   "bounce_xy": [
+    3.35,
+    7.51
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_172109_172401.mp4",
+   "strips": {
+    "Z": "T006_Z.jpg",
+    "X": "T006_X.jpg",
+    "Y": "T006_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.8771481178396071,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1466857610474632,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1467880523731588,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T031",
+   "clip": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_87681_88125",
+   "match": "20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov",
+   "fps": 25.0,
+   "T": 17.8,
+   "hit": 15.76,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "unforced-error",
+   "point_outcome": "Denis Shapovalov unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.33,
+    14.1
+   ],
+   "bounce_xy": [],
+   "n_shots": 12,
+   "video": "pool/data/clips/20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_87681_88125.mp4",
+   "strips": {
+    "X": "T031_X.jpg",
+    "Z": "T031_Z.jpg",
+    "Y": "T031_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.8741573033707865,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.08333333333333333,
+     "span_frac": 0.08089887640449435,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.08333333333333333,
+     "span_frac": 0.08089887640449445,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T044",
+   "clip": "20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic_201306_201709",
+   "match": "20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic",
+   "fps": 59.94005994005994,
+   "T": 6.74,
+   "hit": 4.775,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Ajla Tomljanovic forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.19,
+    15.15
+   ],
+   "bounce_xy": [],
+   "n_shots": 5,
+   "video": "pool/data/clips/20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic_201306_201709.mp4",
+   "strips": {
+    "Z": "T044_Z.jpg",
+    "X": "T044_X.jpg",
+    "Y": "T044_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8762611275964393,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.21528189910979223,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.21543026706231466,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T025",
+   "clip": "20230907-W-US_Open-SF-Coco_Gauff-Karolina_Muchova_32248_32436",
+   "match": "20230907-W-US_Open-SF-Coco_Gauff-Karolina_Muchova",
+   "fps": 29.97002997002997,
+   "T": 6.306,
+   "hit": 5.802,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "unforced-error",
+   "point_outcome": "Karolina Muchova unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.91,
+    -11.57
+   ],
+   "bounce_xy": [],
+   "n_shots": 5,
+   "video": "pool/data/clips/20230907-W-US_Open-SF-Coco_Gauff-Karolina_Muchova_32248_32436.mp4",
+   "strips": {
+    "X": "T025_X.jpg",
+    "Z": "T025_Z.jpg",
+    "Y": "T025_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 0.8,
+     "span_frac": 0.8731366952109101,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.15334601966381217,
+     "n": 8
+    },
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.22756105296542975,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T083",
+   "clip": "20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka_68860_69348",
+   "match": "20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka",
+   "fps": 29.97002997002997,
+   "T": 16.316,
+   "hit": 14.351,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "unforced-error",
+   "point_outcome": "Leylah Fernandez unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.17,
+    12.82
+   ],
+   "bounce_xy": [],
+   "n_shots": 12,
+   "video": "pool/data/clips/20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka_68860_69348.mp4",
+   "strips": {
+    "X": "T083_X.jpg",
+    "Y": "T083_Y.jpg",
+    "Z": "T083_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.25,
+     "span_frac": 0.8732532483451827,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.08333333333333333,
+     "span_frac": 0.08788918852659962,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.08333333333333333,
+     "span_frac": 0.08795047805834767,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T028",
+   "clip": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_18946_19060",
+   "match": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini",
+   "fps": 29.97002997002997,
+   "T": 3.837,
+   "hit": 3.405,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "winner",
+   "point_outcome": "Matteo Berrettini winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.61,
+    11.38
+   ],
+   "bounce_xy": [],
+   "n_shots": 3,
+   "video": "pool/data/clips/20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_18946_19060.mp4",
+   "strips": {
+    "X": "T028_X.jpg",
+    "Z": "T028_Z.jpg",
+    "Y": "T028_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8782903309877508,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.2348188689080011,
+     "n": 8
+    },
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.37399009642950215,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T023",
+   "clip": "20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_87525_87857",
+   "match": "20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova",
+   "fps": 25.0,
+   "T": 13.32,
+   "hit": 11.2,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "winner",
+   "point_outcome": "Ashleigh Barty winner",
+   "approach_net": false,
+   "hitter_xy": [
+    2.64,
+    5.25
+   ],
+   "bounce_xy": [
+    -1.67,
+    -3.39
+   ],
+   "n_shots": 8,
+   "video": "pool/data/clips/20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_87525_87857.mp4",
+   "strips": {
+    "Z": "T023_Z.jpg",
+    "Y": "T023_Y.jpg",
+    "X": "T023_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.375,
+     "span_frac": 0.8738738738738739,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.10810810810810807,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.10810810810810807,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T030",
+   "clip": "20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari_56558_56924",
+   "match": "20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari",
+   "fps": 29.97002997002997,
+   "T": 12.246,
+   "hit": 10.348,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "winner",
+   "point_outcome": "Maria Sakkari winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.71,
+    -11.88
+   ],
+   "bounce_xy": [
+    -3.03,
+    3.0
+   ],
+   "n_shots": 8,
+   "video": "pool/data/clips/20210908-W-US_Open-QF-Karolina_Pliskova-Maria_Sakkari_56558_56924.mp4",
+   "strips": {
+    "X": "T030_X.jpg",
+    "Y": "T030_Y.jpg",
+    "Z": "T030_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.8746529479013555,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.11709946104850558,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.11718112036583378,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T001",
+   "clip": "20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva_100321_100586",
+   "match": "20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva",
+   "fps": 25.0,
+   "T": 10.64,
+   "hit": 8.08,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Mirra Andreeva winner",
+   "approach_net": false,
+   "hitter_xy": [
+    1.28,
+    -5.67
+   ],
+   "bounce_xy": [
+    -1.53,
+    8.51
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva_100321_100586.mp4",
+   "strips": {
+    "Y": "T001_Y.jpg",
+    "X": "T001_X.jpg",
+    "Z": "T001_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.4,
+     "span_frac": 0.8721804511278196,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1353383458646616,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1353383458646616,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T069",
+   "clip": "20240904-W-US_Open-QF-Karolina_Muchova-Beatriz_Haddad_Maia_59641_60086",
+   "match": "20240904-W-US_Open-QF-Karolina_Muchova-Beatriz_Haddad_Maia",
+   "fps": 29.97002997002997,
+   "T": 14.882,
+   "hit": 12.409,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "winner",
+   "point_outcome": "Beatriz Haddad Maia winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.2,
+    -6.32
+   ],
+   "bounce_xy": [],
+   "n_shots": 9,
+   "video": "pool/data/clips/20240904-W-US_Open-QF-Karolina_Muchova-Beatriz_Haddad_Maia_59641_60086.mp4",
+   "strips": {
+    "X": "T069_X.jpg",
+    "Z": "T069_Z.jpg",
+    "Y": "T069_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.2222222222222222,
+     "span_frac": 0.874412041392286,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1111111111111111,
+     "span_frac": 0.0964252116650988,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1111111111111111,
+     "span_frac": 0.0964252116650987,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T098",
+   "clip": "20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka_60436_60629",
+   "match": "20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka",
+   "fps": 29.97002997002997,
+   "T": 6.473,
+   "hit": 4.672,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Naomi Osaka forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.5,
+    -14.19
+   ],
+   "bounce_xy": [],
+   "n_shots": 4,
+   "video": "pool/data/clips/20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka_60436_60629.mp4",
+   "strips": {
+    "X": "T098_X.jpg",
+    "Z": "T098_Z.jpg",
+    "Y": "T098_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.5,
+     "span_frac": 0.8764097018384057,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.2216900973273599,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.2216900973273599,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T024",
+   "clip": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_44608_45182",
+   "match": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev",
+   "fps": 29.97002997002997,
+   "T": 19.186,
+   "hit": 11.28,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "unforced-error",
+   "point_outcome": "Daniil Medvedev unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.73,
+    -12.96
+   ],
+   "bounce_xy": [],
+   "n_shots": 8,
+   "video": "pool/data/clips/20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_44608_45182.mp4",
+   "strips": {
+    "Z": "T024_Z.jpg",
+    "Y": "T024_Y.jpg",
+    "X": "T024_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.25,
+     "span_frac": 0.874804544980715,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.125,
+     "span_frac": 0.07479412071301994,
+     "n": 8
+    },
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.074741999374544,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T066",
+   "clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_147882_147972",
+   "match": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev",
+   "fps": 30.0,
+   "T": 3.033,
+   "hit": 2.13,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "winner",
+   "point_outcome": "Carlos Alcaraz winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.23,
+    6.31
+   ],
+   "bounce_xy": [],
+   "n_shots": 3,
+   "video": "pool/data/clips/20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_147882_147972.mp4",
+   "strips": {
+    "Z": "T066_Z.jpg",
+    "Y": "T066_Y.jpg",
+    "X": "T066_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8681173755357732,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.4503791625453346,
+     "n": 8
+    },
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.6666666666666666,
+     "span_frac": 0.4724695021430927,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T079",
+   "clip": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_159254_159462",
+   "match": "20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys",
+   "fps": 25.0,
+   "T": 8.36,
+   "hit": 6.96,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "unforced-error",
+   "point_outcome": "Madison Keys unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    1.49,
+    3.85
+   ],
+   "bounce_xy": [],
+   "n_shots": 6,
+   "video": "pool/data/clips/20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys_159254_159462.mp4",
+   "strips": {
+    "Y": "T079_Y.jpg",
+    "X": "T079_X.jpg",
+    "Z": "T079_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.875598086124402,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.17224880382775115,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.17224880382775126,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T109",
+   "clip": "20200909-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev_26191_26279",
+   "match": "20200909-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev",
+   "fps": 29.97002997002997,
+   "T": 2.97,
+   "hit": 0.934,
+   "hitter_side": "위쪽",
+   "wing": "null",
+   "type": "first serve",
+   "technique_raw": "",
+   "tech": "serve",
+   "outcome": "winner",
+   "point_outcome": "Daniil Medvedev winner",
+   "approach_net": false,
+   "hitter_xy": [
+    1.04,
+    -12.32
+   ],
+   "bounce_xy": [
+    -5.71,
+    14.69
+   ],
+   "n_shots": 1,
+   "video": "pool/data/clips/20200909-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev_26191_26279.mp4",
+   "strips": {
+    "Y": "T109_Y.jpg",
+    "Z": "T109_Z.jpg",
+    "X": "T109_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.864983164983165,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.4831649831649831,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.48282828282828283,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T032",
+   "clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_28109_28308",
+   "match": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas",
+   "fps": 24.958,
+   "T": 8.013,
+   "hit": 6.008,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "winner",
+   "point_outcome": "Jannik Sinner winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -4.35,
+    9.68
+   ],
+   "bounce_xy": [
+    2.73,
+    -3.39
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_28109_28308.mp4",
+   "strips": {
+    "X": "T032_X.jpg",
+    "Y": "T032_Y.jpg",
+    "Z": "T032_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.4,
+     "span_frac": 0.8750779982528392,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1800823661549982,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1800823661549982,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T099",
+   "clip": "20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek_88907_89310",
+   "match": "20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek",
+   "fps": 25.0,
+   "T": 16.16,
+   "hit": 15.92,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "winner",
+   "point_outcome": "Emma Navarro winner",
+   "approach_net": false,
+   "hitter_xy": [
+    4.65,
+    -13.98
+   ],
+   "bounce_xy": [],
+   "n_shots": 12,
+   "video": "pool/data/clips/20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek_88907_89310.mp4",
+   "strips": {
+    "Y": "T099_Y.jpg",
+    "X": "T099_X.jpg",
+    "Z": "T099_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.8762376237623762,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.08333333333333333,
+     "span_frac": 0.044554455445544594,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.08333333333333333,
+     "span_frac": 0.08910891089108908,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T087",
+   "clip": "20240114-W-Australian_Open-R128-Aryna_Sabalenka-Ella_Seidel_77403_77478",
+   "match": "20240114-W-Australian_Open-R128-Aryna_Sabalenka-Ella_Seidel",
+   "fps": 25.0,
+   "T": 3.04,
+   "hit": 1.04,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "return",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Ella Seidel forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -4.59,
+    -12.15
+   ],
+   "bounce_xy": [],
+   "n_shots": 2,
+   "video": "pool/data/clips/20240114-W-Australian_Open-R128-Aryna_Sabalenka-Ella_Seidel_77403_77478.mp4",
+   "strips": {
+    "X": "T087_X.jpg",
+    "Y": "T087_Y.jpg",
+    "Z": "T087_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8684210526315789,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T021",
+   "clip": "20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic_407163_407674",
+   "match": "20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic",
+   "fps": 59.94005994005994,
+   "T": 8.542,
+   "hit": 6.574,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "unforced-error",
+   "point_outcome": "Ajla Tomljanovic unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    0.0,
+    11.98
+   ],
+   "bounce_xy": [
+    -2.91,
+    -8.4
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic_407163_407674.mp4",
+   "strips": {
+    "X": "T021_X.jpg",
+    "Z": "T021_Z.jpg",
+    "Y": "T021_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.8749707328494497,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.16998361039569188,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.16998361039569188,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T047",
+   "clip": "20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula_151806_152351",
+   "match": "20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula",
+   "fps": 29.97002997002997,
+   "T": 18.218,
+   "hit": 16.28,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Jessica Pegula forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.95,
+    -12.76
+   ],
+   "bounce_xy": [],
+   "n_shots": 13,
+   "video": "pool/data/clips/20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula_151806_152351.mp4",
+   "strips": {
+    "Z": "T047_Z.jpg",
+    "X": "T047_X.jpg",
+    "Y": "T047_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.15384615384615385,
+     "span_frac": 0.8755077395981995,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.07692307692307693,
+     "span_frac": 0.07876825118015153,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.07692307692307693,
+     "span_frac": 0.07876825118015153,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T018",
+   "clip": "20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe_83740_83982",
+   "match": "20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe",
+   "fps": 25.0,
+   "T": 9.72,
+   "hit": 7.68,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "unforced-error",
+   "point_outcome": "Frances Tiafoe unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    1.47,
+    -5.06
+   ],
+   "bounce_xy": [],
+   "n_shots": 6,
+   "video": "pool/data/clips/20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe_83740_83982.mp4",
+   "strips": {
+    "Y": "T018_Y.jpg",
+    "Z": "T018_Z.jpg",
+    "X": "T018_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.8765432098765431,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.14814814814814817,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.14814814814814808,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T077",
+   "clip": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_51271_51695",
+   "match": "20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev",
+   "fps": 29.97002997002997,
+   "T": 14.181,
+   "hit": 12.148,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "volley",
+   "tech": "volley",
+   "outcome": "unforced-error",
+   "point_outcome": "Alexander Zverev unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -1.24,
+    -7.19
+   ],
+   "bounce_xy": [
+    1.43,
+    2.07
+   ],
+   "n_shots": 10,
+   "video": "pool/data/clips/20230906-M-US_Open-QF-Carlos_Alcaraz-Alexander_Zverev_51271_51695.mp4",
+   "strips": {
+    "Z": "T077_Z.jpg",
+    "X": "T077_X.jpg",
+    "Y": "T077_Y.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": true,
+     "allshots_020": 0.3,
+     "span_frac": 0.8729285663916508,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1,
+     "span_frac": 0.10119173542063316,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.1,
+     "span_frac": 0.10112121853183846,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T053",
+   "clip": "20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva_157897_158177",
+   "match": "20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva",
+   "fps": 25.0,
+   "T": 11.24,
+   "hit": 9.84,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Mirra Andreeva forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    2.37,
+    -15.54
+   ],
+   "bounce_xy": [],
+   "n_shots": 7,
+   "video": "pool/data/clips/20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva_157897_158177.mp4",
+   "strips": {
+    "Y": "T053_Y.jpg",
+    "X": "T053_X.jpg",
+    "Z": "T053_Z.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.8718861209964411,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.12811387900355883,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.14285714285714285,
+     "span_frac": 0.12811387900355867,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T101",
+   "clip": "20230126-W-Australian_Open-SF-Elena_Rybakina-Victoria_Azarenka_2510_2585",
+   "match": "20230126-W-Australian_Open-SF-Elena_Rybakina-Victoria_Azarenka",
+   "fps": 25.0,
+   "T": 3.04,
+   "hit": 1.04,
+   "hitter_side": "위쪽",
+   "wing": "null",
+   "type": "first serve",
+   "technique_raw": "",
+   "tech": "serve",
+   "outcome": "winner",
+   "point_outcome": "Elena Rybakina winner",
+   "approach_net": false,
+   "hitter_xy": [
+    1.27,
+    -12.55
+   ],
+   "bounce_xy": [
+    -3.22,
+    -0.27
+   ],
+   "n_shots": 1,
+   "video": "pool/data/clips/20230126-W-Australian_Open-SF-Elena_Rybakina-Victoria_Azarenka_2510_2585.mp4",
+   "strips": {
+    "X": "T101_X.jpg",
+    "Z": "T101_Z.jpg",
+    "Y": "T101_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8684210526315789,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T112",
+   "clip": "20230126-W-Australian_Open-SF-Elena_Rybakina-Victoria_Azarenka_100399_100618",
+   "match": "20230126-W-Australian_Open-SF-Elena_Rybakina-Victoria_Azarenka",
+   "fps": 25.0,
+   "T": 8.8,
+   "hit": 6.8,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "ground",
+   "tech": "ground",
+   "outcome": "winner",
+   "point_outcome": "Victoria Azarenka winner",
+   "approach_net": false,
+   "hitter_xy": [
+    1.75,
+    11.57
+   ],
+   "bounce_xy": [
+    3.79,
+    -8.22
+   ],
+   "n_shots": 6,
+   "video": "pool/data/clips/20230126-W-Australian_Open-SF-Elena_Rybakina-Victoria_Azarenka_100399_100618.mp4",
+   "strips": {
+    "X": "T112_X.jpg",
+    "Z": "T112_Z.jpg",
+    "Y": "T112_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.8727272727272726,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.16363636363636358,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.16363636363636358,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T037",
+   "clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_75179_75685",
+   "match": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov",
+   "fps": 25.0,
+   "T": 20.28,
+   "hit": 19.52,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "drop",
+   "tech": "drop",
+   "outcome": "winner",
+   "point_outcome": "Stefanos Tsitsipas winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.57,
+    -10.83
+   ],
+   "bounce_xy": [],
+   "n_shots": 16,
+   "video": "pool/data/clips/20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_75179_75685.mp4",
+   "strips": {
+    "Z": "T037_Z.jpg",
+    "Y": "T037_Y.jpg",
+    "X": "T037_X.jpg"
+   },
+   "strip_metrics": {
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.8737672583826429,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.0625,
+     "span_frac": 0.061143984220907395,
+     "n": 8
+    },
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0625,
+     "span_frac": 0.0710059171597632,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T089",
+   "clip": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_153509_153728",
+   "match": "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev",
+   "fps": 29.97002997002997,
+   "T": 7.341,
+   "hit": 5.336,
+   "hitter_side": "위쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Daniil Medvedev forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    3.76,
+    -13.15
+   ],
+   "bounce_xy": [],
+   "n_shots": 5,
+   "video": "pool/data/clips/20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_153509_153728.mp4",
+   "strips": {
+    "X": "T089_X.jpg",
+    "Z": "T089_Z.jpg",
+    "Y": "T089_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.8727693774690096,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1953412341642828,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.1953412341642828,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T060",
+   "clip": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_99458_99672",
+   "match": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner",
+   "fps": 25.0,
+   "T": 8.6,
+   "hit": 6.64,
+   "hitter_side": "아래쪽",
+   "wing": "backhand",
+   "type": "stroke",
+   "technique_raw": "lob",
+   "tech": "lob",
+   "outcome": "forced-error",
+   "point_outcome": "Carlos Alcaraz forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.97,
+    15.71
+   ],
+   "bounce_xy": [],
+   "n_shots": 6,
+   "video": "pool/data/clips/20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_99458_99672.mp4",
+   "strips": {
+    "Y": "T060_Y.jpg",
+    "Z": "T060_Z.jpg",
+    "X": "T060_X.jpg"
+   },
+   "strip_metrics": {
+    "Y": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.8790697674418606,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.16744186046511622,
+     "n": 8
+    },
+    "X": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.16666666666666666,
+     "span_frac": 0.16744186046511622,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T009",
+   "clip": "20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina_37826_38369",
+   "match": "20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina",
+   "fps": 24.975024975024976,
+   "T": 21.782,
+   "hit": 18.897,
+   "hitter_side": "위쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Elena Rybakina winner",
+   "approach_net": false,
+   "hitter_xy": [
+    0.26,
+    -6.71
+   ],
+   "bounce_xy": [
+    3.42,
+    5.44
+   ],
+   "n_shots": 3,
+   "video": "pool/data/clips/20230124-W-Australian_Open-QF-Jelena_Ostapenko-Elena_Rybakina_37826_38369.mp4",
+   "strips": {
+    "X": "T009_X.jpg",
+    "Y": "T009_Y.jpg",
+    "Z": "T009_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.874988522633367,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.3333333333333333,
+     "span_frac": 0.06620145073914242,
+     "n": 8
+    },
+    "Z": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.06620145073914242,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T106",
+   "clip": "20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek_119242_119317",
+   "match": "20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek",
+   "fps": 25.0,
+   "T": 3.04,
+   "hit": 1.12,
+   "hitter_side": "아래쪽",
+   "wing": "null",
+   "type": "second serve",
+   "technique_raw": "",
+   "tech": "serve",
+   "outcome": "unforced-error",
+   "point_outcome": "Iga Swiatek unforced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    1.22,
+    11.41
+   ],
+   "bounce_xy": [
+    0.52,
+    -4.21
+   ],
+   "n_shots": 1,
+   "video": "pool/data/clips/20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek_119242_119317.mp4",
+   "strips": {
+    "X": "T106_X.jpg",
+    "Z": "T106_Z.jpg",
+    "Y": "T106_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8684210526315789,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.47368421052631576,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T010",
+   "clip": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_220913_221122",
+   "match": "20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas",
+   "fps": 24.958,
+   "T": 8.414,
+   "hit": 6.41,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "stroke",
+   "technique_raw": "smash",
+   "tech": "smash",
+   "outcome": "winner",
+   "point_outcome": "Jannik Sinner winner",
+   "approach_net": false,
+   "hitter_xy": [
+    -0.19,
+    3.74
+   ],
+   "bounce_xy": [
+    -1.47,
+    -10.65
+   ],
+   "n_shots": 5,
+   "video": "pool/data/clips/20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_220913_221122.mp4",
+   "strips": {
+    "X": "T010_X.jpg",
+    "Z": "T010_Z.jpg",
+    "Y": "T010_Y.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": false,
+     "serve_020": false,
+     "allshots_020": 0.0,
+     "span_frac": 0.8761587829807463,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.17138103161397672,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.2,
+     "span_frac": 0.17138103161397672,
+     "n": 8
+    }
+   }
+  },
+  {
+   "item": "T094",
+   "clip": "20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva_57949_58048",
+   "match": "20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva",
+   "fps": 25.0,
+   "T": 4.0,
+   "hit": 1.92,
+   "hitter_side": "아래쪽",
+   "wing": "forehand",
+   "type": "return",
+   "technique_raw": "slice",
+   "tech": "slice",
+   "outcome": "forced-error",
+   "point_outcome": "Mirra Andreeva forced-error",
+   "approach_net": false,
+   "hitter_xy": [
+    -2.54,
+    14.15
+   ],
+   "bounce_xy": [
+    -0.15,
+    -4.56
+   ],
+   "n_shots": 2,
+   "video": "pool/data/clips/20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva_57949_58048.mp4",
+   "strips": {
+    "X": "T094_X.jpg",
+    "Y": "T094_Y.jpg",
+    "Z": "T094_Z.jpg"
+   },
+   "strip_metrics": {
+    "X": {
+     "last_004": false,
+     "last_012": false,
+     "last_020": true,
+     "serve_020": true,
+     "allshots_020": 1.0,
+     "span_frac": 0.8799999999999999,
+     "n": 8
+    },
+    "Y": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.36,
+     "n": 8
+    },
+    "Z": {
+     "last_004": true,
+     "last_012": true,
+     "last_020": true,
+     "serve_020": false,
+     "allshots_020": 0.5,
+     "span_frac": 0.36,
+     "n": 8
+    }
+   }
+  }
+ ]
+}

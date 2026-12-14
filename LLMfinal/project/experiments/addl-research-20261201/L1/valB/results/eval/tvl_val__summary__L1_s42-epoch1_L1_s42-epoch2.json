@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "data": "tvl_val",
+    "n": 680,
+    "systems": [
+      "L1_s42/epoch1",
+      "L1_s42/epoch2"
+    ],
+    "adapters": {
+      "L1_s42/epoch1": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/L1/valB/runs/L1_s42/adapters/epoch1",
+      "L1_s42/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/L1/valB/runs/L1_s42/adapters/epoch2"
+    },
+    "seconds": 5327.0,
+    "peak_reserved_gib": 4.39,
+    "final_run": false,
+    "at": "2026-12-03 21:44:09"
+  },
+  "metrics": {
+    "L1_s42/epoch1": {
+      "gold": {
+        "n": 680,
+        "json_parsed": 680,
+        "server": {
+          "acc": 0.9882,
+          "correct": 672,
+          "n": 680
+        },
+        "point_winner": {
+          "acc": 0.6574,
+          "correct": 447,
+          "n": 680,
+          "macro_f1_server_vs_receiver": 0.5831,
+          "macro_f1_position": 0.6429,
+          "pred_server_win_rate": 0.7662,
+          "gold_server_win_rate": 0.6559,
+          "confusion_gold_x_pred": {
+            "리시버 득점→리시버 득점": 80,
+            "리시버 득점→서버 득점": 154,
+            "서버 득점→리시버 득점": 79,
+            "서버 득점→서버 득점": 367
+          }
+        },
+        "end_phase": {
+          "acc": 0.9162,
+          "correct": 623,
+          "n": 680,
+          "macro_f1": 0.9082,
+          "confusion_gold_x_pred": {
+            "랠리 종료→랠리 종료": 412,
+            "랠리 종료→서브 종료": 55,
+            "서브 종료→랠리 종료": 2,
+            "서브 종료→서브 종료": 211
+          }
+        },
+        "last_shot": {
+          "acc": 0.5574,
+          "correct": 379,
+          "n": 680,
+          "macro_f1": 0.5914,
+          "confusion_gold_x_pred": {
+            "백핸드→백핸드": 81,
+            "백핸드→서브": 10,
+            "백핸드→포핸드": 188,
+            "서브→백핸드": 16,
+            "서브→서브": 68,
+            "포핸드→백핸드": 77,
+            "포핸드→서브": 10,
+            "포핸드→포핸드": 230
+          }
+        },
+        "shot_count": {
+          "mae": 0.416,
+          "exact": 0.6456,
+          "within1": 0.9544,
+          "n": 680,
+          "invalid_pred": 0,
+          "pred_dist": {
+            "1": 88,
+            "10": 24,
+            "11": 25,
+            "12": 50,
+            "2": 178,
+            "3": 83,
+            "4": 64,
+            "5": 60,
+            "6": 37,
+            "7": 24,
+            "8": 27,
+            "9": 20
+          }
+        },
+        "server+winner+end_phase": 0.6235
+      }
+    },
+    "L1_s42/epoch2": {
+      "gold": {
+        "n": 680,
+        "json_parsed": 680,
+        "server": {
+          "acc": 0.9926,
+          "correct": 675,
+          "n": 680
+        },
+        "point_winner": {
+          "acc": 0.6926,
+          "correct": 471,
+          "n": 680,
+          "macro_f1_server_vs_receiver": 0.6485,
+          "macro_f1_position": 0.6922,
+          "pred_server_win_rate": 0.6985,
+          "gold_server_win_rate": 0.6559,
+          "confusion_gold_x_pred": {
+            "리시버 득점→리시버 득점": 115,
+            "리시버 득점→서버 득점": 119,
+            "서버 득점→리시버 득점": 90,
+            "서버 득점→서버 득점": 356
+          }
+        },
+        "end_phase": {
+          "acc": 0.9368,
+          "correct": 637,
+          "n": 680,
+          "macro_f1": 0.9284,
+          "confusion_gold_x_pred": {
+            "랠리 종료→랠리 종료": 435,
+            "랠리 종료→서브 종료": 32,
+            "서브 종료→랠리 종료": 11,
+            "서브 종료→서브 종료": 202
+          }
+        },
+        "last_shot": {
+          "acc": 0.5515,
+          "correct": 375,
+          "n": 680,
+          "macro_f1": 0.4982,
+          "confusion_gold_x_pred": {
+            "백핸드→서브": 2,
+            "백핸드→포핸드": 277,
+            "서브→서브": 65,
+            "서브→포핸드": 19,
+            "포핸드→서브": 7,
+            "포핸드→포핸드": 310
+          }
+        },
+        "shot_count": {
+          "mae": 0.347,
+          "exact": 0.6882,
+          "within1": 0.9691,
+          "n": 680,
+          "invalid_pred": 0,
+          "pred_dist": {
+            "1": 74,
+            "10": 28,
+            "11": 7,
+            "12": 50,
+            "2": 160,
+            "3": 94,
+            "4": 75,
+            "5": 62,
+            "6": 44,
+            "7": 32,
+            "8": 32,
+            "9": 22
+          }
+        },
+        "server+winner+end_phase": 0.675
+      }
+    }
+  }
+}

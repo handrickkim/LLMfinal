@@ -1,0 +1,9 @@
+{
+ "status": "success",
+ "steps": 10,
+ "median_s_per_example": 1.113,
+ "peak_reserved_gib": 7.822,
+ "watchdog_max_reserved_gib": 7.822,
+ "est_train_minutes_per_run": 33.3,
+ "pass": true
+}

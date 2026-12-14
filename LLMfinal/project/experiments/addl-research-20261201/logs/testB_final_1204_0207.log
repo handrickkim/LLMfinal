@@ -1,0 +1,211 @@
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.31it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 111.39it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 187.01it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 238.28it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 268.69it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 285.59it/s]
+Loading weights:  26%|██▌       | 184/713 [00:00<00:01, 308.46it/s]
+Loading weights:  30%|███       | 215/713 [00:00<00:01, 307.88it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 306.83it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 309.61it/s]
+Loading weights:  44%|████▎     | 311/713 [00:01<00:01, 305.29it/s]
+Loading weights:  48%|████▊     | 342/713 [00:01<00:01, 299.66it/s]
+Loading weights:  52%|█████▏    | 373/713 [00:01<00:01, 293.17it/s]
+Loading weights:  63%|██████▎   | 452/713 [00:01<00:00, 435.80it/s]
+Loading weights:  96%|█████████▋| 688/713 [00:01<00:00, 991.42it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 448.22it/s]
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+0 380 20190126-W-Australian_Open-F-Naomi_Osaka-Petra_Kvitova_184323_184507 {'B_s42/epoch2': '{"server":"위쪽","shot_count":4,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'r1/epoch2': '{"server":"위쪽","shot_count":5,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 8s
+25 380 20190714-M-Wimbledon-F-Roger_Federer-Novak_Djokovic_154446_154538 {'B_s42/epoch2': '{"server":"위쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"위쪽"}', 'r1/epoch2': '{"server":"위쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"위쪽"}'} 200s
+50 380 20200202-M-Australian_Open-F-Novak_Djokovic-Dominic_Thiem_16787_17036 {'B_s42/epoch2': '{"server":"아래쪽","shot_count":6,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'r1/epoch2': '{"server":"아래쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 395s
+75 380 20201010-W-Roland_Garros-F-Iga_Swiatek-Sofia_Kenin_36691_37139 {'B_s42/epoch2': '{"server":"위쪽","shot_count":12,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'r1/epoch2': '{"server":"위쪽","shot_count":12,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 587s
+100 380 20210613-M-Roland_Garros-F-Stefanos_Tsitsipas-Novak_Djokovic_194407_194663 {'B_s42/epoch2': '{"server":"위쪽","shot_count":7,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'r1/epoch2': '{"server":"위쪽","shot_count":7,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 781s
+125 380 20210911-W-US_Open-F-Emma_Raducanu-Leylah_Fernandez_7566_7679 {'B_s42/epoch2': '{"server":"위쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"위쪽"}', 'r1/epoch2': '{"server":"위쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"위쪽"}'} 976s
+150 380 20220130-M-Australian_Open-F-Rafael_Nadal-Daniil_Medvedev_208419_208516 {'B_s42/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'r1/epoch2': '{"server":"아래쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 1170s
+175 380 20220531-M-Roland_Garros-QF-Novak_Djokovic-Rafael_Nadal_176454_176590 {'B_s42/epoch2': '{"server":"위쪽","shot_count":3,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'r1/epoch2': '{"server":"위쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 1370s
+200 380 20230716-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz_6999_7432 {'B_s42/epoch2': '{"server":"위쪽","shot_count":9,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'r1/epoch2': '{"server":"아래쪽","shot_count":11,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"'} 1567s
+225 380 20230910-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_253500_253588 {'B_s42/epoch2': '{"server":"아래쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}', 'r1/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}'} 1760s
+250 380 20240128-M-Australian_Open-F-Jannik_Sinner-Daniil_Medvedev_127545_127751 {'B_s42/epoch2': '{"server":"아래쪽","shot_count":5,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'r1/epoch2': '{"server":"아래쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 1955s
+275 380 20240608-W-Roland_Garros-F-Iga_Swiatek-Jasmine_Paolini_92479_92641 {'B_s42/epoch2': '{"server":"위쪽","shot_count":4,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'r1/epoch2': '{"server":"위쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 2149s
+300 380 20240908-M-US_Open-F-Taylor_Fritz-Jannik_Sinner_48260_48421 {'B_s42/epoch2': '{"server":"위쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'r1/epoch2': '{"server":"위쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 2347s
+325 380 20250124-M-Australian_Open-SF-Jannik_Sinner-Ben_Shelton_153927_154121 {'B_s42/epoch2': '{"server":"위쪽","shot_count":4,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'r1/epoch2': '{"server":"위쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 2539s
+350 380 20250712-W-Wimbledon-F-Amanda_Anisimova-Iga_Swiatek_49826_49954 {'B_s42/epoch2': '{"server":"위쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'r1/epoch2': '{"server":"위쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 2731s
+375 380 20250907-M-US_Open-F-Jannik_Sinner-Carlos_Alcaraz_167631_167818 {'B_s42/epoch2': '{"server":"아래쪽","shot_count":4,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'r1/epoch2': '{"server":"아래쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 2922s
+{
+ "meta": {
+  "data": "tvl_test",
+  "n": 380,
+  "systems": [
+   "B_s42/epoch2",
+   "r1/epoch2"
+  ],
+  "adapters": {
+   "B_s42/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/testB/runs/B_s42/adapters/epoch2",
+   "r1/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/testB/runs/r1/adapters/epoch2"
+  },
+  "seconds": 2951.7,
+  "peak_reserved_gib": 4.39,
+  "final_run": true,
+  "at": "2026-12-04 02:56:40"
+ },
+ "metrics": {
+  "B_s42/epoch2": {
+   "gold": {
+    "n": 380,
+    "json_parsed": 380,
+    "server": {
+     "acc": 0.9974,
+     "correct": 379,
+     "n": 380
+    },
+    "point_winner": {
+     "acc": 0.7263,
+     "correct": 276,
+     "n": 380,
+     "macro_f1_server_vs_receiver": 0.7129,
+     "macro_f1_position": 0.7263,
+     "pred_server_win_rate": 0.6132,
+     "gold_server_win_rate": 0.6026,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 97,
+      "리시버 득점→서버 득점": 54,
+      "서버 득점→리시버 득점": 50,
+      "서버 득점→서버 득점": 179
+     }
+    },
+    "end_phase": {
+     "acc": 0.9184,
+     "correct": 349,
+     "n": 380,
+     "macro_f1": 0.9031,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 250,
+      "랠리 종료→서브 종료": 24,
+      "서브 종료→랠리 종료": 7,
+      "서브 종료→서브 종료": 99
+     }
+    },
+    "last_shot": {
+     "acc": 0.5132,
+     "correct": 195,
+     "n": 380,
+     "macro_f1": 0.5796,
+     "confusion_gold_x_pred": {
+      "백핸드→백핸드": 109,
+      "백핸드→서브": 9,
+      "백핸드→포핸드": 38,
+      "서브→백핸드": 2,
+      "서브→서브": 31,
+      "포핸드→백핸드": 132,
+      "포핸드→서브": 4,
+      "포핸드→포핸드": 55
+     }
+    },
+    "shot_count": {
+     "mae": 0.382,
+     "exact": 0.6658,
+     "within1": 0.9579,
+     "n": 380,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 44,
+      "10": 6,
+      "11": 4,
+      "12": 34,
+      "2": 79,
+      "3": 61,
+      "4": 41,
+      "5": 41,
+      "6": 22,
+      "7": 17,
+      "8": 11,
+      "9": 20
+     }
+    },
+    "server+winner+end_phase": 0.7026
+   },
+   "gold_desc(독립 기술형 주석)": {
+    "n": 0
+   }
+  },
+  "r1/epoch2": {
+   "gold": {
+    "n": 380,
+    "json_parsed": 380,
+    "server": {
+     "acc": 0.9921,
+     "correct": 377,
+     "n": 380
+    },
+    "point_winner": {
+     "acc": 0.6737,
+     "correct": 256,
+     "n": 380,
+     "macro_f1_server_vs_receiver": 0.6273,
+     "macro_f1_position": 0.6721,
+     "pred_server_win_rate": 0.75,
+     "gold_server_win_rate": 0.6026,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 61,
+      "리시버 득점→서버 득점": 90,
+      "서버 득점→리시버 득점": 34,
+      "서버 득점→서버 득점": 195
+     }
+    },
+    "end_phase": {
+     "acc": 0.9184,
+     "correct": 349,
+     "n": 380,
+     "macro_f1": 0.8989,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 258,
+      "랠리 종료→서브 종료": 16,
+      "서브 종료→랠리 종료": 15,
+      "서브 종료→서브 종료": 91
+     }
+    },
+    "last_shot": {
+     "acc": 0.5658,
+     "correct": 215,
+     "n": 380,
+     "macro_f1": 0.5025,
+     "confusion_gold_x_pred": {
+      "백핸드→서브": 3,
+      "백핸드→포핸드": 153,
+      "서브→서브": 25,
+      "서브→포핸드": 8,
+      "포핸드→서브": 1,
+      "포핸드→포핸드": 190
+     }
+    },
+    "shot_count": {
+     "mae": 0.511,
+     "exact": 0.6263,
+     "within1": 0.9079,
+     "n": 380,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 29,
+      "10": 6,
+      "11": 10,
+      "12": 39,
+      "2": 78,
+      "3": 57,
+      "4": 47,
+      "5": 35,
+      "6": 36,
+      "7": 21,
+      "8": 6,
+      "9": 16
+     }
+    },
+    "server+winner+end_phase": 0.6368
+   },
+   "gold_desc(독립 기술형 주석)": {
+    "n": 0
+   }
+  }
+ }
+}

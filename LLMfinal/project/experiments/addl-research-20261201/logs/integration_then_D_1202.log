@@ -1,0 +1,36 @@
+B_CHAIN_OK 04:28:20
+INTEGRATION_START 04:28:40
+_Tsitsipas-Karen_Khachanov_207340_207507 done 14.0 s {'server': True, 'shot_count': True, 'last_shot': True, 'end_phase': True, 'point_winner': False}
+-Novak_Djokovic-Taylor_Fritz_83902_84021 done 6.0 s {'server': True, 'shot_count': False, 'last_shot': False, 'end_phase': True, 'point_winner': True}
+ga_Swiatek-Aryna_Sabalenka_131687_131834 done 6.0 s {'server': True, 'shot_count': True, 'last_shot': False, 'end_phase': True, 'point_winner': False}
+saved $TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/logs/qwen_integration_result.json
+INTEGRATION_OK
+WEB_TEST_RC 0 04:29:07
+GPU_RELEASED_AFTER_WEB 04:29:08
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.29it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 110.79it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 190.39it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 243.46it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 273.47it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 291.71it/s]
+Loading weights:  25%|██▌       | 181/713 [00:00<00:01, 303.38it/s]
+Loading weights:  30%|███       | 214/713 [00:00<00:01, 307.77it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 311.28it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 311.02it/s]
+Loading weights:  44%|████▎     | 311/713 [00:01<00:01, 301.97it/s]
+Loading weights:  48%|████▊     | 342/713 [00:01<00:01, 292.08it/s]
+Loading weights:  52%|█████▏    | 372/713 [00:01<00:01, 283.11it/s]
+Loading weights:  63%|██████▎   | 449/713 [00:01<00:00, 420.43it/s]
+Loading weights:  96%|█████████▌| 685/713 [00:01<00:00, 977.34it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 445.34it/s]
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+_Tsitsipas-Karen_Khachanov_207340_207507 raw_equal True pred_equal True
+-Novak_Djokovic-Taylor_Fritz_83902_84021 raw_equal True pred_equal True
+ga_Swiatek-Aryna_Sabalenka_131687_131834 raw_equal True pred_equal True
+PARITY OK saved $TENNIS_WORKSPACE/tennis-commentary/inference-web-20261201/logs/qwen_eval_parity.json
+PARITY_RC 0 04:29:29
+GPU_RELEASED 04:29:29
+INTEGRATION_WINDOW_DONE 49s web=0 parity=0
+D_CHAIN_EXIT exit 0 2026-12-02 17:27:03

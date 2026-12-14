@@ -1,0 +1,40 @@
+{
+ "id": "6832d62ce05d",
+ "type": "match",
+ "step": "error",
+ "original_name": "full-match-videos/zverev-alcaraz/즈베알카1SET.mp4",
+ "source": "server_library",
+ "video_abs": "$TENNIS_WORKSPACE/tennis-commentary/full-match-videos/zverev-alcaraz/즈베알카1SET.mp4",
+ "history": [
+  {
+   "step": "created",
+   "at": "09:41:21"
+  },
+  {
+   "step": "queued",
+   "at": "09:41:21"
+  },
+  {
+   "step": "validating",
+   "at": "09:41:21"
+  },
+  {
+   "step": "segmenting",
+   "at": "09:41:21"
+  },
+  {
+   "step": "error",
+   "at": "09:41:21"
+  }
+ ],
+ "video": {
+  "frames": 14682,
+  "fps": 30.0,
+  "duration": 489.4,
+  "width": 1312,
+  "height": 738,
+  "fourcc": "h264",
+  "browser_playable": true
+ },
+ "error": "처리 중 오류: ImportError"
+}

@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "epochs": [
+    {
+      "epoch": 1,
+      "examples": 40,
+      "server_wins_in_order": 40,
+      "train_loss": 0.5245199184841113,
+      "adapter": {
+        "dir": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/technique_1205/tc_exp/TC/runs/pilot/adapters/epoch1",
+        "bytes": 132195448,
+        "sha256": "0ceab84d1976de9cb727b95db34fade164d27728b06f40be8cb8f84c14427c43"
+      }
+    }
+  ],
+  "log": [
+    "[12-05 07:50:14] pilot epoch 1 done loss 0.5245 saved $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/technique_1205/tc_exp/TC/runs/pilot/adapters/epoch1",
+    "[12-05 07:50:17] pilot done 10 steps 46.2s reload 504/504"
+  ],
+  "lora_checks": {
+    "targeted_modules": 252,
+    "all_in_language_model": true,
+    "only_lora_trainable": true,
+    "visual_frozen": true
+  },
+  "optimizer_steps": 10,
+  "training_seconds": 46.2,
+  "training_peak_gpu": {
+    "allocated_bytes": 4807696384,
+    "reserved_bytes": 5106565120,
+    "peak_allocated_bytes": 7798991360,
+    "peak_reserved_bytes": 8399093760,
+    "device_free_bytes": 7076249600,
+    "device_total_bytes": 12457410560
+  },
+  "visual_unchanged": true,
+  "reload": {
+    "saved": 504,
+    "bitwise_equal": 504,
+    "all_equal": true
+  },
+  "watchdog_max_reserved_gib": 7.822
+}

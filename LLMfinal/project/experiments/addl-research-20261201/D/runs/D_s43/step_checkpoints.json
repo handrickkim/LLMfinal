@@ -1,0 +1,22 @@
+[
+ {
+  "step": 1558,
+  "dir": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/D/runs/D_s43/adapters/step1558",
+  "sha256": "72607f0027797a5dbd2c9dee8226bd26bbfdcf55f85e9ae17b087335f308b21b"
+ },
+ {
+  "step": 1611,
+  "dir": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/D/runs/D_s43/adapters/step1611",
+  "sha256": "90870197c758f7bbb98ef928209d6dd1e1a0242457dd259e663d50fcc134a4cd"
+ },
+ {
+  "step": 3222,
+  "dir": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/D/runs/D_s43/adapters/step3222",
+  "sha256": "344ef22ac1f2cf707888f9b7130a0a6b90c28cabee6a17fe0662ef40166fe824"
+ },
+ {
+  "step": 4770,
+  "dir": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/D/runs/D_s43/adapters/step4770",
+  "sha256": "2efa666f1b5c8931b8e8e430c1f0310c142ae94b627b562880d8d62e0b127df3"
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "n": 6442,
+ "tournament": {
+  "AO": 2705,
+  "US Open": 2723,
+  "Roland Garros": 814,
+  "Wimbledon": 200
+ },
+ "gender": {
+  "남자": 3387,
+  "여자": 3055
+ },
+ "source": "B/data/train.jsonl clip_id",
+ "train_sha256_prefix": "77a1e9466385"
+}

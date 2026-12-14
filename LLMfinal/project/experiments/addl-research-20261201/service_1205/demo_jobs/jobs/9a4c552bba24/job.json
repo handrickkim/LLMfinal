@@ -1,0 +1,50 @@
+{
+ "id": "9a4c552bba24",
+ "step": "done",
+ "original_name": "verify_first.mp4",
+ "video_file": "input.mp4",
+ "sha256": "14fd099ff57de68e4db8c9667be70adfca763e9db51a315d82a5fd439c361b46",
+ "bytes": 455955,
+ "history": [
+  {
+   "step": "uploaded",
+   "at": "09:48:35"
+  },
+  {
+   "step": "validating",
+   "at": "09:48:35"
+  },
+  {
+   "step": "extracting",
+   "at": "09:48:35"
+  },
+  {
+   "step": "inferring",
+   "at": "09:48:36"
+  },
+  {
+   "step": "commentary",
+   "at": "09:48:48"
+  },
+  {
+   "step": "done",
+   "at": "09:48:48"
+  }
+ ],
+ "video": {
+  "frames": 168,
+  "fps": 25.0,
+  "duration": 6.72,
+  "width": 1280,
+  "height": 720,
+  "fourcc": "h264",
+  "browser_playable": true
+ },
+ "frames_n": 12,
+ "frame_rule": {
+  "T": 6.72,
+  "N": 12,
+  "layout": "head 3 in 1.68s / mid 6 / tail 3 in 1.68s"
+ },
+ "mock": false
+}

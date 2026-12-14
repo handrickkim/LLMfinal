@@ -1,0 +1,123 @@
+TennisCast 추론 웹: backend=qwen http://127.0.0.1:8783/
+127.0.0.1 - - [04/Dec/2026 08:57:20] "GET /api/config HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:57:20] "GET /api/config HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:57:20] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:57:20] "POST /api/library/85de39f65ff267b2/analyze HTTP/1.1" 202 -
+127.0.0.1 - - [04/Dec/2026 08:57:20] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:57:25] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:57:30] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:57:35] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:57:40] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:57:45] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:57:50] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:57:55] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:58:00] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:58:05] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:58:10] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:58:15] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:58:20] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:58:25] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:58:30] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:58:35] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:58:40] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:58:45] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:58:50] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:58:55] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:59:00] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:59:05] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:59:10] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:59:15] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:59:20] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:59:25] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:59:30] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:59:35] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:59:40] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:22,  8.66it/s]
+Loading weights:   2%|▏         | 16/713 [00:00<00:08, 85.66it/s]
+Loading weights:   7%|▋         | 47/713 [00:00<00:03, 183.42it/s]
+Loading weights:  11%|█         | 77/713 [00:00<00:02, 227.88it/s]
+Loading weights:  15%|█▌        | 108/713 [00:00<00:02, 253.15it/s]
+Loading weights:  19%|█▉        | 137/713 [00:00<00:02, 261.90it/s]
+Loading weights:  24%|██▍       | 170/713 [00:00<00:01, 278.48it/s]
+Loading weights:  28%|██▊       | 202/713 [00:00<00:01, 289.92it/s]
+Loading weights:  33%|███▎      | 234/713 [00:00<00:01, 293.24it/s]
+Loading weights:  37%|███▋      | 265/713 [00:01<00:01, 298.19it/s]
+Loading weights:  41%|████▏     | 295/713 [00:01<00:01, 281.50it/s]
+Loading weights:  45%|████▌     | 324/713 [00:01<00:01, 268.86it/s]
+Loading weights:  50%|████▉     | 355/713 [00:01<00:01, 276.16it/s]
+Loading weights:  54%|█████▎    | 383/713 [00:01<00:01, 272.72it/s]
+Loading weights:  74%|███████▍  | 526/713 [00:01<00:00, 600.69it/s]
+Loading weights:  99%|█████████▉| 706/713 [00:01<00:00, 941.53it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 419.24it/s]
+127.0.0.1 - - [04/Dec/2026 08:59:46] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "model_loaded", "load_seconds": 3.34, "reserved_gib": 3.53}
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.89, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 08:59:51] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:59:56] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.29, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:00:01] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.29, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.86, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:00:06] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.85, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:00:11] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.75, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:00:16] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.17, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:00:21] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.87, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:00:26] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.17, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:00:31] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.86, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:00:36] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.47, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:00:41] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.97, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:00:46] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.85, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:00:51] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.06, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:00:56] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.26, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.88, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:01:01] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.86, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:01:06] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.67, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:01:11] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.67, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:01:16] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.17, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:01:21] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.06, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:01:26] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.87, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:01:31] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.38, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:01:36] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.77, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:01:41] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.27, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:01:46] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.28, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:01:51] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.07, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:01:56] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.07, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:02:01] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.06, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:02:06] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.18, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:02:11] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 4.19, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.67, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:02:16] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc988\ubca0\uc54c\uce741SET.mp4", "seconds": 3.86, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [04/Dec/2026 09:02:21] "GET /api/jobs/ffd71f540b45 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 09:02:21] "GET /api/jobs/ffd71f540b45/timeline.json HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 09:02:21] "GET /api/jobs/ffd71f540b45/video HTTP/1.1" 206 -
+127.0.0.1 - - [04/Dec/2026 09:02:21] "GET / HTTP/1.1" 200 -

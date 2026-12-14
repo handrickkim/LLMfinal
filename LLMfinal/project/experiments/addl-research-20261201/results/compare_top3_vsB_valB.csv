@@ -1,0 +1,4 @@
+﻿system,winner_acc,winner_macro_f1,pred_server_win_rate,server_acc,end_phase_acc,shot_exact,shot_within1,last_shot_acc,last_shot_macro_f1,all_5_fields,parse_failure_rate,server_win_P,server_win_R,server_win_F1,receiver_win_P,receiver_win_R,receiver_win_F1,backhand_P,backhand_R,backhand_F1,forehand_F1,serve_F1,pred_backhand_n,commentary_all_facts,acc_diff_vs_ref,mf1_diff_vs_ref,mf1_ci95,mcnemar_p
+A_s42_e2,0.7029,0.625,0.8,0.9956,0.9265,0.6176,0.9162,0.5309,0.4532,0.2574,0.0,0.7243,0.8834,0.796,0.6176,0.359,0.4541,0.0,0.0,0.0,0.6638,0.6957,0,0.4412,-0.0324,-0.0793,"[-0.1194, -0.0372]",0.0568
+B_s42_e2,0.7353,0.7044,0.6676,0.9941,0.9456,0.7,0.9618,0.5441,0.5979,0.3176,0.0,0.793,0.8072,0.8,0.6195,0.5983,0.6087,0.4755,0.7312,0.5763,0.3967,0.8208,429,0.5221,,,,
+D_s42_e1,0.6941,0.6418,0.7265,0.9956,0.9397,0.7029,0.9691,0.6765,0.7094,0.3706,0.0,0.7409,0.8206,0.7787,0.5699,0.453,0.5048,0.6549,0.5986,0.6255,0.6845,0.8182,255,0.5118,-0.0412,-0.0626,"[-0.115, -0.0147]",0.0212

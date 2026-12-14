@@ -1,0 +1,45 @@
+{
+ "events": [
+  {
+   "t": 1796781501.45,
+   "k": "saved_match_open",
+   "via": "분석"
+  },
+  {
+   "t": 1796781503.77,
+   "k": "match",
+   "status": "분할 규칙 ZA(자동 선택) · 분석 대상 51 · 분석 완료 51 · 실패 0 · 다시 분석 필요 0 · 자동 51/수정 0/추가 0/삭제 0/규칙 제외 0",
+   "items": 51,
+   "intercepted": [
+    "/api/library/85de39f65ff267b2/analyze"
+   ],
+   "dl": "/api/jobs/5a6266c0e1e3/timeline.json",
+   "mock_hidden": true
+  },
+  {
+   "t": 1796781504.35,
+   "k": "shot",
+   "name": "06_match_timeline_full.png"
+  },
+  {
+   "t": 1796781504.82,
+   "k": "shot",
+   "name": "06b_match_timeline_panel.png"
+  },
+  {
+   "t": 1796781505.29,
+   "k": "shot",
+   "name": "07b_match_speech_download_ui.png"
+  }
+ ],
+ "match": {
+  "status": "분할 규칙 ZA(자동 선택) · 분석 대상 51 · 분석 완료 51 · 실패 0 · 다시 분석 필요 0 · 자동 51/수정 0/추가 0/삭제 0/규칙 제외 0",
+  "items": 51,
+  "rule": "규칙별 후보: ZA 51개(3–40초 50) · AF 0개(3–40초 0) · 자동 선택 ZA",
+  "intercepted": [
+   "/api/library/85de39f65ff267b2/analyze"
+  ],
+  "dl": "/api/jobs/5a6266c0e1e3/timeline.json",
+  "mock_hidden": true
+ }
+}

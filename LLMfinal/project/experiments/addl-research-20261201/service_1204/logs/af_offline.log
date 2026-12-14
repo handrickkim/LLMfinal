@@ -1,0 +1,143 @@
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:17,  9.15it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 109.80it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 184.59it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 235.09it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 263.23it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:02, 280.55it/s]
+Loading weights:  25%|██▌       | 181/713 [00:00<00:01, 295.20it/s]
+Loading weights:  30%|███       | 214/713 [00:00<00:01, 302.01it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 304.00it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 306.22it/s]
+Loading weights:  43%|████▎     | 310/713 [00:01<00:01, 306.63it/s]
+Loading weights:  48%|████▊     | 341/713 [00:01<00:01, 293.07it/s]
+Loading weights:  52%|█████▏    | 371/713 [00:01<00:01, 287.25it/s]
+Loading weights:  61%|██████▏   | 438/713 [00:01<00:00, 395.84it/s]
+Loading weights:  94%|█████████▍| 669/713 [00:01<00:00, 950.06it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 440.35it/s]
+{"qwen_stats": "model_loaded", "load_seconds": 3.07, "reserved_gib": 3.53}
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.74, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.62, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.93, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.81, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.81, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.72, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.62, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.82, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.61, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.22, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.83, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.23, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.02, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.13, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.81, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.04, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.92, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.83, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.12, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.13, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.22, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.82, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.83, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.34, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.23, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.82, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.83, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.82, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.02, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.84, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.13, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.94, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.24, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.62, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.83, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.62, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.83, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.04, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.04, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 4.02, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.93, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce201SET.mp", "seconds": 3.95, "peak_reserved_gib": 4.27}
+S1 {"wall_seconds": 510.5, "counts": {"auto": 50, "auto_adjusted": 0, "user_added": 0, "active": 47, "deleted": 0, "excluded_by_rule": 3, "analyzed": 47, "failed": 0, "stale": 0}, "segmenter": "af", "mock": false}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.02, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.71, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.13, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.71, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.62, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.01, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.22, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.83, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.62, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.84, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.13, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.32, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.72, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.02, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.13, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.22, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.22, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.24, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.12, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.83, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.61, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.82, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.73, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.83, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.14, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.14, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.13, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.02, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.93, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.13, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.62, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.14, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.62, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.12, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.83, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 4.04, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.52, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.52, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.82, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.94, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce202SET.mp", "seconds": 3.93, "peak_reserved_gib": 4.27}
+S2 {"wall_seconds": 511.6, "counts": {"auto": 46, "auto_adjusted": 0, "user_added": 0, "active": 44, "deleted": 0, "excluded_by_rule": 2, "analyzed": 44, "failed": 0, "stale": 0}, "segmenter": "af", "mock": false}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.13, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.13, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.21, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.93, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.52, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.72, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.62, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.93, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.71, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.73, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.73, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.72, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.24, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.35, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.03, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.83, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.14, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.81, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.04, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.94, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.82, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.62, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 3.73, "peak_reserved_gib": 4.27}
+{"qwen_stats": "predict", "job": "\uc54c\uce74\ud504\ub9ac\uce203SET.mp", "seconds": 4.12, "peak_reserved_gib": 4.27}
+S3 {"wall_seconds": 280.7, "counts": {"auto": 29, "auto_adjusted": 0, "user_added": 0, "active": 28, "deleted": 0, "excluded_by_rule": 1, "analyzed": 28, "failed": 0, "stale": 0}, "segmenter": "af", "mock": false}
+AF_RUN_OK

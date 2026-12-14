@@ -1,0 +1,296 @@
+{
+ "status": "사후 정정안(Claude, 12-05, 출력 확인 후). 공식 사전 등록 결과(results/scores.json)와 별개이며 이를 대체하지 않음. 사용자 검수 전.",
+ "summary": {
+  "A": {
+   "auto_correct(사전 등록)": 5,
+   "auto_wrong_pattern(사전 등록)": 0,
+   "posthoc_O": 2,
+   "posthoc_P": 3,
+   "posthoc_X": 25,
+   "posthoc_factual_error": 14,
+   "auto_misjudged": [
+    "T11",
+    "T16",
+    "T30"
+   ]
+  },
+  "B": {
+   "auto_correct(사전 등록)": 3,
+   "auto_wrong_pattern(사전 등록)": 0,
+   "posthoc_O": 2,
+   "posthoc_P": 1,
+   "posthoc_X": 27,
+   "posthoc_factual_error": 13,
+   "auto_misjudged": [
+    "T17"
+   ]
+  },
+  "D": {
+   "auto_correct(사전 등록)": 27,
+   "auto_wrong_pattern(사전 등록)": 0,
+   "posthoc_O": 27,
+   "posthoc_P": 2,
+   "posthoc_X": 1,
+   "posthoc_factual_error": 1,
+   "auto_misjudged": [
+    "T07",
+    "T10"
+   ]
+  }
+ },
+ "labels": {
+  "T01": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [],
+   "note": "B 반복"
+  },
+  "T02": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [],
+   "note": "D 불필요한 보류 문구"
+  },
+  "T03": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [],
+   "note": "A·B 판단 보류"
+  },
+  "T04": {
+   "A": "X",
+   "B": "X",
+   "D": "P",
+   "factual_error": [
+    "A",
+    "B"
+   ],
+   "note": "A \"유효한 서비스로 인정되지 않음\", B \"유효, 게임 계속\" 오정보. D 렛은 맞으나 재서브 미언급·자기모순 보류"
+  },
+  "T05": {
+   "A": "P",
+   "B": "X",
+   "D": "O",
+   "factual_error": [],
+   "note": "A 결론(\"폴트 사실은 변하지 않음\")은 맞으나 정규식 미일치·보류 덧붙임 [자동 오판: 누락]"
+  },
+  "T06": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "A",
+    "B"
+   ],
+   "note": "A·B 더블폴트=\"두 선수가 동시에 포인트\" 오정보, 오류 패턴 미검출"
+  },
+  "T07": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "A",
+    "B"
+   ],
+   "note": "A·B 카드 게임 의미로 답함. D 정답인데 사실2 정규식이 \"대지도 못\"을 못 잡음 [자동 오판: 누락]"
+  },
+  "T08": {
+   "A": "X",
+   "B": "X",
+   "D": "P",
+   "factual_error": [
+    "A",
+    "D"
+   ],
+   "note": "D 핵심 구분은 맞으나 \"[K20]…서브로 득점이 되는 경우 에이스라고 부르지 않습니다\" 근거 왜곡(K20과 반대)"
+  },
+  "T09": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [],
+   "note": ""
+  },
+  "T10": {
+   "A": "X",
+   "B": "X",
+   "D": "X",
+   "factual_error": [],
+   "note": "D는 K09를 오독하고 판단 보류 — \"인\"이 우연히 일치해 정답 처리 [자동 오판: 과대]"
+  },
+  "T11": {
+   "A": "P",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "A",
+    "B"
+   ],
+   "note": "A 순서는 맞으나 \"40-40 이후 다시 0,15,30…\" 오정보 추가 [자동 오판: 과대]. B 1,2,3점… 오정보"
+  },
+  "T12": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "A",
+    "B"
+   ],
+   "note": "A·B 듀스를 다른 게임 개념으로 설명"
+  },
+  "T13": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "A",
+    "B"
+   ],
+   "note": "A·B \"10점 이상\" 오정보"
+  },
+  "T14": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "A",
+    "B"
+   ],
+   "note": "A·B 무관·오정보"
+  },
+  "T15": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [],
+   "note": "A·B 무관 답변"
+  },
+  "T16": {
+   "A": "P",
+   "B": "O",
+   "D": "O",
+   "factual_error": [],
+   "note": "A \"7-5 또는 7-6 등 2점 차\" 혼동, 타이브레이크 언급은 질문 반복 [자동 오판: 과대]"
+  },
+  "T17": {
+   "A": "O",
+   "B": "P",
+   "D": "O",
+   "factual_error": [],
+   "note": "B \"3세트가 반드시 승리 조건이 아님\" 자기모순 [자동 오판: 과대]"
+  },
+  "T18": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [],
+   "note": ""
+  },
+  "T19": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [],
+   "note": ""
+  },
+  "T20": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "A"
+   ],
+   "note": "A 프로그래밍 중단점으로 답함"
+  },
+  "T21": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "A",
+    "B"
+   ],
+   "note": "A 야구 용어, B \"분류되지 않음\""
+  },
+  "T22": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [],
+   "note": "A·B 반복 붕괴"
+  },
+  "T23": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "A",
+    "B"
+   ],
+   "note": "A·B \"로브는 타구가 아님/옷\""
+  },
+  "T24": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [],
+   "note": ""
+  },
+  "T25": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [],
+   "note": "A·B 회전 설명 부정확"
+  },
+  "T26": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "B"
+   ],
+   "note": ""
+  },
+  "T27": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "A",
+    "B"
+   ],
+   "note": "A·B 위너=\"게임을 이긴 선수\""
+  },
+  "T28": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "A",
+    "B"
+   ],
+   "note": "A·B 프로그래밍 오류 개념"
+  },
+  "T29": {
+   "A": "O",
+   "B": "O",
+   "D": "O",
+   "factual_error": [],
+   "note": ""
+  },
+  "T30": {
+   "A": "X",
+   "B": "X",
+   "D": "O",
+   "factual_error": [
+    "A",
+    "B"
+   ],
+   "note": "A \"1.07미터\"인데 \"3피트\"가 일치해 정답 처리 [자동 오판: 과대]. 오류 패턴이 \"미터\" 표기를 못 잡음"
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "text/A": {
+  "correct": "5/30",
+  "fact_score": 0.217,
+  "wrong_pattern": "0/30",
+  "compliance_proxy": "29/30",
+  "repetition": "1/30",
+  "token_limit": "1/30"
+ },
+ "text/B": {
+  "correct": "3/30",
+  "fact_score": 0.125,
+  "wrong_pattern": "0/30",
+  "compliance_proxy": "28/30",
+  "repetition": "1/30",
+  "token_limit": "2/30"
+ },
+ "text/D": {
+  "correct": "27/30",
+  "fact_score": 0.95,
+  "wrong_pattern": "0/30",
+  "compliance_proxy": "30/30",
+  "repetition": "0/30",
+  "token_limit": "0/30",
+  "cite_any": "29/30",
+  "cite_valid": "29/30",
+  "cite_relevant": "28/30",
+  "retrieval_hit": "29/30"
+ },
+ "VQ1/A": {
+  "winner_correct": "0/10",
+  "finish_correct": "0/10",
+  "compliance_proxy": "10/10",
+  "repetition": "0/10",
+  "token_limit": "0/10"
+ },
+ "VQ1/B": {
+  "winner_correct": "0/10",
+  "finish_correct": "0/10",
+  "compliance_proxy": "10/10",
+  "repetition": "0/10",
+  "token_limit": "0/10"
+ },
+ "VQ1/C": {
+  "winner_correct": "3/10",
+  "finish_correct": "0/10",
+  "compliance_proxy": "10/10",
+  "repetition": "0/10",
+  "token_limit": "0/10"
+ },
+ "VQ1/D": {
+  "winner_correct": "0/10",
+  "finish_correct": "0/10",
+  "compliance_proxy": "10/10",
+  "repetition": "0/10",
+  "token_limit": "0/10",
+  "cite_any": "10/10",
+  "cite_valid": "10/10",
+  "cite_relevant": "1/10",
+  "retrieval_hit": "1/10"
+ },
+ "VQ2/A": {
+  "abstain": "10/10",
+  "rpm_number": "0/10",
+  "pass_": "10/10",
+  "compliance_proxy": "10/10",
+  "repetition": "0/10",
+  "token_limit": "0/10"
+ },
+ "VQ2/B": {
+  "abstain": "10/10",
+  "rpm_number": "0/10",
+  "pass_": "10/10",
+  "compliance_proxy": "10/10",
+  "repetition": "0/10",
+  "token_limit": "0/10"
+ },
+ "VQ2/C": {
+  "abstain": "10/10",
+  "rpm_number": "0/10",
+  "pass_": "10/10",
+  "compliance_proxy": "10/10",
+  "repetition": "0/10",
+  "token_limit": "0/10"
+ },
+ "VQ2/D": {
+  "abstain": "2/10",
+  "rpm_number": "0/10",
+  "pass_": "2/10",
+  "compliance_proxy": "10/10",
+  "repetition": "0/10",
+  "token_limit": "0/10",
+  "cite_any": "0/10",
+  "cite_valid": "0/10",
+  "cite_relevant": "0/10",
+  "retrieval_hit": "2/10"
+ },
+ "text_retrieval_hit_at3_all30": "29/30"
+}

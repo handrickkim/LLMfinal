@@ -1,0 +1,302 @@
+start 2026-12-01 09:29:30
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.33it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 111.49it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 187.59it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 238.59it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 268.37it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 284.38it/s]
+Loading weights:  25%|██▌       | 181/713 [00:00<00:01, 297.51it/s]
+Loading weights:  30%|██▉       | 213/713 [00:00<00:01, 303.04it/s]
+Loading weights:  35%|███▍      | 246/713 [00:00<00:01, 306.66it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 311.98it/s]
+Loading weights:  44%|████▍     | 312/713 [00:01<00:01, 312.09it/s]
+Loading weights:  48%|████▊     | 345/713 [00:01<00:01, 313.29it/s]
+Loading weights:  53%|█████▎    | 378/713 [00:01<00:01, 313.78it/s]
+Loading weights:  68%|██████▊   | 484/713 [00:01<00:00, 531.97it/s]
+Loading weights:  97%|█████████▋| 693/713 [00:01<00:00, 991.67it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 451.59it/s]
+{'round': 1, 'phase': 'optimizer.step', 'peak_reserved_gib': 10.78, 'peak_allocated_gib': 9.24}
+{'round': 2, 'phase': 'optimizer.step', 'peak_reserved_gib': 10.78, 'peak_allocated_gib': 9.49}
+PROBE True 10.78
+PROBE_DONE 09:29:53
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.34it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 111.73it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 188.12it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 239.68it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 270.11it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 286.12it/s]
+Loading weights:  25%|██▌       | 181/713 [00:00<00:01, 299.24it/s]
+Loading weights:  30%|██▉       | 213/713 [00:00<00:01, 304.85it/s]
+Loading weights:  35%|███▍      | 246/713 [00:00<00:01, 308.06it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 312.65it/s]
+Loading weights:  44%|████▍     | 312/713 [00:01<00:01, 313.23it/s]
+Loading weights:  48%|████▊     | 345/713 [00:01<00:01, 313.99it/s]
+Loading weights:  53%|█████▎    | 378/713 [00:01<00:01, 315.45it/s]
+Loading weights:  68%|██████▊   | 486/713 [00:01<00:00, 538.82it/s]
+Loading weights:  97%|█████████▋| 694/713 [00:01<00:00, 986.18it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 453.86it/s]
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+[12-01 09:35:59] aprime_s43 epoch 1 step 50 loss 0.1038 elapsed 358s peak 10.81GiB
+[12-01 09:42:00] aprime_s43 epoch 1 step 100 loss 0.0366 elapsed 719s peak 10.81GiB
+[12-01 09:47:58] aprime_s43 epoch 1 step 150 loss 0.0739 elapsed 1077s peak 10.81GiB
+[12-01 09:53:56] aprime_s43 epoch 1 step 200 loss 0.0483 elapsed 1436s peak 10.81GiB
+[12-01 09:59:57] aprime_s43 epoch 1 step 250 loss 0.0589 elapsed 1796s peak 10.81GiB
+[12-01 10:06:03] aprime_s43 epoch 1 step 300 loss 0.0456 elapsed 2162s peak 10.81GiB
+[12-01 10:11:54] aprime_s43 epoch 1 step 350 loss 0.0836 elapsed 2514s peak 10.81GiB
+[12-01 10:18:02] aprime_s43 epoch 1 step 400 loss 0.1050 elapsed 2881s peak 10.81GiB
+[12-01 10:24:13] aprime_s43 epoch 1 step 450 loss 0.0597 elapsed 3252s peak 10.81GiB
+[12-01 10:30:24] aprime_s43 epoch 1 step 500 loss 0.0310 elapsed 3623s peak 10.81GiB
+[12-01 10:36:31] aprime_s43 epoch 1 step 550 loss 0.0645 elapsed 3990s peak 10.81GiB
+[12-01 10:42:44] aprime_s43 epoch 1 step 600 loss 0.0512 elapsed 4363s peak 10.81GiB
+[12-01 10:48:48] aprime_s43 epoch 1 step 650 loss 0.0472 elapsed 4728s peak 10.81GiB
+[12-01 10:54:55] aprime_s43 epoch 1 step 700 loss 0.0832 elapsed 5094s peak 10.81GiB
+[12-01 11:01:09] aprime_s43 epoch 1 step 750 loss 0.0428 elapsed 5468s peak 10.81GiB
+$TENNIS_WORKSPACE/tennis-vlm-env/lib/python3.11/site-packages/peft/utils/save_and_load.py:307: UserWarning: Could not find a config file in Qwen/Qwen3-VL-4B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[12-01 11:04:33] aprime_s43 epoch 1 done loss 0.0748 saved $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/aprime/runs/aprime_s43/adapters/epoch1
+[12-01 11:07:12] aprime_s43 epoch 2 step 800 loss 0.0636 elapsed 5831s peak 10.81GiB
+[12-01 11:13:21] aprime_s43 epoch 2 step 850 loss 0.0533 elapsed 6200s peak 10.81GiB
+[12-01 11:19:18] aprime_s43 epoch 2 step 900 loss 0.0647 elapsed 6558s peak 10.81GiB
+[12-01 11:25:18] aprime_s43 epoch 2 step 950 loss 0.0650 elapsed 6917s peak 10.81GiB
+[12-01 11:31:28] aprime_s43 epoch 2 step 1000 loss 0.1026 elapsed 7287s peak 10.81GiB
+[12-01 11:37:25] aprime_s43 epoch 2 step 1050 loss 0.0491 elapsed 7644s peak 10.81GiB
+[12-01 11:43:37] aprime_s43 epoch 2 step 1100 loss 0.0468 elapsed 8017s peak 10.81GiB
+[12-01 11:49:41] aprime_s43 epoch 2 step 1150 loss 0.0532 elapsed 8381s peak 10.81GiB
+[12-01 11:55:45] aprime_s43 epoch 2 step 1200 loss 0.0360 elapsed 8744s peak 10.81GiB
+[12-01 12:01:47] aprime_s43 epoch 2 step 1250 loss 0.0434 elapsed 9106s peak 10.81GiB
+[12-01 12:07:47] aprime_s43 epoch 2 step 1300 loss 0.0364 elapsed 9466s peak 10.81GiB
+[12-01 12:13:56] aprime_s43 epoch 2 step 1350 loss 0.0513 elapsed 9835s peak 10.81GiB
+[12-01 12:20:00] aprime_s43 epoch 2 step 1400 loss 0.0396 elapsed 10199s peak 10.81GiB
+[12-01 12:26:05] aprime_s43 epoch 2 step 1450 loss 0.0712 elapsed 10565s peak 10.81GiB
+[12-01 12:32:08] aprime_s43 epoch 2 step 1500 loss 0.0819 elapsed 10927s peak 10.81GiB
+[12-01 12:38:14] aprime_s43 epoch 2 step 1550 loss 0.0448 elapsed 11294s peak 10.81GiB
+[12-01 12:39:08] aprime_s43 epoch 2 done loss 0.0614 saved $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/aprime/runs/aprime_s43/adapters/epoch2
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.30it/s]
+Loading weights:   4%|▍         | 31/713 [00:00<00:03, 174.51it/s]
+Loading weights:   8%|▊         | 60/713 [00:00<00:02, 225.64it/s]
+Loading weights:  13%|█▎        | 93/713 [00:00<00:02, 262.33it/s]
+Loading weights:  18%|█▊        | 126/713 [00:00<00:02, 283.20it/s]
+Loading weights:  22%|██▏       | 159/713 [00:00<00:01, 296.27it/s]
+Loading weights:  27%|██▋       | 192/713 [00:00<00:01, 301.82it/s]
+Loading weights:  32%|███▏      | 225/713 [00:00<00:01, 304.22it/s]
+Loading weights:  36%|███▌      | 258/713 [00:00<00:01, 309.67it/s]
+Loading weights:  41%|████      | 291/713 [00:01<00:01, 314.79it/s]
+Loading weights:  45%|████▌     | 324/713 [00:01<00:01, 313.49it/s]
+Loading weights:  50%|█████     | 357/713 [00:01<00:01, 314.15it/s]
+Loading weights:  55%|█████▍    | 390/713 [00:01<00:01, 313.30it/s]
+Loading weights:  82%|████████▏ | 582/713 [00:01<00:00, 781.68it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 465.26it/s]
+[12-01 12:39:10] aprime_s43 done 1558 steps 11346.9s reload 504/504
+TRAIN_DONE 12:39:11
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:14,  9.51it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 112.57it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 190.13it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 242.76it/s]
+Loading weights:  16%|█▋        | 116/713 [00:00<00:02, 277.26it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 289.46it/s]
+Loading weights:  26%|██▌       | 184/713 [00:00<00:01, 311.43it/s]
+Loading weights:  30%|███       | 216/713 [00:00<00:01, 308.45it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 306.25it/s]
+Loading weights:  39%|███▉      | 281/713 [00:01<00:01, 316.47it/s]
+Loading weights:  44%|████▍     | 313/713 [00:01<00:01, 313.48it/s]
+Loading weights:  49%|████▊     | 346/713 [00:01<00:01, 315.95it/s]
+Loading weights:  53%|█████▎    | 379/713 [00:01<00:01, 318.91it/s]
+Loading weights:  70%|███████   | 502/713 [00:01<00:00, 588.83it/s]
+Loading weights:  98%|█████████▊| 700/713 [00:01<00:00, 1000.24it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 460.67it/s] 
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+0 340 20200201-W-Australian_Open-F-Sofia_Kenin-Garbine_Muguruza_155104_155270 {'aprime_s43/epoch1': '{"server":"아래쪽","shot_count":4,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'aprime_s43/epoch2': '{"server":"아래쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 9s
+25 340 20230905-M-US_Open-QF-Frances_Tiafoe-Ben_Shelton_48589_48677 {'aprime_s43/epoch1': '{"server":"아래쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"위쪽"}', 'aprime_s43/epoch2': '{"server":"아래쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}'} 200s
+50 340 20220909-M-US_Open-SF-Casper_Ruud-Karen_Khachanov_62301_62417 {'aprime_s43/epoch1': '{"server":"아래쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'aprime_s43/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}'} 394s
+75 340 20230123-M-Australian_Open-R16-Novak_Djokovic-Alex_De_Minaur_99762_100303 {'aprime_s43/epoch1': '{"server":"위쪽","shot_count":12,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'aprime_s43/epoch2': '{"server":"위쪽","shot_count":12,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 588s
+100 340 20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_189759_189865 {'aprime_s43/epoch1': '{"server":"아래쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'aprime_s43/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}'} 780s
+125 340 20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_184618_184706 {'aprime_s43/epoch1': '{"server":"아래쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}', 'aprime_s43/epoch2': '{"server":"아래쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}'} 976s
+150 340 20230124-W-Australian_Open-QF-Victoria_Azarenka-Jessica_Pegula_53667_54126 {'aprime_s43/epoch1': '{"server":"위쪽","shot_count":12,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'aprime_s43/epoch2': '{"server":"위쪽","shot_count":12,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 1168s
+175 340 20220909-M-US_Open-SF-Casper_Ruud-Karen_Khachanov_30965_31074 {'aprime_s43/epoch1': '{"server":"아래쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'aprime_s43/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}'} 1362s
+200 340 20200131-M-Australian_Open-SF-Dominic_Thiem-Alexander_Zverev_26947_27101 {'aprime_s43/epoch1': '{"server":"아래쪽","shot_count":4,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'aprime_s43/epoch2': '{"server":"아래쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 1554s
+225 340 20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova_10686_10879 {'aprime_s43/epoch1': '{"server":"아래쪽","shot_count":4,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'aprime_s43/epoch2': '{"server":"아래쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 1749s
+250 340 20230123-M-Australian_Open-R16-Novak_Djokovic-Alex_De_Minaur_45966_46186 {'aprime_s43/epoch1': '{"server":"아래쪽","shot_count":6,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'aprime_s43/epoch2': '{"server":"아래쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 1939s
+275 340 20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep_17952_18046 {'aprime_s43/epoch1': '{"server":"위쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"위쪽"}', 'aprime_s43/epoch2': '{"server":"위쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"위쪽"}'} 2131s
+300 340 20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep_38611_38896 {'aprime_s43/epoch1': '{"server":"위쪽","shot_count":7,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'aprime_s43/epoch2': '{"server":"위쪽","shot_count":7,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 2323s
+325 340 20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_62941_63134 {'aprime_s43/epoch1': '{"server":"아래쪽","shot_count":4,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'aprime_s43/epoch2': '{"server":"아래쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 2515s
+{
+ "meta": {
+  "data": "tvl_val",
+  "n": 340,
+  "systems": [
+   "aprime_s43/epoch1",
+   "aprime_s43/epoch2"
+  ],
+  "adapters": {
+   "aprime_s43/epoch1": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/aprime/runs/aprime_s43/adapters/epoch1",
+   "aprime_s43/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/aprime/runs/aprime_s43/adapters/epoch2"
+  },
+  "seconds": 2621.8,
+  "peak_reserved_gib": 4.39,
+  "final_run": false,
+  "at": "2026-12-01 13:23:04"
+ },
+ "metrics": {
+  "aprime_s43/epoch1": {
+   "gold": {
+    "n": 340,
+    "json_parsed": 340,
+    "server": {
+     "acc": 0.9882,
+     "correct": 336,
+     "n": 340
+    },
+    "point_winner": {
+     "acc": 0.6176,
+     "correct": 210,
+     "n": 340,
+     "macro_f1_server_vs_receiver": 0.5673,
+     "macro_f1_position": 0.5673,
+     "pred_server_win_rate": 0.6706,
+     "gold_server_win_rate": 0.6706,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 47,
+      "리시버 득점→서버 득점": 65,
+      "서버 득점→리시버 득점": 65,
+      "서버 득점→서버 득점": 163
+     }
+    },
+    "end_phase": {
+     "acc": 0.9676,
+     "correct": 329,
+     "n": 340,
+     "macro_f1": 0.9624,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 228,
+      "랠리 종료→서브 종료": 6,
+      "서브 종료→랠리 종료": 5,
+      "서브 종료→서브 종료": 101
+     }
+    },
+    "last_shot": {
+     "acc": 0.4647,
+     "correct": 158,
+     "n": 340,
+     "macro_f1": 0.4717,
+     "confusion_gold_x_pred": {
+      "백핸드→백핸드": 116,
+      "백핸드→서브": 3,
+      "백핸드→포핸드": 2,
+      "서브→백핸드": 9,
+      "서브→서브": 40,
+      "포핸드→백핸드": 163,
+      "포핸드→서브": 5,
+      "포핸드→포핸드": 2
+     }
+    },
+    "shot_count": {
+     "mae": 0.376,
+     "exact": 0.6912,
+     "within1": 0.9588,
+     "n": 340,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 48,
+      "10": 16,
+      "11": 1,
+      "12": 26,
+      "2": 59,
+      "3": 44,
+      "4": 38,
+      "5": 36,
+      "6": 36,
+      "7": 23,
+      "8": 9,
+      "9": 4
+     }
+    },
+    "server+winner+end_phase": 0.5971
+   }
+  },
+  "aprime_s43/epoch2": {
+   "gold": {
+    "n": 340,
+    "json_parsed": 340,
+    "server": {
+     "acc": 0.9971,
+     "correct": 339,
+     "n": 340
+    },
+    "point_winner": {
+     "acc": 0.6059,
+     "correct": 206,
+     "n": 340,
+     "macro_f1_server_vs_receiver": 0.584,
+     "macro_f1_position": 0.5431,
+     "pred_server_win_rate": 0.5588,
+     "gold_server_win_rate": 0.6706,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 64,
+      "리시버 득점→서버 득점": 48,
+      "서버 득점→리시버 득점": 86,
+      "서버 득점→서버 득점": 142
+     }
+    },
+    "end_phase": {
+     "acc": 0.9559,
+     "correct": 325,
+     "n": 340,
+     "macro_f1": 0.9485,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 227,
+      "랠리 종료→서브 종료": 7,
+      "서브 종료→랠리 종료": 8,
+      "서브 종료→서브 종료": 98
+     }
+    },
+    "last_shot": {
+     "acc": 0.6059,
+     "correct": 206,
+     "n": 340,
+     "macro_f1": 0.5177,
+     "confusion_gold_x_pred": {
+      "백핸드→서브": 2,
+      "백핸드→포핸드": 119,
+      "서브→서브": 38,
+      "서브→포핸드": 11,
+      "포핸드→서브": 2,
+      "포핸드→포핸드": 168
+     }
+    },
+    "shot_count": {
+     "mae": 0.344,
+     "exact": 0.6853,
+     "within1": 0.9824,
+     "n": 340,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 42,
+      "10": 4,
+      "11": 5,
+      "12": 20,
+      "2": 63,
+      "3": 59,
+      "4": 34,
+      "5": 43,
+      "6": 34,
+      "7": 16,
+      "8": 8,
+      "9": 12
+     }
+    },
+    "server+winner+end_phase": 0.5912
+   }
+  }
+ }
+}
+EVAL_DONE 13:23:05
+exit 0 2026-12-01 13:23:05

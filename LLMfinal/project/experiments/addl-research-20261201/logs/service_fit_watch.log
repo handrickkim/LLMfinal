@@ -1,0 +1,16 @@
+2026-12-02 09:51:36 갱신 시작
+0.867}, "기본−winner_macro_f1": {"top1": "B_s42_e2", "kendall_tau_vs_base": 0.467}, "기본−all_5_fields": {"top1": "B_s42_e2", "kendall_tau_vs_base": 1.0}, "기본−last_shot_macro_f1": {"top1": "B_s42_e2", "kendall_tau_vs_base": 0.867}, "기본−shot_exact": {"top1": "B_s42_e2", "kendall_tau_vs_base": 0.867}, "기본−end_phase_acc": {"top1": "B_s42_e2", "kendall_tau_vs_base": 0.867}}}
+ rc=0
+2026-12-02 17:33:53 갱신 시작
+.905}, "기본−winner_macro_f1": {"top1": "D_s42_e1", "kendall_tau_vs_base": 0.619}, "기본−all_5_fields": {"top1": "B_s42_e2", "kendall_tau_vs_base": 0.905}, "기본−last_shot_macro_f1": {"top1": "B_s42_e2", "kendall_tau_vs_base": 0.81}, "기본−shot_exact": {"top1": "D_s42_e1", "kendall_tau_vs_base": 0.905}, "기본−end_phase_acc": {"top1": "D_s42_e1", "kendall_tau_vs_base": 0.905}}}
+ rc=0
+2026-12-03 01:57:06 갱신 시작
+.905}, "기본−winner_macro_f1": {"top1": "D_s42_e1", "kendall_tau_vs_base": 0.619}, "기본−all_5_fields": {"top1": "B_s42_e2", "kendall_tau_vs_base": 0.905}, "기본−last_shot_macro_f1": {"top1": "B_s42_e2", "kendall_tau_vs_base": 0.81}, "기본−shot_exact": {"top1": "D_s42_e1", "kendall_tau_vs_base": 0.905}, "기본−end_phase_acc": {"top1": "D_s42_e1", "kendall_tau_vs_base": 0.905}}}
+ rc=0
+2026-12-03 04:19:31 갱신 시작
+889}, "기본−winner_macro_f1": {"top1": "D_s42_e1", "kendall_tau_vs_base": 0.722}, "기본−all_5_fields": {"top1": "B_s42_e2", "kendall_tau_vs_base": 0.944}, "기본−last_shot_macro_f1": {"top1": "B_s42_e2", "kendall_tau_vs_base": 0.833}, "기본−shot_exact": {"top1": "D_s42_e1", "kendall_tau_vs_base": 0.889}, "기본−end_phase_acc": {"top1": "D_s42_e1", "kendall_tau_vs_base": 0.944}}}
+ rc=0
+2026-12-03 17:12:03 갱신 시작
+911}, "기본−winner_macro_f1": {"top1": "D_s42_e1", "kendall_tau_vs_base": 0.778}, "기본−all_5_fields": {"top1": "B_s42_e2", "kendall_tau_vs_base": 0.956}, "기본−last_shot_macro_f1": {"top1": "B_s42_e2", "kendall_tau_vs_base": 0.867}, "기본−shot_exact": {"top1": "D_s42_e1", "kendall_tau_vs_base": 0.911}, "기본−end_phase_acc": {"top1": "D_s42_e1", "kendall_tau_vs_base": 0.956}}}
+ rc=0
+2026-12-09 00:02:51 감시 종료

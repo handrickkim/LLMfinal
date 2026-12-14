@@ -1,0 +1,544 @@
+[
+ {
+  "bucket": "서브 득점",
+  "clip_id": "20210210-M-Australian_Open-R64-Ugo_Humbert-Nick_Kyrgios_113841_114223",
+  "gold5": {
+   "server": "아래쪽",
+   "shot_count": 1,
+   "last_shot": "서브",
+   "end_phase": "서브 종료",
+   "point_winner": "아래쪽"
+  },
+  "raw_last_shot": {
+   "shot_outcome": "winner",
+   "technique": "",
+   "wing": "null",
+   "approach_net": false
+  },
+  "n_raw_shots": 1,
+  "target_ko": "아래쪽 선수가 서브를 넣습니다. 서브 한 방으로 끝납니다. 아래쪽 선수의 서브 득점입니다.",
+  "statements": [
+   {
+    "text": "아래쪽 선수가 서브를 넣습니다.",
+    "evidence": "server"
+   },
+   {
+    "text": "서브 한 방으로 끝납니다. 아래쪽 선수의 서브 득점입니다.",
+    "evidence": "shot_count=1 ∧ point_winner=server ⇒ 서브 득점(에이스·서비스 위너 구분 안 함)"
+   }
+  ],
+  "reference_en_filter": [
+   {
+    "sentence": "Humbert starts his service game at 2-all with a fault.",
+    "verdict": "제외: 영상 밖 정보(점수·경기상황)",
+    "claims": []
+   },
+   {
+    "sentence": "He'll want to avoid giving Kyrgios too many looks at a second serve here.",
+    "verdict": "제외: 영상 밖 정보(심리·의도)",
+    "claims": []
+   }
+  ]
+ },
+ {
+  "bucket": "더블폴트",
+  "clip_id": "20200129-M-Australian_Open-QF-Rafael_Nadal-Dominic_Thiem_197662_197848",
+  "gold5": {
+   "server": "아래쪽",
+   "shot_count": 1,
+   "last_shot": "서브",
+   "end_phase": "서브 종료",
+   "point_winner": "위쪽"
+  },
+  "raw_last_shot": {
+   "shot_outcome": "unforced-error",
+   "technique": "",
+   "wing": "null",
+   "approach_net": false
+  },
+  "n_raw_shots": 1,
+  "target_ko": "아래쪽 선수의 서브로 포인트가 시작됩니다. 서브가 들어가지 않아 위쪽 선수가 포인트를 가져갑니다. 더블폴트입니다.",
+  "statements": [
+   {
+    "text": "아래쪽 선수의 서브로 포인트가 시작됩니다.",
+    "evidence": "server"
+   },
+   {
+    "text": "서브가 들어가지 않아 위쪽 선수가 포인트를 가져갑니다. 더블폴트입니다.",
+    "evidence": "shot_count=1 ∧ point_winner=receiver ⇒ 더블폴트"
+   }
+  ],
+  "reference_en_filter": [
+   {
+    "sentence": "And there is the double fault!",
+    "verdict": "유지 후보",
+    "claims": [
+     "double_fault"
+    ]
+   },
+   {
+    "sentence": "The changing court position from Nadal perhaps playing on his mind.",
+    "verdict": "제외: 검증 가능 주장 없음",
+    "claims": []
+   },
+   {
+    "sentence": "Thiem tries to force the issue on the second serve and nets it.",
+    "verdict": "유지 후보(이름은 위치로 치환 필요)",
+    "claims": [
+     "error"
+    ]
+   },
+   {
+    "sentence": "A cheap gift makes it 15-all.",
+    "verdict": "제외: 영상 밖 정보(점수·경기상황)",
+    "claims": []
+   }
+  ]
+ },
+ {
+  "bucket": "리턴 실수",
+  "clip_id": "20210909-W-US_Open-SF-Aryna_Sabalenka-Leylah_Fernandez_202959_203074",
+  "gold5": {
+   "server": "위쪽",
+   "shot_count": 2,
+   "last_shot": "포핸드",
+   "end_phase": "서브 종료",
+   "point_winner": "위쪽"
+  },
+  "raw_last_shot": {
+   "shot_outcome": "forced-error",
+   "technique": "ground",
+   "wing": "forehand",
+   "approach_net": false
+  },
+  "n_raw_shots": 2,
+  "target_ko": "위쪽 선수의 서브로 포인트가 시작됩니다. 아래쪽 선수의 리턴이 실패하며 위쪽 선수가 포인트를 가져갑니다.",
+  "statements": [
+   {
+    "text": "위쪽 선수의 서브로 포인트가 시작됩니다.",
+    "evidence": "server"
+   },
+   {
+    "text": "아래쪽 선수의 리턴이 실패하며 위쪽 선수가 포인트를 가져갑니다.",
+    "evidence": "shot_count=2 ∧ point_winner=server ⇒ 리턴 실수"
+   }
+  ],
+  "reference_en_filter": [
+   {
+    "sentence": "Sabalenka goes for the aggressive return down the line but misses the mark!",
+    "verdict": "유지 후보(이름은 위치로 치환 필요)",
+    "claims": [
+     "error",
+     "dtl"
+    ]
+   },
+   {
+    "sentence": "That is a massive hold for Leylah Fernandez.",
+    "verdict": "제외: 검증 가능 주장 없음",
+    "claims": []
+   },
+   {
+    "sentence": "She navigates the danger and leads 5-4 in the deciding set.",
+    "verdict": "제외: 영상 밖 정보(점수·경기상황)",
+    "claims": []
+   },
+   {
+    "sentence": "Now, the immense pressure shifts squarely onto Sabalenka's shoulders to serve to stay in the US Open.",
+    "verdict": "제외: 영상 밖 정보(심리·의도)",
+    "claims": []
+   }
+  ]
+ },
+ {
+  "bucket": "리턴 위너",
+  "clip_id": "20220127-W-Australian_Open-SF-Iga_Swiatek-Danielle_Collins_114961_115052",
+  "gold5": {
+   "server": "아래쪽",
+   "shot_count": 2,
+   "last_shot": "포핸드",
+   "end_phase": "랠리 종료",
+   "point_winner": "위쪽"
+  },
+  "raw_last_shot": {
+   "shot_outcome": "winner",
+   "technique": "ground",
+   "wing": "forehand",
+   "approach_net": false
+  },
+  "n_raw_shots": 2,
+  "target_ko": "아래쪽 선수의 서브로 포인트가 시작됩니다. 위쪽 선수가 포핸드 리턴으로 바로 득점합니다.",
+  "statements": [
+   {
+    "text": "아래쪽 선수의 서브로 포인트가 시작됩니다.",
+    "evidence": "server"
+   },
+   {
+    "text": "위쪽 선수가 포핸드 리턴으로 바로 득점합니다.",
+    "evidence": "shot_count=2 ∧ point_winner=receiver ⇒ 리턴 위너, last_shot"
+   }
+  ],
+  "reference_en_filter": [
+   {
+    "sentence": "That is absolutely scorching!",
+    "verdict": "제외: 검증 가능 주장 없음",
+    "claims": []
+   },
+   {
+    "sentence": "Collins unloads on the inside-out forehand return, leaving Swiatek flat-footed.",
+    "verdict": "유지 후보(이름은 위치로 치환 필요)",
+    "claims": [
+     "forehand",
+     "inside_out"
+    ]
+   },
+   {
+    "sentence": "That winner brings up two match points—Danielle Collins is on the brink of her first Grand Slam final.",
+    "verdict": "제외: 영상 밖 정보(점수·경기상황,통계·순위·기록)",
+    "claims": [
+     "winner"
+    ]
+   }
+  ]
+ },
+ {
+  "bucket": "랠리 위너 (짧은)",
+  "clip_id": "20220906-W-US_Open-QF-Caroline_Garcia-Cori_Gauff_24506_24688",
+  "gold5": {
+   "server": "위쪽",
+   "shot_count": 3,
+   "last_shot": "백핸드",
+   "end_phase": "랠리 종료",
+   "point_winner": "위쪽"
+  },
+  "raw_last_shot": {
+   "shot_outcome": "winner",
+   "technique": "ground",
+   "wing": "backhand",
+   "approach_net": false
+  },
+  "n_raw_shots": 3,
+  "target_ko": "위쪽 선수의 서브로 포인트가 시작됩니다. 3구 짧은 랠리가 이어집니다. 마지막은 위쪽 선수의 백핸드 위너입니다.",
+  "statements": [
+   {
+    "text": "위쪽 선수의 서브로 포인트가 시작됩니다.",
+    "evidence": "server"
+   },
+   {
+    "text": "3구 짧은 랠리가 이어집니다.",
+    "evidence": "shot_count(구간: 1–4 짧음, 5–8 중간, 9+ 긺)"
+   },
+   {
+    "text": "마지막은 위쪽 선수의 백핸드 위너입니다.",
+    "evidence": "last_shot, point_winner, 홀짝(타자=득점자 ⇒ 위너)"
+   }
+  ],
+  "reference_en_filter": [
+   {
+    "sentence": "Coco Gauff finding the angles!",
+    "verdict": "제외: 검증 가능 주장 없음",
+    "claims": []
+   },
+   {
+    "sentence": "She handles the deep return and unleashes a backhand inside-out winner that Garcia can only watch.",
+    "verdict": "유지 후보(이름은 위치로 치환 필요)",
+    "claims": [
+     "winner",
+     "backhand",
+     "inside_out"
+    ]
+   },
+   {
+    "sentence": "That's the quality she needs to stay in this set.",
+    "verdict": "제외: 영상 밖 정보(심리·의도)",
+    "claims": []
+   }
+  ]
+ },
+ {
+  "bucket": "랠리 위너 (중간·긴)",
+  "clip_id": "20230126-W-Australian_Open-SF-Aryna_Sabalenka-Magda_Linette_21617_21860",
+  "gold5": {
+   "server": "위쪽",
+   "shot_count": 6,
+   "last_shot": "백핸드",
+   "end_phase": "랠리 종료",
+   "point_winner": "아래쪽"
+  },
+  "raw_last_shot": {
+   "shot_outcome": "winner",
+   "technique": "ground",
+   "wing": "backhand",
+   "approach_net": false
+  },
+  "n_raw_shots": 6,
+  "target_ko": "위쪽 선수가 서브를 넣습니다. 6구 중간 길이의 랠리가 이어집니다. 마지막은 아래쪽 선수의 백핸드 위너입니다.",
+  "statements": [
+   {
+    "text": "위쪽 선수가 서브를 넣습니다.",
+    "evidence": "server"
+   },
+   {
+    "text": "6구 중간 길이의 랠리가 이어집니다.",
+    "evidence": "shot_count(구간: 1–4 짧음, 5–8 중간, 9+ 긺)"
+   },
+   {
+    "text": "마지막은 아래쪽 선수의 백핸드 위너입니다.",
+    "evidence": "last_shot, point_winner, 홀짝(타자=득점자 ⇒ 위너)"
+   }
+  ],
+  "reference_en_filter": [
+   {
+    "sentence": "Stunning redirection from Magda Linette!",
+    "verdict": "제외: 검증 가능 주장 없음",
+    "claims": []
+   },
+   {
+    "sentence": "She isn't intimidated by the Sabalenka pace; she takes the ball early and changes direction down the line—first off the forehand, then finishes with a laser backhand winner.",
+    "verdict": "유지 후보(이름은 위치로 치환 필요)",
+    "claims": [
+     "winner",
+     "forehand",
+     "backhand",
+     "dtl"
+    ]
+   },
+   {
+    "sentence": "That's how you neutralize power.",
+    "verdict": "제외: 검증 가능 주장 없음",
+    "claims": []
+   }
+  ]
+ },
+ {
+  "bucket": "랠리 강요 실수 (중간·긴)",
+  "clip_id": "20200901-M-US_Open-R128-Andy_Murray-Yoshihito_Nishioka_49848_50050",
+  "gold5": {
+   "server": "위쪽",
+   "shot_count": 5,
+   "last_shot": "포핸드",
+   "end_phase": "랠리 종료",
+   "point_winner": "아래쪽"
+  },
+  "raw_last_shot": {
+   "shot_outcome": "forced-error",
+   "technique": "ground",
+   "wing": "forehand",
+   "approach_net": false
+  },
+  "n_raw_shots": 5,
+  "target_ko": "위쪽 선수의 서브로 포인트가 시작됩니다. 5구 중간 길이의 랠리가 이어집니다. 위쪽 선수가 포핸드에서 실수하고, 포인트는 아래쪽 선수에게 갑니다.",
+  "statements": [
+   {
+    "text": "위쪽 선수의 서브로 포인트가 시작됩니다.",
+    "evidence": "server"
+   },
+   {
+    "text": "5구 중간 길이의 랠리가 이어집니다.",
+    "evidence": "shot_count(구간: 1–4 짧음, 5–8 중간, 9+ 긺)"
+   },
+   {
+    "text": "위쪽 선수가 포핸드에서 실수하고, 포인트는 아래쪽 선수에게 갑니다.",
+    "evidence": "last_shot, point_winner, 홀짝(타자≠득점자 ⇒ 실수)"
+   }
+  ],
+  "reference_en_filter": [
+   {
+    "sentence": "Excellent aggression from Nishioka!",
+    "verdict": "제외: 검증 가능 주장 없음",
+    "claims": []
+   },
+   {
+    "sentence": "He pins Murray back with a deep return, steps in on the short ball, and rips a backhand approach.",
+    "verdict": "유지 후보(이름은 위치로 치환 필요)",
+    "claims": [
+     "backhand",
+     "net"
+    ]
+   },
+   {
+    "sentence": "Murray is completely rushed and nets the forehand.",
+    "verdict": "유지 후보(이름은 위치로 치환 필요)",
+    "claims": [
+     "forehand"
+    ]
+   },
+   {
+    "sentence": "Danger signs now at 15-30.",
+    "verdict": "제외: 영상 밖 정보(점수·경기상황)",
+    "claims": []
+   }
+  ]
+ },
+ {
+  "bucket": "랠리 자책 실수 (짧은)",
+  "clip_id": "20240125-W-Australian_Open-SF-Dayana_Yastremska-Qinwen_Zheng_107086_107207",
+  "gold5": {
+   "server": "아래쪽",
+   "shot_count": 3,
+   "last_shot": "포핸드",
+   "end_phase": "랠리 종료",
+   "point_winner": "위쪽"
+  },
+  "raw_last_shot": {
+   "shot_outcome": "unforced-error",
+   "technique": "ground",
+   "wing": "forehand",
+   "approach_net": false
+  },
+  "n_raw_shots": 3,
+  "target_ko": "아래쪽 선수가 서브를 넣습니다. 3구 짧은 랠리가 이어집니다. 아래쪽 선수의 포핸드가 실수로 이어지며 위쪽 선수가 득점합니다.",
+  "statements": [
+   {
+    "text": "아래쪽 선수가 서브를 넣습니다.",
+    "evidence": "server"
+   },
+   {
+    "text": "3구 짧은 랠리가 이어집니다.",
+    "evidence": "shot_count(구간: 1–4 짧음, 5–8 중간, 9+ 긺)"
+   },
+   {
+    "text": "아래쪽 선수의 포핸드가 실수로 이어지며 위쪽 선수가 득점합니다.",
+    "evidence": "last_shot, point_winner, 홀짝(타자≠득점자 ⇒ 실수)"
+   }
+  ],
+  "reference_en_filter": [
+   {
+    "sentence": "And she breaks!",
+    "verdict": "제외: 검증 가능 주장 없음",
+    "claims": []
+   },
+   {
+    "sentence": "Yastremska attacks the second serve again, drilling a deep return down the middle that handcuffs Zheng.",
+    "verdict": "제외: 검증 가능 주장 없음",
+    "claims": []
+   },
+   {
+    "sentence": "The Chinese star forces the error, and we are back on serve at 2–2.",
+    "verdict": "제외: 메타 불일치(forced)",
+    "claims": [
+     "forced",
+     "error"
+    ]
+   }
+  ]
+ },
+ {
+  "bucket": "12구 이상",
+  "clip_id": "20230127-M-Australian_Open-SF-Novak_Djokovic-Tommy_Paul_82349_82831",
+  "gold5": {
+   "server": "아래쪽",
+   "shot_count": 12,
+   "last_shot": "백핸드",
+   "end_phase": "랠리 종료",
+   "point_winner": "위쪽"
+  },
+  "raw_last_shot": {
+   "shot_outcome": "unforced-error",
+   "technique": "ground",
+   "wing": "backhand",
+   "approach_net": false
+  },
+  "n_raw_shots": 13,
+  "target_ko": "아래쪽 선수의 서브로 포인트가 시작됩니다. 12구 이상의 긴 랠리가 이어집니다. 마지막 타구는 백핸드였고, 포인트는 위쪽 선수가 가져갑니다.",
+  "statements": [
+   {
+    "text": "아래쪽 선수의 서브로 포인트가 시작됩니다.",
+    "evidence": "server"
+   },
+   {
+    "text": "12구 이상의 긴 랠리가 이어집니다.",
+    "evidence": "shot_count(구간: 1–4 짧음, 5–8 중간, 9+ 긺)"
+   },
+   {
+    "text": "마지막 타구는 백핸드였고, 포인트는 위쪽 선수가 가져갑니다.",
+    "evidence": "last_shot, point_winner (12구 이상은 홀짝 불가 → 위너/실수 언급 안 함)"
+   }
+  ],
+  "reference_en_filter": [
+   {
+    "sentence": "This is a tactical clinic.",
+    "verdict": "제외: 검증 가능 주장 없음",
+    "claims": []
+   },
+   {
+    "sentence": "Djokovic uses the slice to slow the tempo, daring Paul to generate his own pace.",
+    "verdict": "유지 후보(이름은 위치로 치환 필요)",
+    "claims": [
+     "slice"
+    ]
+   },
+   {
+    "sentence": "They trade blows until Paul attempts the backhand down the line and misses the target.",
+    "verdict": "유지 후보(이름은 위치로 치환 필요)",
+    "claims": [
+     "error",
+     "backhand",
+     "dtl"
+    ]
+   },
+   {
+    "sentence": "That error grants Djokovic two break points at 15-40.",
+    "verdict": "제외: 영상 밖 정보(점수·경기상황)",
+    "claims": [
+     "error"
+    ]
+   }
+  ]
+ },
+ {
+  "bucket": "네트 마무리(Tier2)",
+  "clip_id": "20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_108853_109288",
+  "gold5": {
+   "server": "아래쪽",
+   "shot_count": 11,
+   "last_shot": "백핸드",
+   "end_phase": "랠리 종료",
+   "point_winner": "위쪽"
+  },
+  "raw_last_shot": {
+   "shot_outcome": "unforced-error",
+   "technique": "volley",
+   "wing": "backhand",
+   "approach_net": false
+  },
+  "n_raw_shots": 11,
+  "target_ko": "아래쪽 선수가 서브를 넣습니다. 11구 긴 랠리가 이어집니다. 아래쪽 선수가 백핸드에서 실수하고, 포인트는 위쪽 선수에게 갑니다. 마지막 타구는 네트 앞 발리였습니다.",
+  "statements": [
+   {
+    "text": "아래쪽 선수가 서브를 넣습니다.",
+    "evidence": "server"
+   },
+   {
+    "text": "11구 긴 랠리가 이어집니다.",
+    "evidence": "shot_count(구간: 1–4 짧음, 5–8 중간, 9+ 긺)"
+   },
+   {
+    "text": "아래쪽 선수가 백핸드에서 실수하고, 포인트는 위쪽 선수에게 갑니다.",
+    "evidence": "last_shot, point_winner, 홀짝(타자≠득점자 ⇒ 실수)"
+   },
+   {
+    "text": "마지막 타구는 네트 앞 발리였습니다.",
+    "evidence": "[Tier2·미검증] rally[-1].technique=volley"
+   }
+  ],
+  "reference_en_filter": [
+   {
+    "sentence": "Brilliant counter-punching!",
+    "verdict": "제외: 검증 가능 주장 없음",
+    "claims": []
+   },
+   {
+    "sentence": "Thiem attacks the net, but Medvedev dips the pass low, forcing a difficult half-volley that Thiem can't handle.",
+    "verdict": "유지 후보(이름은 위치로 치환 필요)",
+    "claims": [
+     "volley"
+    ]
+   },
+   {
+    "sentence": "The pressure is right back on the Austrian at 15-30.",
+    "verdict": "제외: 영상 밖 정보(점수·경기상황,심리·의도)",
+    "claims": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,184 @@
+TennisCast 추론 웹: backend=qwen http://127.0.0.1:8783/
+127.0.0.1 - - [09/Dec/2026 15:51:18] "GET /api/config HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:51:22] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:51:22] "GET /api/config HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:55:58] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:55:58] "GET /assets/app.css HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:55:58] "GET /assets/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:55:58] "GET /api/config HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:55:58] "GET /assets/match.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:55:58] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 15:55:59] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:56:54] "POST /api/jobs HTTP/1.1" 202 -
+127.0.0.1 - - [09/Dec/2026 15:56:54] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:56:55] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:56:55] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:56:56] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:56:57] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:56:58] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:56:59] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:00] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:17,  9.18it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 109.70it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 184.32it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 234.89it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 265.08it/s]127.0.0.1 - - [09/Dec/2026 15:57:01] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+
+Loading weights:  21%|██        | 148/713 [00:00<00:02, 281.79it/s]
+Loading weights:  25%|██▌       | 181/713 [00:00<00:01, 295.97it/s]
+Loading weights:  30%|███       | 214/713 [00:00<00:01, 302.33it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 304.09it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 306.16it/s]
+Loading weights:  43%|████▎     | 310/713 [00:01<00:01, 306.50it/s]
+Loading weights:  48%|████▊     | 341/713 [00:01<00:01, 292.79it/s]
+Loading weights:  52%|█████▏    | 371/713 [00:01<00:01, 286.90it/s]127.0.0.1 - - [09/Dec/2026 15:57:01] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+
+Loading weights:  62%|██████▏   | 440/713 [00:01<00:00, 400.92it/s]
+Loading weights:  95%|█████████▌| 678/713 [00:01<00:00, 972.90it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 441.37it/s]
+127.0.0.1 - - [09/Dec/2026 15:57:02] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+{"qwen_stats": "model_loaded", "load_seconds": 3.24, "reserved_gib": 3.53}
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+127.0.0.1 - - [09/Dec/2026 15:57:03] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:04] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:05] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:05] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:06] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "6aa7dcaf4d88", "seconds": 4.48, "peak_reserved_gib": 4.09}
+127.0.0.1 - - [09/Dec/2026 15:57:07] "GET /api/jobs/116581c57747 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:07] "GET /api/jobs/116581c57747/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 15:57:07] "GET /api/jobs/116581c57747/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 15:57:07] "GET /api/jobs/116581c57747/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 15:57:14] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 15:57:14] "GET /api/jobs/116581c57747/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 15:57:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:33] "GET /assets/app.css HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:33] "GET /assets/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:33] "GET /api/config HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:33] "GET /assets/match.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:33] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:42] "POST /api/jobs HTTP/1.1" 202 -
+127.0.0.1 - - [09/Dec/2026 15:57:42] "GET /api/jobs/9bee6b30439c HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:42] "GET /api/jobs/9bee6b30439c HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:43] "GET /api/jobs/9bee6b30439c HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:44] "GET /api/jobs/9bee6b30439c HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:45] "GET /api/jobs/9bee6b30439c HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:46] "GET /api/jobs/9bee6b30439c HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:47] "GET /api/jobs/9bee6b30439c HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "6aa7dcaf4d88", "seconds": 3.97, "peak_reserved_gib": 4.09}
+127.0.0.1 - - [09/Dec/2026 15:57:47] "GET /api/jobs/9bee6b30439c HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:57:47] "GET /api/jobs/9bee6b30439c/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 15:57:47] "GET /api/jobs/9bee6b30439c/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 15:57:47] "GET /api/jobs/9bee6b30439c/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 15:57:49] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 15:57:50] "GET /api/jobs/9bee6b30439c/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 15:58:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:58:48] "GET /assets/app.css HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:58:48] "GET /assets/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:58:48] "GET /api/config HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:58:48] "GET /assets/match.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 15:58:48] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:10:59] "POST /api/jobs HTTP/1.1" 202 -
+127.0.0.1 - - [09/Dec/2026 16:10:59] "GET /api/jobs/f61b357d2c4a HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:00] "GET /api/jobs/f61b357d2c4a HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:01] "GET /api/jobs/f61b357d2c4a HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:02] "GET /api/jobs/f61b357d2c4a HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:03] "GET /api/jobs/f61b357d2c4a HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:03] "GET /api/jobs/f61b357d2c4a HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:04] "GET /api/jobs/f61b357d2c4a HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "6aa7dcaf4d88", "seconds": 3.96, "peak_reserved_gib": 4.09}
+127.0.0.1 - - [09/Dec/2026 16:11:05] "GET /api/jobs/f61b357d2c4a HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:05] "GET /api/jobs/f61b357d2c4a/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 16:11:05] "GET /api/jobs/f61b357d2c4a/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 16:11:05] "GET /api/jobs/f61b357d2c4a/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 16:11:09] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 16:11:09] "GET /api/jobs/f61b357d2c4a/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 16:11:39] "POST /api/library/e6be054201b67e04/analyze HTTP/1.1" 202 -
+127.0.0.1 - - [09/Dec/2026 16:11:39] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:40] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:42] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:43] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:45] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:46] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:48] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:50] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:52] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:54] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:56] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:11:58] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:00] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:02] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:04] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:05] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:07] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:09] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:11] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:13] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:15] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:17] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:19] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:21] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:23] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:25] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc870\ucf54\ube44\uce58.mp4:P00", "seconds": 3.74, "peak_reserved_gib": 4.09}
+127.0.0.1 - - [09/Dec/2026 16:12:27] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:29] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc870\ucf54\ube44\uce58.mp4:P00", "seconds": 3.83, "peak_reserved_gib": 4.09}
+127.0.0.1 - - [09/Dec/2026 16:12:31] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:33] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:35] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc870\ucf54\ube44\uce58.mp4:P00", "seconds": 4.23, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [09/Dec/2026 16:12:37] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:39] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc870\ucf54\ube44\uce58.mp4:P00", "seconds": 3.93, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [09/Dec/2026 16:12:41] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:43] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:45] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc870\ucf54\ube44\uce58.mp4:P00", "seconds": 4.22, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [09/Dec/2026 16:12:47] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:49] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc870\ucf54\ube44\uce58.mp4:P00", "seconds": 3.94, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [09/Dec/2026 16:12:51] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:53] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc870\ucf54\ube44\uce58.mp4:P00", "seconds": 3.83, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [09/Dec/2026 16:12:55] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:12:57] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc870\ucf54\ube44\uce58.mp4:P00", "seconds": 3.83, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [09/Dec/2026 16:12:59] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:13:01] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:13:03] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc870\ucf54\ube44\uce58.mp4:P00", "seconds": 4.03, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [09/Dec/2026 16:13:05] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:13:07] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc870\ucf54\ube44\uce58.mp4:P01", "seconds": 4.24, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [09/Dec/2026 16:13:09] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:13:11] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "\uc870\ucf54\ube44\uce58.mp4:P01", "seconds": 3.64, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [09/Dec/2026 16:13:13] "GET /api/jobs/f62c52e8bca3 HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:13:13] "GET /api/jobs/f62c52e8bca3/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 16:13:13] "GET /api/jobs/f62c52e8bca3/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 16:13:13] "GET /api/jobs/f62c52e8bca3/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 16:14:01] "GET /api/jobs/f62c52e8bca3/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 16:14:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:18] "GET /assets/app.css HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:18] "GET /assets/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:18] "GET /api/config HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:18] "GET /assets/match.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:18] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:36] "POST /api/jobs HTTP/1.1" 202 -
+127.0.0.1 - - [09/Dec/2026 16:14:36] "GET /api/jobs/fa4e34d52ebc HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:37] "GET /api/jobs/fa4e34d52ebc HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:38] "GET /api/jobs/fa4e34d52ebc HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:39] "GET /api/jobs/fa4e34d52ebc HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:39] "GET /api/jobs/fa4e34d52ebc HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:40] "GET /api/jobs/fa4e34d52ebc HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:41] "GET /api/jobs/fa4e34d52ebc HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "6aa7dcaf4d88", "seconds": 3.95, "peak_reserved_gib": 4.27}
+127.0.0.1 - - [09/Dec/2026 16:14:42] "GET /api/jobs/fa4e34d52ebc HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:14:42] "GET /api/jobs/fa4e34d52ebc/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 16:14:42] "GET /api/jobs/fa4e34d52ebc/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 16:14:42] "GET /api/jobs/fa4e34d52ebc/video HTTP/1.1" 206 -
+127.0.0.1 - - [09/Dec/2026 16:14:45] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 16:14:45] "GET /api/jobs/fa4e34d52ebc/video HTTP/1.1" 206 -

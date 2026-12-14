@@ -1,0 +1,587 @@
+{
+ "T001": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T002": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T003": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T004": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T005": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T006": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T007": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T008": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T009": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T010": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T011": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T012": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T013": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T014": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T015": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T016": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T017": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T018": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T019": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T020": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T021": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T022": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T023": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T024": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T025": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T026": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T027": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T028": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T029": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T030": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T031": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T032": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T033": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T034": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T035": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T036": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T037": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T038": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T039": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T040": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T041": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T042": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T043": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T044": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T045": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T046": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T047": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T048": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T049": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T050": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T051": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T052": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T053": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T054": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T055": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T056": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T057": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T058": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T059": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T060": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T061": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T062": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T063": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T064": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T065": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T066": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T067": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T068": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T069": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T070": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T071": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T072": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T073": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T074": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T075": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T076": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T077": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T078": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T079": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T080": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T081": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T082": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T083": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T084": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T085": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T086": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T087": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T088": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T089": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T090": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T091": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T092": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T093": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T094": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T095": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T096": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T097": {
+  "Z": "A8",
+  "X": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T098": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T099": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T100": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T101": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T102": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T103": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T104": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T105": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T106": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T107": {
+  "X": "A8",
+  "Y": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T108": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T109": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T110": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T111": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T112": {
+  "X": "A8",
+  "Z": "B8_oracle",
+  "Y": "C1_tail"
+ },
+ "T113": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T114": {
+  "Z": "A8",
+  "Y": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T115": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ },
+ "T116": {
+  "Y": "A8",
+  "X": "B8_oracle",
+  "Z": "C1_tail"
+ },
+ "T117": {
+  "Y": "A8",
+  "Z": "B8_oracle",
+  "X": "C1_tail"
+ }
+}

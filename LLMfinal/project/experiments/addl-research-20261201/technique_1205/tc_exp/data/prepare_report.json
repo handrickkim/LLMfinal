@@ -1,0 +1,66 @@
+{
+ "check": {
+  "n_train": 898,
+  "n_eval": 240,
+  "train_in_train_matches": true,
+  "eval_in_eval_matches": true,
+  "match_overlap": 0,
+  "clip_overlap": 0,
+  "eval_in_Btrain": 0,
+  "all_in_B_train_matches(165)": true,
+  "any_val_or_test_match": 0,
+  "classes_train": {
+   "서브": 150,
+   "그라운드": 150,
+   "발리": 150,
+   "스매시": 148,
+   "드롭샷": 150,
+   "로브": 150
+  },
+  "classes_eval": {
+   "서브": 40,
+   "그라운드": 40,
+   "발리": 40,
+   "스매시": 40,
+   "드롭샷": 40,
+   "로브": 40
+  },
+  "labels_ok": true
+ },
+ "ts_shuffle": {
+  "same_distribution": true,
+  "label_kept_rate": 0.154
+ },
+ "prompt": "이 테니스 포인트를 끝낸 마지막 타구의 기술은 무엇인가요? 서브, 그라운드, 발리, 스매시, 드롭샷, 로브 중 하나를 JSON {\"technique\": \"기술 이름\"} 한 줄로만 답하세요.",
+ "classes": [
+  "서브",
+  "그라운드",
+  "발리",
+  "스매시",
+  "드롭샷",
+  "로브"
+ ],
+ "frame_offsets": [
+  -0.48,
+  -0.24,
+  -0.08,
+  0.0,
+  0.08,
+  0.24,
+  0.48,
+  0.96
+ ],
+ "hashes": {
+  "TC/data/train.jsonl": "a82286d1500634ea0e98a58ff8eba3a60eceb981a049a9e78119026a58e4cfa3",
+  "TS/data/train.jsonl": "a839e803bd51c779d7f0c8c5e292c5e5a3a727053b4e65d45fe14f3714f24d61",
+  "data/manifest_eval_A8.json": "6893f58dfa5fe83494259960ee61501220311ce999558316e767eca7b1f78c93",
+  "data/manifest_eval_B8.json": "e0eccd286692606b6a1feb09444ea0cefa4688a5f9fc07d5972baa09cdc5030f",
+  "data/manifest_eval_C1.json": "9ccf9bb7e94c9e6ca86b3613417dbbf4610ee5ce57d51a3a0af396eca277f082",
+  "data/manifest_train_C1.json": "91d2b45e2a7ebcf998f7ccd09908524ae1c4c5ed6d897e3f66fd71df95ad7773"
+ },
+ "n_frame_dirs": {
+  "A8": 240,
+  "C1": 1138,
+  "B8": 240
+ }
+}

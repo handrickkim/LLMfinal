@@ -1,0 +1,5 @@
+_Tsitsipas-Karen_Khachanov_207340_207507 done 14.3 s {'server': True, 'shot_count': True, 'last_shot': False, 'end_phase': True, 'point_winner': False}
+-Novak_Djokovic-Taylor_Fritz_83902_84021 done 6.0 s {'server': True, 'shot_count': True, 'last_shot': True, 'end_phase': True, 'point_winner': True}
+ga_Swiatek-Aryna_Sabalenka_131687_131834 done 6.0 s {'server': True, 'shot_count': True, 'last_shot': True, 'end_phase': True, 'point_winner': True}
+saved $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/service_1204/results/integration_result.json
+INTEGRATION_OK

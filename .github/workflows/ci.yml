@@ -8,7 +8,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     defaults:
       run:
         working-directory: LLMfinal
@@ -23,3 +23,9 @@ jobs:
         run: bash tests/run_cpu_checks.sh
       - name: Submission checks (labels, recomputed metrics, path scan)
         run: python tests/verify_submission.py
+      - name: Presentation numbers against research files
+        run: python tests/verify_presentation_numbers.py
+      - name: README / docs links and command paths
+        run: python tests/check_docs.py
+      - name: Deep privacy and credential scan (incl. zip/xlsx/pptx)
+        run: python tests/security_scan.py

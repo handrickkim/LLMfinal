@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "data": "tvl_val",
+    "n": 680,
+    "systems": [
+      "base"
+    ],
+    "adapters": {},
+    "seconds": 1891.8,
+    "peak_reserved_gib": 3.89,
+    "final_run": false,
+    "at": "2026-12-03 23:43:38"
+  },
+  "metrics": {
+    "base": {
+      "gold": {
+        "n": 680,
+        "json_parsed": 680,
+        "server": {
+          "acc": 0.6103,
+          "correct": 415,
+          "n": 680
+        },
+        "point_winner": {
+          "acc": 0.5029,
+          "correct": 342,
+          "n": 680,
+          "macro_f1_server_vs_receiver": 0.4775,
+          "macro_f1_position": 0.3546,
+          "pred_server_win_rate": 0.5647,
+          "gold_server_win_rate": 0.6559,
+          "confusion_gold_x_pred": {
+            "리시버 득점→리시버 득점": 96,
+            "리시버 득점→서버 득점": 138,
+            "서버 득점→리시버 득점": 200,
+            "서버 득점→서버 득점": 246
+          }
+        },
+        "end_phase": {
+          "acc": 0.0074,
+          "correct": 5,
+          "n": 680,
+          "macro_f1": 0.0229,
+          "confusion_gold_x_pred": {
+            "랠리 종료→라리 종료": 310,
+            "랠리 종료→랄리 종료": 1,
+            "랠리 종료→래리 종료": 156,
+            "서브 종료→라리 종료": 193,
+            "서브 종료→래리 종료": 15,
+            "서브 종료→서브 종료": 5
+          }
+        },
+        "last_shot": {
+          "acc": 0.4132,
+          "correct": 281,
+          "n": 680,
+          "macro_f1": 0.2237,
+          "confusion_gold_x_pred": {
+            "백핸드→백핸드": 277,
+            "백핸드→서브": 1,
+            "백핸드→포핸드": 1,
+            "서브→백핸드": 80,
+            "서브→서브": 4,
+            "포핸드→백핸드": 317
+          }
+        },
+        "shot_count": {
+          "mae": 7.325,
+          "exact": 0.0632,
+          "within1": 0.0897,
+          "n": 680,
+          "invalid_pred": 0,
+          "pred_dist": {
+            "12": 680
+          }
+        },
+        "server+winner+end_phase": 0.0044
+      }
+    }
+  }
+}

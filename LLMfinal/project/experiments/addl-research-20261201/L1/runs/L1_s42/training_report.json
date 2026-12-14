@@ -1,0 +1,86 @@
+{
+  "status": "success",
+  "epochs": [
+    {
+      "epoch": 1,
+      "examples": 3113,
+      "server_wins_in_order": 1997,
+      "train_loss": 0.08297240624686589,
+      "adapter": {
+        "dir": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/L1/runs/L1_s42/adapters/epoch1",
+        "bytes": 132195448,
+        "sha256": "af77a0d885cf76857300f7e54be31f23ecc3ff0165b13365f2bd7e19a35f4dac"
+      }
+    },
+    {
+      "epoch": 2,
+      "examples": 3113,
+      "server_wins_in_order": 1997,
+      "train_loss": 0.05552694026255021,
+      "adapter": {
+        "dir": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/L1/runs/L1_s42/adapters/epoch2",
+        "bytes": 132195448,
+        "sha256": "4585ad7dc137da31c4d7b6d1d2426e18d92522037a775b1fee3136e3a91664e7"
+      }
+    }
+  ],
+  "log": [
+    "[12-03 17:12:06] L1_s42 epoch 1 step 50 loss 0.1269 elapsed 369s peak 10.79GiB",
+    "[12-03 17:18:01] L1_s42 epoch 1 step 100 loss 0.0756 elapsed 725s peak 10.79GiB",
+    "[12-03 17:24:05] L1_s42 epoch 1 step 150 loss 0.0766 elapsed 1089s peak 10.79GiB",
+    "[12-03 17:30:17] L1_s42 epoch 1 step 200 loss 0.0628 elapsed 1461s peak 10.79GiB",
+    "[12-03 17:36:30] L1_s42 epoch 1 step 250 loss 0.0716 elapsed 1833s peak 10.79GiB",
+    "[12-03 17:42:35] L1_s42 epoch 1 step 300 loss 0.0777 elapsed 2199s peak 10.79GiB",
+    "[12-03 17:48:41] L1_s42 epoch 1 step 350 loss 0.0818 elapsed 2564s peak 10.79GiB",
+    "[12-03 17:54:38] L1_s42 epoch 1 step 400 loss 0.0640 elapsed 2921s peak 10.79GiB",
+    "[12-03 18:00:43] L1_s42 epoch 1 step 450 loss 0.0891 elapsed 3286s peak 10.79GiB",
+    "[12-03 18:06:49] L1_s42 epoch 1 step 500 loss 0.0560 elapsed 3652s peak 10.79GiB",
+    "[12-03 18:12:50] L1_s42 epoch 1 step 550 loss 0.0550 elapsed 4013s peak 10.79GiB",
+    "[12-03 18:18:42] L1_s42 epoch 1 step 600 loss 0.0896 elapsed 4365s peak 10.79GiB",
+    "[12-03 18:24:47] L1_s42 epoch 1 step 650 loss 0.0706 elapsed 4731s peak 10.79GiB",
+    "[12-03 18:30:57] L1_s42 epoch 1 step 700 loss 0.0613 elapsed 5100s peak 10.79GiB",
+    "[12-03 18:37:00] L1_s42 epoch 1 step 750 loss 0.0577 elapsed 5463s peak 10.79GiB",
+    "[12-03 18:40:28] L1_s42 epoch 1 done loss 0.0830 saved $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/L1/runs/L1_s42/adapters/epoch1",
+    "[12-03 18:42:54] L1_s42 epoch 2 step 800 loss 0.0609 elapsed 5817s peak 10.79GiB",
+    "[12-03 18:48:57] L1_s42 epoch 2 step 850 loss 0.0370 elapsed 6180s peak 10.79GiB",
+    "[12-03 18:55:02] L1_s42 epoch 2 step 900 loss 0.0870 elapsed 6545s peak 10.79GiB",
+    "[12-03 19:01:12] L1_s42 epoch 2 step 950 loss 0.0509 elapsed 6915s peak 10.79GiB",
+    "[12-03 19:07:15] L1_s42 epoch 2 step 1000 loss 0.0978 elapsed 7279s peak 10.79GiB",
+    "[12-03 19:13:20] L1_s42 epoch 2 step 1050 loss 0.0653 elapsed 7643s peak 10.79GiB",
+    "[12-03 19:19:26] L1_s42 epoch 2 step 1100 loss 0.0394 elapsed 8010s peak 10.79GiB",
+    "[12-03 19:25:41] L1_s42 epoch 2 step 1150 loss 0.0333 elapsed 8385s peak 10.79GiB",
+    "[12-03 19:31:51] L1_s42 epoch 2 step 1200 loss 0.0396 elapsed 8754s peak 10.79GiB",
+    "[12-03 19:37:54] L1_s42 epoch 2 step 1250 loss 0.0640 elapsed 9118s peak 10.79GiB",
+    "[12-03 19:43:51] L1_s42 epoch 2 step 1300 loss 0.0426 elapsed 9475s peak 10.79GiB",
+    "[12-03 19:49:53] L1_s42 epoch 2 step 1350 loss 0.0502 elapsed 9837s peak 10.79GiB",
+    "[12-03 19:56:05] L1_s42 epoch 2 step 1400 loss 0.0645 elapsed 10209s peak 10.79GiB",
+    "[12-03 20:02:05] L1_s42 epoch 2 step 1450 loss 0.0522 elapsed 10568s peak 10.79GiB",
+    "[12-03 20:08:06] L1_s42 epoch 2 step 1500 loss 0.0492 elapsed 10929s peak 10.79GiB",
+    "[12-03 20:14:15] L1_s42 epoch 2 step 1550 loss 0.0581 elapsed 11298s peak 10.79GiB",
+    "[12-03 20:15:04] L1_s42 epoch 2 done loss 0.0555 saved $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/L1/runs/L1_s42/adapters/epoch2",
+    "[12-03 20:15:07] L1_s42 done 1558 steps 11347.7s reload 504/504"
+  ],
+  "lora_checks": {
+    "targeted_modules": 252,
+    "all_in_language_model": true,
+    "only_lora_trainable": true,
+    "visual_frozen": true
+  },
+  "optimizer_steps": 1558,
+  "training_seconds": 11347.7,
+  "training_peak_gpu": {
+    "allocated_bytes": 4807696384,
+    "reserved_bytes": 5087690752,
+    "peak_allocated_bytes": 10191656960,
+    "peak_reserved_bytes": 11588861952,
+    "device_free_bytes": 7095123968,
+    "device_total_bytes": 12457410560
+  },
+  "visual_unchanged": true,
+  "reload": {
+    "saved": 504,
+    "bitwise_equal": 504,
+    "all_equal": true
+  },
+  "watchdog_max_reserved_gib": 10.793
+}

@@ -1,0 +1,796 @@
+g0/selection.json: OK
+scripts/g0_prepare.py: OK
+g0/normal/data/val.jsonl: OK
+g0/normal/data/frame_manifest.json: OK
+g0/black/data/val.jsonl: OK
+g0/black/data/frame_manifest.json: OK
+g0/swap/data/val.jsonl: OK
+g0/swap/data/frame_manifest.json: OK
+scripts/g0_analyze.py: OK
+scripts/run_g0.py: OK
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:15,  9.38it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 111.68it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 187.32it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 238.65it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 269.09it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 285.87it/s]
+Loading weights:  26%|██▌       | 184/713 [00:00<00:01, 308.34it/s]
+Loading weights:  30%|███       | 215/713 [00:00<00:01, 307.55it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 306.19it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 308.93it/s]
+Loading weights:  44%|████▎     | 311/713 [00:01<00:01, 304.46it/s]
+Loading weights:  48%|████▊     | 342/713 [00:01<00:01, 298.90it/s]
+Loading weights:  52%|█████▏    | 372/713 [00:01<00:01, 290.02it/s]
+Loading weights:  63%|██████▎   | 452/713 [00:01<00:00, 436.24it/s]
+Loading weights:  96%|█████████▋| 688/713 [00:01<00:00, 992.41it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 448.11it/s]
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+0 20 20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep_153954_154171 {'r1/epoch2': '{"server":"아래쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'B_s42/epoch2': '{"server":"아래쪽","shot_count":6,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'D_s42/epoch1': '{"server":"아래쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 12s
+{
+ "meta": {
+  "data": "tvl_val",
+  "n": 20,
+  "systems": [
+   "r1/epoch2",
+   "B_s42/epoch2",
+   "D_s42/epoch1"
+  ],
+  "adapters": {
+   "r1/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/g0/normal/runs/r1/adapters/epoch2",
+   "B_s42/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/g0/normal/runs/B_s42/adapters/epoch2",
+   "D_s42/epoch1": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/g0/normal/runs/D_s42/adapters/epoch1"
+  },
+  "seconds": 229.9,
+  "peak_reserved_gib": 4.51,
+  "final_run": false,
+  "at": "2026-12-03 21:51:17"
+ },
+ "metrics": {
+  "r1/epoch2": {
+   "gold": {
+    "n": 20,
+    "json_parsed": 20,
+    "server": {
+     "acc": 1.0,
+     "correct": 20,
+     "n": 20
+    },
+    "point_winner": {
+     "acc": 0.85,
+     "correct": 17,
+     "n": 20,
+     "macro_f1_server_vs_receiver": 0.6571,
+     "macro_f1_position": 0.8496,
+     "pred_server_win_rate": 0.85,
+     "gold_server_win_rate": 0.9,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 1,
+      "리시버 득점→서버 득점": 1,
+      "서버 득점→리시버 득점": 2,
+      "서버 득점→서버 득점": 16
+     }
+    },
+    "end_phase": {
+     "acc": 0.9,
+     "correct": 18,
+     "n": 20,
+     "macro_f1": 0.881,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 13,
+      "랠리 종료→서브 종료": 1,
+      "서브 종료→랠리 종료": 1,
+      "서브 종료→서브 종료": 5
+     }
+    },
+    "last_shot": {
+     "acc": 0.4,
+     "correct": 8,
+     "n": 20,
+     "macro_f1": 0.5,
+     "confusion_gold_x_pred": {
+      "백핸드→포핸드": 12,
+      "서브→서브": 2,
+      "포핸드→포핸드": 6
+     }
+    },
+    "shot_count": {
+     "mae": 0.75,
+     "exact": 0.5,
+     "within1": 0.9,
+     "n": 20,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 2,
+      "11": 1,
+      "2": 4,
+      "3": 4,
+      "5": 2,
+      "6": 2,
+      "7": 3,
+      "9": 2
+     }
+    },
+    "server+winner+end_phase": 0.75
+   }
+  },
+  "B_s42/epoch2": {
+   "gold": {
+    "n": 20,
+    "json_parsed": 20,
+    "server": {
+     "acc": 1.0,
+     "correct": 20,
+     "n": 20
+    },
+    "point_winner": {
+     "acc": 0.75,
+     "correct": 15,
+     "n": 20,
+     "macro_f1_server_vs_receiver": 0.5671,
+     "macro_f1_position": 0.7494,
+     "pred_server_win_rate": 0.75,
+     "gold_server_win_rate": 0.9,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 1,
+      "리시버 득점→서버 득점": 1,
+      "서버 득점→리시버 득점": 4,
+      "서버 득점→서버 득점": 14
+     }
+    },
+    "end_phase": {
+     "acc": 0.85,
+     "correct": 17,
+     "n": 20,
+     "macro_f1": 0.8291,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 12,
+      "랠리 종료→서브 종료": 2,
+      "서브 종료→랠리 종료": 1,
+      "서브 종료→서브 종료": 5
+     }
+    },
+    "last_shot": {
+     "acc": 0.7,
+     "correct": 14,
+     "n": 20,
+     "macro_f1": 0.75,
+     "confusion_gold_x_pred": {
+      "백핸드→백핸드": 9,
+      "백핸드→포핸드": 3,
+      "서브→서브": 2,
+      "포핸드→백핸드": 3,
+      "포핸드→포핸드": 3
+     }
+    },
+    "shot_count": {
+     "mae": 0.45,
+     "exact": 0.6,
+     "within1": 0.95,
+     "n": 20,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 2,
+      "2": 5,
+      "3": 3,
+      "4": 1,
+      "5": 1,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 2
+     }
+    },
+    "server+winner+end_phase": 0.7
+   }
+  },
+  "D_s42/epoch1": {
+   "gold": {
+    "n": 20,
+    "json_parsed": 20,
+    "server": {
+     "acc": 1.0,
+     "correct": 20,
+     "n": 20
+    },
+    "point_winner": {
+     "acc": 0.8,
+     "correct": 16,
+     "n": 20,
+     "macro_f1_server_vs_receiver": 0.6875,
+     "macro_f1_position": 0.798,
+     "pred_server_win_rate": 0.7,
+     "gold_server_win_rate": 0.9,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 2,
+      "서버 득점→리시버 득점": 4,
+      "서버 득점→서버 득점": 14
+     }
+    },
+    "end_phase": {
+     "acc": 0.9,
+     "correct": 18,
+     "n": 20,
+     "macro_f1": 0.8667,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 14,
+      "서브 종료→랠리 종료": 2,
+      "서브 종료→서브 종료": 4
+     }
+    },
+    "last_shot": {
+     "acc": 0.6,
+     "correct": 12,
+     "n": 20,
+     "macro_f1": 0.7,
+     "confusion_gold_x_pred": {
+      "백핸드→백핸드": 6,
+      "백핸드→포핸드": 6,
+      "서브→서브": 2,
+      "포핸드→백핸드": 2,
+      "포핸드→포핸드": 4
+     }
+    },
+    "shot_count": {
+     "mae": 0.3,
+     "exact": 0.75,
+     "within1": 0.95,
+     "n": 20,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 2,
+      "2": 2,
+      "3": 6,
+      "4": 1,
+      "5": 1,
+      "6": 3,
+      "8": 5
+     }
+    },
+    "server+winner+end_phase": 0.8
+   }
+  }
+ }
+}
+G0_normal_DONE 21:51:18
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.36it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 111.25it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 186.97it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 238.47it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 269.18it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 286.30it/s]
+Loading weights:  26%|██▌       | 184/713 [00:00<00:01, 309.13it/s]
+Loading weights:  30%|███       | 215/713 [00:00<00:01, 308.37it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 307.08it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 309.88it/s]
+Loading weights:  44%|████▎     | 311/713 [00:01<00:01, 305.44it/s]
+Loading weights:  48%|████▊     | 342/713 [00:01<00:01, 299.74it/s]
+Loading weights:  52%|█████▏    | 373/713 [00:01<00:01, 293.16it/s]
+Loading weights:  63%|██████▎   | 452/713 [00:01<00:00, 435.53it/s]
+Loading weights:  96%|█████████▋| 688/713 [00:01<00:00, 990.88it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 448.44it/s]
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+0 204 20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep_153954_154171 {'r1/epoch2': '{"server":"아래쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"위쪽"}', 'D_s42/epoch1': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}'} 12s
+25 204 20200130-M-Australian_Open-SF-Roger_Federer-Novak_Djokovic_68718_68809 {'r1/epoch2': '{"server":"아래쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"위쪽"}', 'D_s42/epoch1': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"위쪽"}'} 290s
+50 204 20200201-W-Australian_Open-F-Sofia_Kenin-Garbine_Muguruza_44085_44707 {'r1/epoch2': '{"server":"아래쪽","shot_count":12,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"', 'B_s42/epoch2': '{"server":"위쪽","shot_count":12,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'D_s42/epoch1': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}'} 570s
+75 204 20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_80251_80797 {'r1/epoch2': '{"server":"아래쪽","shot_count":12,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"', 'B_s42/epoch2': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"위쪽"}', 'D_s42/epoch1': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}'} 846s
+100 204 20210909-W-US_Open-SF-Emma_Raducanu-Maria_Sakkari_16718_16909 {'r1/epoch2': '{"server":"아래쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"위쪽"}', 'D_s42/epoch1': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}'} 1125s
+125 204 20230123-M-Australian_Open-R16-Novak_Djokovic-Alex_De_Minaur_101168_101261 {'r1/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"위쪽"}', 'D_s42/epoch1': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"위쪽"}'} 1404s
+150 204 20230905-M-US_Open-QF-Frances_Tiafoe-Ben_Shelton_158664_158934 {'r1/epoch2': '{"server":"아래쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"위쪽"}', 'D_s42/epoch1': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}'} 1688s
+175 204 20240831-W-US_Open-R32-Jasmine_Paolini-Yulia_Putintseva_75266_75432 {'r1/epoch2': '{"server":"아래쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"위쪽"}', 'D_s42/epoch1': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}'} 1969s
+200 204 20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova_122037_122280 {'r1/epoch2': '{"server":"아래쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"위쪽"}', 'D_s42/epoch1': '{"server":"위쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}'} 2251s
+{
+ "meta": {
+  "data": "tvl_val",
+  "n": 204,
+  "systems": [
+   "r1/epoch2",
+   "B_s42/epoch2",
+   "D_s42/epoch1"
+  ],
+  "adapters": {
+   "r1/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/g0/black/runs/r1/adapters/epoch2",
+   "B_s42/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/g0/black/runs/B_s42/adapters/epoch2",
+   "D_s42/epoch1": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/g0/black/runs/D_s42/adapters/epoch1"
+  },
+  "seconds": 2283.1,
+  "peak_reserved_gib": 4.51,
+  "final_run": false,
+  "at": "2026-12-03 22:29:30"
+ },
+ "metrics": {
+  "r1/epoch2": {
+   "gold": {
+    "n": 204,
+    "json_parsed": 204,
+    "server": {
+     "acc": 0.5441,
+     "correct": 111,
+     "n": 204
+    },
+    "point_winner": {
+     "acc": 0.451,
+     "correct": 92,
+     "n": 204,
+     "macro_f1_server_vs_receiver": 0.4312,
+     "macro_f1_position": 0.3108,
+     "pred_server_win_rate": 0.5441,
+     "gold_server_win_rate": 0.6422,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 27,
+      "리시버 득점→서버 득점": 46,
+      "서버 득점→리시버 득점": 66,
+      "서버 득점→서버 득점": 65
+     }
+    },
+    "end_phase": {
+     "acc": 0.6716,
+     "correct": 137,
+     "n": 204,
+     "macro_f1": 0.6548,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 91,
+      "랠리 종료→서브 종료": 55,
+      "서브 종료→랠리 종료": 12,
+      "서브 종료→서브 종료": 46
+     }
+    },
+    "last_shot": {
+     "acc": 0.3627,
+     "correct": 74,
+     "n": 204,
+     "macro_f1": 0.2928,
+     "confusion_gold_x_pred": {
+      "백핸드→서브": 32,
+      "백핸드→포핸드": 53,
+      "서브→서브": 22,
+      "서브→포핸드": 9,
+      "포핸드→서브": 36,
+      "포핸드→포핸드": 52
+     }
+    },
+    "shot_count": {
+     "mae": 1.814,
+     "exact": 0.3284,
+     "within1": 0.6176,
+     "n": 204,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "0": 3,
+      "1": 87,
+      "12": 8,
+      "2": 11,
+      "3": 3,
+      "4": 14,
+      "5": 20,
+      "6": 32,
+      "7": 26
+     }
+    },
+    "server+winner+end_phase": 0.1863
+   }
+  },
+  "B_s42/epoch2": {
+   "gold": {
+    "n": 204,
+    "json_parsed": 204,
+    "server": {
+     "acc": 0.4559,
+     "correct": 93,
+     "n": 204
+    },
+    "point_winner": {
+     "acc": 0.5392,
+     "correct": 110,
+     "n": 204,
+     "macro_f1_server_vs_receiver": 0.5338,
+     "macro_f1_position": 0.3598,
+     "pred_server_win_rate": 0.4657,
+     "gold_server_win_rate": 0.6422,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 44,
+      "리시버 득점→서버 득점": 29,
+      "서버 득점→리시버 득점": 65,
+      "서버 득점→서버 득점": 66
+     }
+    },
+    "end_phase": {
+     "acc": 0.3039,
+     "correct": 62,
+     "n": 204,
+     "macro_f1": 0.2515,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 4,
+      "랠리 종료→서브 종료": 142,
+      "서브 종료→서브 종료": 58
+     }
+    },
+    "last_shot": {
+     "acc": 0.1765,
+     "correct": 36,
+     "n": 204,
+     "macro_f1": 0.1269,
+     "confusion_gold_x_pred": {
+      "백핸드→백핸드": 5,
+      "백핸드→서브": 80,
+      "서브→서브": 31,
+      "포핸드→서브": 88
+     }
+    },
+    "shot_count": {
+     "mae": 3.181,
+     "exact": 0.1716,
+     "within1": 0.348,
+     "n": 204,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 199,
+      "12": 4,
+      "2": 1
+     }
+    },
+    "server+winner+end_phase": 0.1324
+   }
+  },
+  "D_s42/epoch1": {
+   "gold": {
+    "n": 204,
+    "json_parsed": 204,
+    "server": {
+     "acc": 0.4559,
+     "correct": 93,
+     "n": 204
+    },
+    "point_winner": {
+     "acc": 0.4706,
+     "correct": 96,
+     "n": 204,
+     "macro_f1_server_vs_receiver": 0.4555,
+     "macro_f1_position": 0.4448,
+     "pred_server_win_rate": 0.5245,
+     "gold_server_win_rate": 0.6422,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 31,
+      "리시버 득점→서버 득점": 42,
+      "서버 득점→리시버 득점": 66,
+      "서버 득점→서버 득점": 65
+     }
+    },
+    "end_phase": {
+     "acc": 0.2843,
+     "correct": 58,
+     "n": 204,
+     "macro_f1": 0.2214,
+     "confusion_gold_x_pred": {
+      "랠리 종료→서브 종료": 146,
+      "서브 종료→서브 종료": 58
+     }
+    },
+    "last_shot": {
+     "acc": 0.152,
+     "correct": 31,
+     "n": 204,
+     "macro_f1": 0.0879,
+     "confusion_gold_x_pred": {
+      "백핸드→서브": 85,
+      "서브→서브": 31,
+      "포핸드→서브": 88
+     }
+    },
+    "shot_count": {
+     "mae": 3.402,
+     "exact": 0.152,
+     "within1": 0.3235,
+     "n": 204,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 204
+     }
+    },
+    "server+winner+end_phase": 0.0931
+   }
+  }
+ }
+}
+G0_black_DONE 22:29:31
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.31it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 111.44it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 187.00it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 238.43it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 269.09it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 285.97it/s]
+Loading weights:  26%|██▌       | 184/713 [00:00<00:01, 308.41it/s]
+Loading weights:  30%|███       | 215/713 [00:00<00:01, 307.67it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 306.38it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 309.06it/s]
+Loading weights:  44%|████▎     | 311/713 [00:01<00:01, 304.67it/s]
+Loading weights:  48%|████▊     | 342/713 [00:01<00:01, 298.92it/s]
+Loading weights:  52%|█████▏    | 372/713 [00:01<00:01, 289.94it/s]
+Loading weights:  63%|██████▎   | 452/713 [00:01<00:00, 435.91it/s]
+Loading weights:  96%|█████████▋| 688/713 [00:01<00:00, 990.91it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 447.86it/s]
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+0 204 20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep_153954_154171 {'r1/epoch2': '{"server":"아래쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'D_s42/epoch1': '{"server":"아래쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 12s
+25 204 20200130-M-Australian_Open-SF-Roger_Federer-Novak_Djokovic_68718_68809 {'r1/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'D_s42/epoch1': '{"server":"아래쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"아래쪽"}'} 299s
+50 204 20200201-W-Australian_Open-F-Sofia_Kenin-Garbine_Muguruza_44085_44707 {'r1/epoch2': '{"server":"아래쪽","shot_count":7,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"아래쪽","shot_count":8,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'D_s42/epoch1': '{"server":"아래쪽","shot_count":8,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 589s
+75 204 20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_80251_80797 {'r1/epoch2': '{"server":"아래쪽","shot_count":12,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"', 'B_s42/epoch2': '{"server":"아래쪽","shot_count":12,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"아래쪽"', 'D_s42/epoch1': '{"server":"아래쪽","shot_count":12,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"아래쪽"'} 874s
+100 204 20210909-W-US_Open-SF-Emma_Raducanu-Maria_Sakkari_16718_16909 {'r1/epoch2': '{"server":"아래쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"아래쪽","shot_count":6,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'D_s42/epoch1': '{"server":"아래쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 1161s
+125 204 20230123-M-Australian_Open-R16-Novak_Djokovic-Alex_De_Minaur_101168_101261 {'r1/epoch2': '{"server":"아래쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"아래쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}', 'D_s42/epoch1': '{"server":"아래쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}'} 1450s
+150 204 20230905-M-US_Open-QF-Frances_Tiafoe-Ben_Shelton_158664_158934 {'r1/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"아래쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}', 'D_s42/epoch1': '{"server":"아래쪽","shot_count":1,"last_shot":"서브","end_phase":"서브 종료","point_winner":"아래쪽"}'} 1743s
+175 204 20240831-W-US_Open-R32-Jasmine_Paolini-Yulia_Putintseva_75266_75432 {'r1/epoch2': '{"server":"아래쪽","shot_count":7,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"아래쪽","shot_count":7,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'D_s42/epoch1': '{"server":"아래쪽","shot_count":7,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 2034s
+200 204 20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova_122037_122280 {'r1/epoch2': '{"server":"아래쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'B_s42/epoch2': '{"server":"아래쪽","shot_count":4,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'D_s42/epoch1': '{"server":"아래쪽","shot_count":4,"last_shot":"백핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 2325s
+{
+ "meta": {
+  "data": "tvl_val",
+  "n": 204,
+  "systems": [
+   "r1/epoch2",
+   "B_s42/epoch2",
+   "D_s42/epoch1"
+  ],
+  "adapters": {
+   "r1/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/g0/swap/runs/r1/adapters/epoch2",
+   "B_s42/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/g0/swap/runs/B_s42/adapters/epoch2",
+   "D_s42/epoch1": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/g0/swap/runs/D_s42/adapters/epoch1"
+  },
+  "seconds": 2357.7,
+  "peak_reserved_gib": 4.51,
+  "final_run": false,
+  "at": "2026-12-03 23:08:58"
+ },
+ "metrics": {
+  "r1/epoch2": {
+   "gold": {
+    "n": 204,
+    "json_parsed": 204,
+    "server": {
+     "acc": 0.4167,
+     "correct": 85,
+     "n": 204
+    },
+    "point_winner": {
+     "acc": 0.2745,
+     "correct": 56,
+     "n": 204,
+     "macro_f1_server_vs_receiver": 0.27,
+     "macro_f1_position": 0.2711,
+     "pred_server_win_rate": 0.4363,
+     "gold_server_win_rate": 0.6422,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 20,
+      "리시버 득점→서버 득점": 53,
+      "서버 득점→리시버 득점": 95,
+      "서버 득점→서버 득점": 36
+     }
+    },
+    "end_phase": {
+     "acc": 0.7353,
+     "correct": 150,
+     "n": 204,
+     "macro_f1": 0.6872,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 115,
+      "랠리 종료→서브 종료": 31,
+      "서브 종료→랠리 종료": 23,
+      "서브 종료→서브 종료": 35
+     }
+    },
+    "last_shot": {
+     "acc": 0.3873,
+     "correct": 79,
+     "n": 204,
+     "macro_f1": 0.1881,
+     "confusion_gold_x_pred": {
+      "백핸드→서브": 3,
+      "백핸드→포핸드": 82,
+      "서브→포핸드": 31,
+      "포핸드→서브": 9,
+      "포핸드→포핸드": 79
+     }
+    },
+    "shot_count": {
+     "mae": 2.118,
+     "exact": 0.201,
+     "within1": 0.5147,
+     "n": 204,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 12,
+      "10": 2,
+      "11": 8,
+      "12": 20,
+      "2": 54,
+      "3": 31,
+      "4": 16,
+      "5": 22,
+      "6": 22,
+      "7": 9,
+      "8": 6,
+      "9": 2
+     }
+    },
+    "server+winner+end_phase": 0.0882
+   }
+  },
+  "B_s42/epoch2": {
+   "gold": {
+    "n": 204,
+    "json_parsed": 204,
+    "server": {
+     "acc": 0.4167,
+     "correct": 85,
+     "n": 204
+    },
+    "point_winner": {
+     "acc": 0.2402,
+     "correct": 49,
+     "n": 204,
+     "macro_f1_server_vs_receiver": 0.24,
+     "macro_f1_position": 0.2397,
+     "pred_server_win_rate": 0.3725,
+     "gold_server_win_rate": 0.6422,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 23,
+      "리시버 득점→서버 득점": 50,
+      "서버 득점→리시버 득점": 105,
+      "서버 득점→서버 득점": 26
+     }
+    },
+    "end_phase": {
+     "acc": 0.75,
+     "correct": 153,
+     "n": 204,
+     "macro_f1": 0.7155,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 112,
+      "랠리 종료→서브 종료": 34,
+      "서브 종료→랠리 종료": 17,
+      "서브 종료→서브 종료": 41
+     }
+    },
+    "last_shot": {
+     "acc": 0.3529,
+     "correct": 72,
+     "n": 204,
+     "macro_f1": 0.259,
+     "confusion_gold_x_pred": {
+      "백핸드→백핸드": 55,
+      "백핸드→서브": 7,
+      "백핸드→포핸드": 23,
+      "서브→백핸드": 21,
+      "서브→서브": 1,
+      "서브→포핸드": 9,
+      "포핸드→백핸드": 57,
+      "포핸드→서브": 15,
+      "포핸드→포핸드": 16
+     }
+    },
+    "shot_count": {
+     "mae": 2.029,
+     "exact": 0.1863,
+     "within1": 0.5588,
+     "n": 204,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 23,
+      "10": 7,
+      "11": 6,
+      "12": 13,
+      "2": 52,
+      "3": 29,
+      "4": 16,
+      "5": 19,
+      "6": 16,
+      "7": 6,
+      "8": 10,
+      "9": 7
+     }
+    },
+    "server+winner+end_phase": 0.098
+   }
+  },
+  "D_s42/epoch1": {
+   "gold": {
+    "n": 204,
+    "json_parsed": 204,
+    "server": {
+     "acc": 0.4118,
+     "correct": 84,
+     "n": 204
+    },
+    "point_winner": {
+     "acc": 0.2745,
+     "correct": 56,
+     "n": 204,
+     "macro_f1_server_vs_receiver": 0.2688,
+     "macro_f1_position": 0.2538,
+     "pred_server_win_rate": 0.4461,
+     "gold_server_win_rate": 0.6422,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 19,
+      "리시버 득점→서버 득점": 54,
+      "서버 득점→리시버 득점": 94,
+      "서버 득점→서버 득점": 37
+     }
+    },
+    "end_phase": {
+     "acc": 0.7402,
+     "correct": 151,
+     "n": 204,
+     "macro_f1": 0.6887,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 117,
+      "랠리 종료→서브 종료": 29,
+      "서브 종료→랠리 종료": 24,
+      "서브 종료→서브 종료": 34
+     }
+    },
+    "last_shot": {
+     "acc": 0.2647,
+     "correct": 54,
+     "n": 204,
+     "macro_f1": 0.2005,
+     "confusion_gold_x_pred": {
+      "백핸드→백핸드": 24,
+      "백핸드→서브": 7,
+      "백핸드→포핸드": 54,
+      "서브→백핸드": 16,
+      "서브→포핸드": 15,
+      "포핸드→백핸드": 46,
+      "포핸드→서브": 12,
+      "포핸드→포핸드": 30
+     }
+    },
+    "shot_count": {
+     "mae": 2.059,
+     "exact": 0.1667,
+     "within1": 0.5147,
+     "n": 204,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 19,
+      "10": 7,
+      "11": 3,
+      "12": 16,
+      "2": 44,
+      "3": 33,
+      "4": 19,
+      "5": 21,
+      "6": 20,
+      "7": 6,
+      "8": 12,
+      "9": 4
+     }
+    },
+    "server+winner+end_phase": 0.0833
+   }
+  }
+ }
+}
+G0_swap_DONE 23:08:59
+# G0 영상 의존성 시험 결과 (val-B 204클립, 경기당 12)
+
+- 탐색적 진단. 공식 선정과 무관. test-B 미사용. 검은 화면은 학습 분포 밖 입력이다. 예측 변화율만으로 영상 이해 능력을 단정하지 않는다.
+- 정상 예측 재현(20클립 재추론, 출력 문자열 일치): {'A_s42_e2': '20/20', 'B_s42_e2': '20/20', 'D_s42_e1': '20/20'}
+
+| 모델 | 조건 | 득점자 변화율 [CI] | 득점자 MF1(역할) | 예측 서버득점률 | 마지막 타구 변화율 [CI] | 마지막 타구 MF1 | swap: donor 예측 추종 득점자 / 마지막 타구 |
+|---|---|---|---|---|---|---|---|
+| A_s42_e2 | normal | 0.000 [0.0, 0.0] | 0.614 | 0.804 | 0.000 [0.0, 0.0] | 0.456 | — |
+| A_s42_e2 | black | 0.436 [0.373, 0.495] | 0.431 | 0.544 | 0.402 [0.343, 0.466] | 0.293 | — |
+| A_s42_e2 | swap | 0.574 [0.534, 0.618] | 0.270 | 0.436 | 0.176 [0.123, 0.225] | 0.188 | 1.000 (무시 기준 0.426, 차 +0.574 [0.534, 0.618]) / 1.000 (무시 기준 0.824, 차 +0.176 [0.123, 0.225]) |
+| B_s42_e2 | normal | 0.000 [0.0, 0.0] | 0.708 | 0.662 | 0.000 [0.0, 0.0] | 0.651 | — |
+| B_s42_e2 | black | 0.510 [0.451, 0.569] | 0.534 | 0.466 | 0.833 [0.799, 0.868] | 0.127 | — |
+| B_s42_e2 | swap | 0.613 [0.559, 0.657] | 0.240 | 0.373 | 0.520 [0.471, 0.569] | 0.259 | 1.000 (무시 기준 0.387, 차 +0.613 [0.559, 0.657]) / 1.000 (무시 기준 0.480, 차 +0.520 [0.471, 0.569]) |
+| D_s42_e1 | normal | 0.000 [0.0, 0.0] | 0.629 | 0.696 | 0.000 [0.0, 0.0] | 0.703 | — |
+| D_s42_e1 | black | 0.387 [0.314, 0.461] | 0.455 | 0.525 | 0.892 [0.858, 0.926] | 0.088 | — |
+| D_s42_e1 | swap | 0.495 [0.441, 0.544] | 0.269 | 0.446 | 0.686 [0.627, 0.74] | 0.201 | 1.000 (무시 기준 0.505, 차 +0.495 [0.441, 0.544]) / 1.000 (무시 기준 0.314, 차 +0.686 [0.627, 0.74]) |
+
+- swap donor 는 정답 득점자 위치·마지막 타구가 모두 원래 클립과 다르다. 영상을 따르면 변화율·donor 추종률이 높아지고, 무시하면 정상 예측과 같다.
+- donor 추종률은 같은 모델이 donor 클립 정상 영상에서 낸 예측과의 일치율이다(정답 일치가 아님).
+G0_ANALYZE_DONE 23:08:59
+exit 0 2026-12-03 23:08:59

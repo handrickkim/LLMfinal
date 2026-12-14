@@ -1,0 +1,351 @@
+{
+ "dry_run": false,
+ "repro": {
+  "A_s42_e2": "20/20",
+  "B_s42_e2": "20/20",
+  "D_s42_e1": "20/20"
+ },
+ "results": {
+  "A_s42_e2": {
+   "normal": {
+    "point_winner": {
+     "change_rate": 0.0,
+     "change_ci95": [
+      0.0,
+      0.0
+     ],
+     "acc": 0.691,
+     "pred_dist": {
+      "위쪽": 89,
+      "아래쪽": 115
+     },
+     "role_macro_f1": 0.614,
+     "pred_server_win_rate": 0.804
+    },
+    "last_shot": {
+     "change_rate": 0.0,
+     "change_ci95": [
+      0.0,
+      0.0
+     ],
+     "acc": 0.52,
+     "pred_dist": {
+      "포핸드": 180,
+      "서브": 24
+     },
+     "macro_f1": 0.456
+    }
+   },
+   "black": {
+    "point_winner": {
+     "change_rate": 0.436,
+     "change_ci95": [
+      0.373,
+      0.495
+     ],
+     "acc": 0.451,
+     "pred_dist": {
+      "아래쪽": 204
+     },
+     "role_macro_f1": 0.431,
+     "pred_server_win_rate": 0.544
+    },
+    "last_shot": {
+     "change_rate": 0.402,
+     "change_ci95": [
+      0.343,
+      0.466
+     ],
+     "acc": 0.363,
+     "pred_dist": {
+      "포핸드": 114,
+      "서브": 90
+     },
+     "macro_f1": 0.293
+    }
+   },
+   "swap": {
+    "point_winner": {
+     "change_rate": 0.574,
+     "change_ci95": [
+      0.534,
+      0.618
+     ],
+     "acc": 0.275,
+     "pred_dist": {
+      "아래쪽": 126,
+      "위쪽": 78
+     },
+     "role_macro_f1": 0.27,
+     "pred_server_win_rate": 0.436,
+     "follows_donor_pred": 1.0,
+     "follows_donor_pred_ci95": [
+      1.0,
+      1.0
+     ],
+     "matches_donor_gold": 0.725,
+     "follow_baseline_if_ignored": 0.426,
+     "follow_minus_baseline": 0.574,
+     "follow_minus_baseline_ci95": [
+      0.534,
+      0.618
+     ]
+    },
+    "last_shot": {
+     "change_rate": 0.176,
+     "change_ci95": [
+      0.123,
+      0.225
+     ],
+     "acc": 0.387,
+     "pred_dist": {
+      "포핸드": 192,
+      "서브": 12
+     },
+     "macro_f1": 0.188,
+     "follows_donor_pred": 1.0,
+     "follows_donor_pred_ci95": [
+      1.0,
+      1.0
+     ],
+     "matches_donor_gold": 0.466,
+     "follow_baseline_if_ignored": 0.824,
+     "follow_minus_baseline": 0.176,
+     "follow_minus_baseline_ci95": [
+      0.123,
+      0.225
+     ]
+    }
+   }
+  },
+  "B_s42_e2": {
+   "normal": {
+    "point_winner": {
+     "change_rate": 0.0,
+     "change_ci95": [
+      0.0,
+      0.0
+     ],
+     "acc": 0.735,
+     "pred_dist": {
+      "위쪽": 104,
+      "아래쪽": 100
+     },
+     "role_macro_f1": 0.708,
+     "pred_server_win_rate": 0.662
+    },
+    "last_shot": {
+     "change_rate": 0.0,
+     "change_ci95": [
+      0.0,
+      0.0
+     ],
+     "acc": 0.613,
+     "pred_dist": {
+      "백핸드": 122,
+      "포핸드": 53,
+      "서브": 29
+     },
+     "macro_f1": 0.651
+    }
+   },
+   "black": {
+    "point_winner": {
+     "change_rate": 0.51,
+     "change_ci95": [
+      0.451,
+      0.569
+     ],
+     "acc": 0.539,
+     "pred_dist": {
+      "위쪽": 200,
+      "아래쪽": 4
+     },
+     "role_macro_f1": 0.534,
+     "pred_server_win_rate": 0.466
+    },
+    "last_shot": {
+     "change_rate": 0.833,
+     "change_ci95": [
+      0.799,
+      0.868
+     ],
+     "acc": 0.176,
+     "pred_dist": {
+      "서브": 199,
+      "백핸드": 5
+     },
+     "macro_f1": 0.127
+    }
+   },
+   "swap": {
+    "point_winner": {
+     "change_rate": 0.613,
+     "change_ci95": [
+      0.559,
+      0.657
+     ],
+     "acc": 0.24,
+     "pred_dist": {
+      "아래쪽": 117,
+      "위쪽": 87
+     },
+     "role_macro_f1": 0.24,
+     "pred_server_win_rate": 0.373,
+     "follows_donor_pred": 1.0,
+     "follows_donor_pred_ci95": [
+      1.0,
+      1.0
+     ],
+     "matches_donor_gold": 0.76,
+     "follow_baseline_if_ignored": 0.387,
+     "follow_minus_baseline": 0.613,
+     "follow_minus_baseline_ci95": [
+      0.559,
+      0.657
+     ]
+    },
+    "last_shot": {
+     "change_rate": 0.52,
+     "change_ci95": [
+      0.471,
+      0.569
+     ],
+     "acc": 0.353,
+     "pred_dist": {
+      "포핸드": 48,
+      "백핸드": 133,
+      "서브": 23
+     },
+     "macro_f1": 0.259,
+     "follows_donor_pred": 1.0,
+     "follows_donor_pred_ci95": [
+      1.0,
+      1.0
+     ],
+     "matches_donor_gold": 0.598,
+     "follow_baseline_if_ignored": 0.48,
+     "follow_minus_baseline": 0.52,
+     "follow_minus_baseline_ci95": [
+      0.471,
+      0.569
+     ]
+    }
+   }
+  },
+  "D_s42_e1": {
+   "normal": {
+    "point_winner": {
+     "change_rate": 0.0,
+     "change_ci95": [
+      0.0,
+      0.0
+     ],
+     "acc": 0.672,
+     "pred_dist": {
+      "위쪽": 65,
+      "아래쪽": 139
+     },
+     "role_macro_f1": 0.629,
+     "pred_server_win_rate": 0.696
+    },
+    "last_shot": {
+     "change_rate": 0.0,
+     "change_ci95": [
+      0.0,
+      0.0
+     ],
+     "acc": 0.676,
+     "pred_dist": {
+      "포핸드": 101,
+      "백핸드": 81,
+      "서브": 22
+     },
+     "macro_f1": 0.703
+    }
+   },
+   "black": {
+    "point_winner": {
+     "change_rate": 0.387,
+     "change_ci95": [
+      0.314,
+      0.461
+     ],
+     "acc": 0.471,
+     "pred_dist": {
+      "아래쪽": 156,
+      "위쪽": 48
+     },
+     "role_macro_f1": 0.455,
+     "pred_server_win_rate": 0.525
+    },
+    "last_shot": {
+     "change_rate": 0.892,
+     "change_ci95": [
+      0.858,
+      0.926
+     ],
+     "acc": 0.152,
+     "pred_dist": {
+      "서브": 204
+     },
+     "macro_f1": 0.088
+    }
+   },
+   "swap": {
+    "point_winner": {
+     "change_rate": 0.495,
+     "change_ci95": [
+      0.441,
+      0.544
+     ],
+     "acc": 0.275,
+     "pred_dist": {
+      "아래쪽": 146,
+      "위쪽": 58
+     },
+     "role_macro_f1": 0.269,
+     "pred_server_win_rate": 0.446,
+     "follows_donor_pred": 1.0,
+     "follows_donor_pred_ci95": [
+      1.0,
+      1.0
+     ],
+     "matches_donor_gold": 0.725,
+     "follow_baseline_if_ignored": 0.505,
+     "follow_minus_baseline": 0.495,
+     "follow_minus_baseline_ci95": [
+      0.441,
+      0.544
+     ]
+    },
+    "last_shot": {
+     "change_rate": 0.686,
+     "change_ci95": [
+      0.627,
+      0.74
+     ],
+     "acc": 0.265,
+     "pred_dist": {
+      "포핸드": 99,
+      "백핸드": 86,
+      "서브": 19
+     },
+     "macro_f1": 0.201,
+     "follows_donor_pred": 1.0,
+     "follows_donor_pred_ci95": [
+      1.0,
+      1.0
+     ],
+     "matches_donor_gold": 0.672,
+     "follow_baseline_if_ignored": 0.314,
+     "follow_minus_baseline": 0.686,
+     "follow_minus_baseline_ci95": [
+      0.627,
+      0.74
+     ]
+    }
+   }
+  }
+ }
+}

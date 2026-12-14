@@ -1,0 +1,14 @@
+{
+ "ids_sha_ok": true,
+ "ids": 380,
+ "frames_ok": 380,
+ "frame_files_exist": 380,
+ "adapters": {
+  "B_s42/epoch2": true,
+  "D_s42/epoch1": true,
+  "r1/epoch2": true
+ },
+ "no_previous_testB_results": true,
+ "sealed_present_readonly": true,
+ "ok": true
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "case": "P27",
+  "clip_id": "20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_123426_123537",
+  "frames": 8,
+  "video_tokens": 880,
+  "frame_times_s": "0.00 0.53 1.07 1.60 2.10 2.64 3.17 3.70",
+  "prompt": "테니스 포인트 영상에서 시간 순서대로 뽑은 프레임입니다. 영상만 보고 아래 다섯 항목을 JSON 한 줄로만 출력하세요.\n{\"server\": 서브한 선수, \"shot_count\": 랠리 타구 수, \"last_shot\": 마지막 타구 종류, \"end_phase\": 종료 단계, \"point_winner\": 포인트를 딴 선수}\n- 선수는 화면 기준 '위쪽' 또는 '아래쪽'\n- shot_count: 서브를 포함한 타구 수(정수, 12 이상이면 12)\n- last_shot: 서브, 포핸드, 백핸드 중 하나\n- end_phase: 서브 종료(에이스·더블폴트·리턴 실패) 또는 랠리 종료\nJSON 외의 설명은 쓰지 마세요.",
+  "vlm_raw_output": "{\"server\":\"아래쪽\",\"shot_count\":2,\"last_shot\":\"포핸드\",\"end_phase\":\"서브 종료\",\"point_winner\":\"아래쪽\"}",
+  "pred": {
+   "server": "아래쪽",
+   "shot_count": 2,
+   "last_shot": "포핸드",
+   "end_phase": "서브 종료",
+   "point_winner": "아래쪽"
+  },
+  "gold": {
+   "server": "아래쪽",
+   "shot_count": 2,
+   "last_shot": "포핸드",
+   "end_phase": "서브 종료",
+   "point_winner": "아래쪽"
+  },
+  "fields_correct": 5
+ },
+ {
+  "case": "P07",
+  "clip_id": "20200130-M-Australian_Open-SF-Roger_Federer-Novak_Djokovic_71271_72038",
+  "frames": 16,
+  "video_tokens": 1760,
+  "frame_times_s": "0.00 0.64 1.24 1.84 5.32 8.20 11.04 13.92 16.76 19.64 22.48 25.36 28.80 29.44 30.08 30.68",
+  "prompt": "테니스 포인트 영상에서 시간 순서대로 뽑은 프레임입니다. 영상만 보고 아래 다섯 항목을 JSON 한 줄로만 출력하세요.\n{\"server\": 서브한 선수, \"shot_count\": 랠리 타구 수, \"last_shot\": 마지막 타구 종류, \"end_phase\": 종료 단계, \"point_winner\": 포인트를 딴 선수}\n- 선수는 화면 기준 '위쪽' 또는 '아래쪽'\n- shot_count: 서브를 포함한 타구 수(정수, 12 이상이면 12)\n- last_shot: 서브, 포핸드, 백핸드 중 하나\n- end_phase: 서브 종료(에이스·더블폴트·리턴 실패) 또는 랠리 종료\nJSON 외의 설명은 쓰지 마세요.",
+  "vlm_raw_output": "{\"server\":\"위쪽\",\"shot_count\":12,\"last_shot\":\"포핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"아래쪽\"}",
+  "pred": {
+   "server": "위쪽",
+   "shot_count": 12,
+   "last_shot": "포핸드",
+   "end_phase": "랠리 종료",
+   "point_winner": "아래쪽"
+  },
+  "gold": {
+   "server": "위쪽",
+   "shot_count": 12,
+   "last_shot": "백핸드",
+   "end_phase": "랠리 종료",
+   "point_winner": "위쪽"
+  },
+  "fields_correct": 3
+ },
+ {
+  "case": "P21",
+  "clip_id": "20210909-W-US_Open-SF-Emma_Raducanu-Maria_Sakkari_106595_106744",
+  "frames": 12,
+  "video_tokens": 1320,
+  "frame_times_s": "0.00 0.40 0.83 1.60 1.94 2.30 2.67 3.04 3.37 4.14 4.57 4.97",
+  "prompt": "테니스 포인트 영상에서 시간 순서대로 뽑은 프레임입니다. 영상만 보고 아래 다섯 항목을 JSON 한 줄로만 출력하세요.\n{\"server\": 서브한 선수, \"shot_count\": 랠리 타구 수, \"last_shot\": 마지막 타구 종류, \"end_phase\": 종료 단계, \"point_winner\": 포인트를 딴 선수}\n- 선수는 화면 기준 '위쪽' 또는 '아래쪽'\n- shot_count: 서브를 포함한 타구 수(정수, 12 이상이면 12)\n- last_shot: 서브, 포핸드, 백핸드 중 하나\n- end_phase: 서브 종료(에이스·더블폴트·리턴 실패) 또는 랠리 종료\nJSON 외의 설명은 쓰지 마세요.",
+  "vlm_raw_output": "{\"server\":\"위쪽\",\"shot_count\":3,\"last_shot\":\"포핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"아래쪽\"}",
+  "pred": {
+   "server": "위쪽",
+   "shot_count": 3,
+   "last_shot": "포핸드",
+   "end_phase": "랠리 종료",
+   "point_winner": "아래쪽"
+  },
+  "gold": {
+   "server": "위쪽",
+   "shot_count": 3,
+   "last_shot": "포핸드",
+   "end_phase": "랠리 종료",
+   "point_winner": "아래쪽"
+  },
+  "fields_correct": 5
+ }
+]

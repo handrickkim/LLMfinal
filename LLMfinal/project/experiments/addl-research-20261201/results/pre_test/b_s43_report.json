@@ -1,0 +1,269 @@
+{
+ "seed_dev": {
+  "epoch1": {
+   "ref": "s42",
+   "acc_diff": -0.0324,
+   "macro_f1_diff": 0.0113,
+   "mcnemar_this_only:ref_only": [
+    52,
+    74
+   ],
+   "mcnemar_p": 0.0609,
+   "acc_diff_ci95": [
+    -0.0691,
+    0.0059
+   ],
+   "macro_f1_diff_ci95": [
+    -0.0343,
+    0.0612
+   ],
+   "winner_disagreement_with_ref": 126
+  },
+  "epoch2": {
+   "ref": "s42",
+   "acc_diff": -0.025,
+   "macro_f1_diff": -0.0243,
+   "mcnemar_this_only:ref_only": [
+    54,
+    71
+   ],
+   "mcnemar_p": 0.1521,
+   "acc_diff_ci95": [
+    -0.0529,
+    0.0029
+   ],
+   "macro_f1_diff_ci95": [
+    -0.0559,
+    0.0079
+   ],
+   "winner_disagreement_with_ref": 125
+  },
+  "step1558": {
+   "ref": "s42",
+   "acc_diff": 0.0235,
+   "macro_f1_diff": 0.1237,
+   "mcnemar_this_only:ref_only": [
+    100,
+    84
+   ],
+   "mcnemar_p": 0.2688,
+   "acc_diff_ci95": [
+    -0.0206,
+    0.0662
+   ],
+   "macro_f1_diff_ci95": [
+    0.0582,
+    0.1912
+   ],
+   "winner_disagreement_with_ref": 184
+  }
+ },
+ "need_more_seeds": true,
+ "abs_mf1_diff_e2": 0.02429999999999999,
+ "official": {
+  "B_s42_e1": {
+   "model": "B_s42_e1",
+   "winner_macro_f1": 0.5546,
+   "diff_vs_ref": -0.0704,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    -0.1144,
+    -0.0288
+   ],
+   "mcnemar_p": 0.0157,
+   "tolerance_pass": false,
+   "tolerance_fail": [
+    "득점자 Acc ≥ 기준−1.5%p",
+    "서버 식별 ≥ 0.98"
+   ],
+   "official_improvement": false
+  },
+  "B_s42_e2": {
+   "model": "B_s42_e2",
+   "winner_macro_f1": 0.7044,
+   "diff_vs_ref": 0.0794,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    0.0372,
+    0.1194
+   ],
+   "mcnemar_p": 0.0568,
+   "tolerance_pass": true,
+   "tolerance_fail": [],
+   "official_improvement": true
+  },
+  "B_s43_e1": {
+   "model": "B_s43_e1",
+   "winner_macro_f1": 0.5659,
+   "diff_vs_ref": -0.0591,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    -0.095,
+    -0.0207
+   ],
+   "mcnemar_p": 0.0001,
+   "tolerance_pass": false,
+   "tolerance_fail": [
+    "득점자 Acc ≥ 기준−1.5%p"
+   ],
+   "official_improvement": false
+  },
+  "B_s43_e2": {
+   "model": "B_s43_e2",
+   "winner_macro_f1": 0.6801,
+   "diff_vs_ref": 0.0551,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    0.0207,
+    0.0953
+   ],
+   "mcnemar_p": 0.7611,
+   "tolerance_pass": true,
+   "tolerance_fail": [],
+   "official_improvement": false
+  }
+ },
+ "selected": {
+  "threshold": 0.05920000000000003,
+  "per_model": [
+   {
+    "model": "A_s42_e1",
+    "winner_macro_f1": 0.6081,
+    "diff_vs_ref": -0.0169,
+    "threshold": 0.05920000000000003,
+    "ci95(compare_models)": [
+     -0.056,
+     0.0288
+    ],
+    "mcnemar_p": 0.1797,
+    "tolerance_pass": false,
+    "tolerance_fail": [
+     "득점자 Acc ≥ 기준−1.5%p"
+    ],
+    "official_improvement": false
+   },
+   {
+    "model": "A_s42_e2",
+    "winner_macro_f1": 0.625,
+    "diff_vs_ref": 0.0,
+    "threshold": 0.05920000000000003,
+    "ci95(compare_models)": null,
+    "mcnemar_p": null,
+    "tolerance_pass": true,
+    "tolerance_fail": [],
+    "official_improvement": false
+   },
+   {
+    "model": "A_s43_e1",
+    "winner_macro_f1": 0.5796,
+    "diff_vs_ref": -0.0454,
+    "threshold": 0.05920000000000003,
+    "ci95(compare_models)": [
+     -0.1129,
+     0.0178
+    ],
+    "mcnemar_p": 0.0002,
+    "tolerance_pass": false,
+    "tolerance_fail": [
+     "득점자 Acc ≥ 기준−1.5%p"
+    ],
+    "official_improvement": false
+   },
+   {
+    "model": "A_s43_e2",
+    "winner_macro_f1": 0.5658,
+    "diff_vs_ref": -0.0592,
+    "threshold": 0.05920000000000003,
+    "ci95(compare_models)": [
+     -0.0992,
+     -0.0187
+    ],
+    "mcnemar_p": 0.0,
+    "tolerance_pass": false,
+    "tolerance_fail": [
+     "득점자 Acc ≥ 기준−1.5%p",
+     "해설 사실 ≥ 기준−2.0%p"
+    ],
+    "official_improvement": false
+   },
+   {
+    "model": "B_s42_e1",
+    "winner_macro_f1": 0.5546,
+    "diff_vs_ref": -0.0704,
+    "threshold": 0.05920000000000003,
+    "ci95(compare_models)": [
+     -0.1144,
+     -0.0288
+    ],
+    "mcnemar_p": 0.0157,
+    "tolerance_pass": false,
+    "tolerance_fail": [
+     "득점자 Acc ≥ 기준−1.5%p",
+     "서버 식별 ≥ 0.98"
+    ],
+    "official_improvement": false
+   },
+   {
+    "model": "B_s42_e2",
+    "winner_macro_f1": 0.7044,
+    "diff_vs_ref": 0.0794,
+    "threshold": 0.05920000000000003,
+    "ci95(compare_models)": [
+     0.0372,
+     0.1194
+    ],
+    "mcnemar_p": 0.0568,
+    "tolerance_pass": true,
+    "tolerance_fail": [],
+    "official_improvement": true
+   },
+   {
+    "model": "D_s42_e1",
+    "winner_macro_f1": 0.6418,
+    "diff_vs_ref": 0.0168,
+    "threshold": 0.05920000000000003,
+    "ci95(compare_models)": [
+     -0.0163,
+     0.0483
+    ],
+    "mcnemar_p": 0.6173,
+    "tolerance_pass": true,
+    "tolerance_fail": [],
+    "official_improvement": false
+   },
+   {
+    "model": "B_s43_e1",
+    "winner_macro_f1": 0.5659,
+    "diff_vs_ref": -0.0591,
+    "threshold": 0.05920000000000003,
+    "ci95(compare_models)": [
+     -0.095,
+     -0.0207
+    ],
+    "mcnemar_p": 0.0001,
+    "tolerance_pass": false,
+    "tolerance_fail": [
+     "득점자 Acc ≥ 기준−1.5%p"
+    ],
+    "official_improvement": false
+   },
+   {
+    "model": "B_s43_e2",
+    "winner_macro_f1": 0.6801,
+    "diff_vs_ref": 0.0551,
+    "threshold": 0.05920000000000003,
+    "ci95(compare_models)": [
+     0.0207,
+     0.0953
+    ],
+    "mcnemar_p": 0.7611,
+    "tolerance_pass": true,
+    "tolerance_fail": [],
+    "official_improvement": false
+   }
+  ],
+  "selected": "B_s42_e2",
+  "reason": "개선 조건 충족 1개 중 Macro-F1 최고",
+  "provisional": true
+ }
+}

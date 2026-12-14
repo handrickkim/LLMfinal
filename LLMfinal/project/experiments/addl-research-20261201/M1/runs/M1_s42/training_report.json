@@ -1,0 +1,74 @@
+{
+  "status": "success",
+  "epochs": [
+    {
+      "epoch": 1,
+      "examples": 6226,
+      "server_wins_in_order": 3994,
+      "train_loss": 0.09211782166853259,
+      "adapter": {
+        "dir": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/M1/runs/M1_s42/adapters/epoch1",
+        "bytes": 132195448,
+        "sha256": "58ec19075a30eced9a894b3dd1f7b4ec059137ec09360b0793ac442c36a06b27"
+      }
+    }
+  ],
+  "log": [
+    "[12-04 03:05:57] M1_s42 epoch 1 step 50 loss 0.1153 elapsed 350s peak 10.81GiB",
+    "[12-04 03:11:47] M1_s42 epoch 1 step 100 loss 0.1445 elapsed 701s peak 10.81GiB",
+    "[12-04 03:17:40] M1_s42 epoch 1 step 150 loss 0.1094 elapsed 1053s peak 10.81GiB",
+    "[12-04 03:23:33] M1_s42 epoch 1 step 200 loss 0.0881 elapsed 1406s peak 10.81GiB",
+    "[12-04 03:29:20] M1_s42 epoch 1 step 250 loss 0.0643 elapsed 1753s peak 10.81GiB",
+    "[12-04 03:35:07] M1_s42 epoch 1 step 300 loss 0.1227 elapsed 2100s peak 10.81GiB",
+    "[12-04 03:41:08] M1_s42 epoch 1 step 350 loss 0.1262 elapsed 2461s peak 10.81GiB",
+    "[12-04 03:47:06] M1_s42 epoch 1 step 400 loss 0.0899 elapsed 2819s peak 10.81GiB",
+    "[12-04 03:52:51] M1_s42 epoch 1 step 450 loss 0.0818 elapsed 3164s peak 10.81GiB",
+    "[12-04 03:58:35] M1_s42 epoch 1 step 500 loss 0.0806 elapsed 3509s peak 10.81GiB",
+    "[12-04 04:04:28] M1_s42 epoch 1 step 550 loss 0.0758 elapsed 3861s peak 10.81GiB",
+    "[12-04 04:10:24] M1_s42 epoch 1 step 600 loss 0.0591 elapsed 4218s peak 10.81GiB",
+    "[12-04 04:16:18] M1_s42 epoch 1 step 650 loss 0.0604 elapsed 4572s peak 10.81GiB",
+    "[12-04 04:22:12] M1_s42 epoch 1 step 700 loss 0.0925 elapsed 4925s peak 10.81GiB",
+    "[12-04 04:28:06] M1_s42 epoch 1 step 750 loss 0.0515 elapsed 5279s peak 10.81GiB",
+    "[12-04 04:33:59] M1_s42 epoch 1 step 800 loss 0.0550 elapsed 5632s peak 10.81GiB",
+    "[12-04 04:39:52] M1_s42 epoch 1 step 850 loss 0.0704 elapsed 5985s peak 10.81GiB",
+    "[12-04 04:45:47] M1_s42 epoch 1 step 900 loss 0.0619 elapsed 6340s peak 10.81GiB",
+    "[12-04 04:51:45] M1_s42 epoch 1 step 950 loss 0.0620 elapsed 6698s peak 10.81GiB",
+    "[12-04 04:57:36] M1_s42 epoch 1 step 1000 loss 0.0355 elapsed 7049s peak 10.81GiB",
+    "[12-04 05:03:27] M1_s42 epoch 1 step 1050 loss 0.0505 elapsed 7400s peak 10.81GiB",
+    "[12-04 05:09:28] M1_s42 epoch 1 step 1100 loss 0.0867 elapsed 7762s peak 10.81GiB",
+    "[12-04 05:15:23] M1_s42 epoch 1 step 1150 loss 0.0660 elapsed 8116s peak 10.81GiB",
+    "[12-04 05:21:08] M1_s42 epoch 1 step 1200 loss 0.0492 elapsed 8461s peak 10.81GiB",
+    "[12-04 05:27:06] M1_s42 epoch 1 step 1250 loss 0.0875 elapsed 8820s peak 10.81GiB",
+    "[12-04 05:32:51] M1_s42 epoch 1 step 1300 loss 0.0848 elapsed 9164s peak 10.81GiB",
+    "[12-04 05:38:29] M1_s42 epoch 1 step 1350 loss 0.0821 elapsed 9502s peak 10.81GiB",
+    "[12-04 05:44:18] M1_s42 epoch 1 step 1400 loss 0.0604 elapsed 9851s peak 10.81GiB",
+    "[12-04 05:50:14] M1_s42 epoch 1 step 1450 loss 0.0967 elapsed 10208s peak 10.81GiB",
+    "[12-04 05:56:14] M1_s42 epoch 1 step 1500 loss 0.0791 elapsed 10568s peak 10.81GiB",
+    "[12-04 06:02:07] M1_s42 epoch 1 step 1550 loss 0.0645 elapsed 10921s peak 10.81GiB",
+    "[12-04 06:02:54] M1_s42 epoch 1 done loss 0.0921 saved $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/M1/runs/M1_s42/adapters/epoch1",
+    "[12-04 06:02:57] M1_s42 done 1557 steps 10967.4s reload 504/504"
+  ],
+  "lora_checks": {
+    "targeted_modules": 252,
+    "all_in_language_model": true,
+    "only_lora_trainable": true,
+    "visual_frozen": true
+  },
+  "optimizer_steps": 1557,
+  "training_seconds": 10967.4,
+  "training_peak_gpu": {
+    "allocated_bytes": 4807696384,
+    "reserved_bytes": 5045747712,
+    "peak_allocated_bytes": 10191656960,
+    "peak_reserved_bytes": 11609833472,
+    "device_free_bytes": 7137067008,
+    "device_total_bytes": 12457410560
+  },
+  "visual_unchanged": true,
+  "reload": {
+    "saved": 504,
+    "bitwise_equal": 504,
+    "all_equal": true
+  },
+  "watchdog_max_reserved_gib": 10.812
+}

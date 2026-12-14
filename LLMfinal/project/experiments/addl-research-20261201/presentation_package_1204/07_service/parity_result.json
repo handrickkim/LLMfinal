@@ -1,0 +1,109 @@
+{
+ "adapter": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/B/runs/B_s42/adapters/epoch2",
+ "load_seconds": 3.2,
+ "peak_reserved_gib": 4.09,
+ "clips": [
+  {
+   "clip_id": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_207340_207507",
+   "eval_output": "{\"server\":\"위쪽\",\"shot_count\":4,\"last_shot\":\"백핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"위쪽\"}",
+   "web_output": "{\"server\":\"위쪽\",\"shot_count\":4,\"last_shot\":\"백핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"위쪽\"}",
+   "raw_equal": true,
+   "eval_pred": {
+    "server": "위쪽",
+    "shot_count": 4,
+    "last_shot": "백핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "위쪽"
+   },
+   "web_pred": {
+    "server": "위쪽",
+    "shot_count": 4,
+    "last_shot": "백핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "위쪽"
+   },
+   "pred_equal": true,
+   "commentary_eval_path": "짧은 4구 랠리, 위쪽 선수가 자신의 서브 포인트를 가져갑니다.",
+   "commentary_web": "짧은 4구 랠리, 위쪽 선수가 자신의 서브 포인트를 가져갑니다.",
+   "commentary_equal": true,
+   "video_tokens": 1320,
+   "seconds": 4.29,
+   "gold": {
+    "server": "위쪽",
+    "shot_count": 4,
+    "last_shot": "포핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "아래쪽"
+   }
+  },
+  {
+   "clip_id": "20230905-M-US_Open-QF-Novak_Djokovic-Taylor_Fritz_83902_84021",
+   "eval_output": "{\"server\":\"위쪽\",\"shot_count\":1,\"last_shot\":\"서브\",\"end_phase\":\"서브 종료\",\"point_winner\":\"위쪽\"}",
+   "web_output": "{\"server\":\"위쪽\",\"shot_count\":1,\"last_shot\":\"서브\",\"end_phase\":\"서브 종료\",\"point_winner\":\"위쪽\"}",
+   "raw_equal": true,
+   "eval_pred": {
+    "server": "위쪽",
+    "shot_count": 1,
+    "last_shot": "서브",
+    "end_phase": "서브 종료",
+    "point_winner": "위쪽"
+   },
+   "web_pred": {
+    "server": "위쪽",
+    "shot_count": 1,
+    "last_shot": "서브",
+    "end_phase": "서브 종료",
+    "point_winner": "위쪽"
+   },
+   "pred_equal": true,
+   "commentary_eval_path": "1구로 끝난 포인트, 위쪽 선수가 자신의 서브에서 득점합니다.",
+   "commentary_web": "1구로 끝난 포인트, 위쪽 선수가 자신의 서브에서 득점합니다.",
+   "commentary_equal": true,
+   "video_tokens": 880,
+   "seconds": 3.5,
+   "gold": {
+    "server": "위쪽",
+    "shot_count": 1,
+    "last_shot": "서브",
+    "end_phase": "서브 종료",
+    "point_winner": "위쪽"
+   }
+  },
+  {
+   "clip_id": "20250605-W-Roland_Garros-SF-Iga_Swiatek-Aryna_Sabalenka_131687_131834",
+   "eval_output": "{\"server\":\"위쪽\",\"shot_count\":3,\"last_shot\":\"백핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"아래쪽\"}",
+   "web_output": "{\"server\":\"위쪽\",\"shot_count\":3,\"last_shot\":\"백핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"아래쪽\"}",
+   "raw_equal": true,
+   "eval_pred": {
+    "server": "위쪽",
+    "shot_count": 3,
+    "last_shot": "백핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "아래쪽"
+   },
+   "web_pred": {
+    "server": "위쪽",
+    "shot_count": 3,
+    "last_shot": "백핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "아래쪽"
+   },
+   "pred_equal": true,
+   "commentary_eval_path": "3구 랠리 끝에 아래쪽 선수가 위쪽 선수의 서브 포인트를 빼앗습니다.",
+   "commentary_web": "3구 랠리 끝에 아래쪽 선수가 위쪽 선수의 서브 포인트를 빼앗습니다.",
+   "commentary_equal": true,
+   "video_tokens": 1320,
+   "seconds": 4.01,
+   "gold": {
+    "server": "위쪽",
+    "shot_count": 3,
+    "last_shot": "백핸드",
+    "end_phase": "랠리 종료",
+    "point_winner": "아래쪽"
+   }
+  }
+ ],
+ "all_pred_equal": true,
+ "all_raw_equal": true,
+ "all_commentary_equal": true
+}

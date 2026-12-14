@@ -1,0 +1,386 @@
+/dev/sda        1.8T  278G  1.5T  16% /data
+{"n_train": 3113, "order_equal_r1": true, "n_examples": 6226, "total_updates": 1558, "warmup_updates": 47, "peak_lr": 0.0001, "accumulation": 4}
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.32it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 110.60it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 186.31it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 237.65it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 268.28it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 285.40it/s]
+Loading weights:  26%|██▌       | 184/713 [00:00<00:01, 308.00it/s]
+Loading weights:  30%|███       | 215/713 [00:00<00:01, 307.10it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 305.76it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 308.50it/s]
+Loading weights:  44%|████▎     | 311/713 [00:01<00:01, 304.22it/s]
+Loading weights:  48%|████▊     | 342/713 [00:01<00:01, 298.63it/s]
+Loading weights:  52%|█████▏    | 372/713 [00:01<00:01, 289.41it/s]
+Loading weights:  63%|██████▎   | 452/713 [00:01<00:00, 434.86it/s]
+Loading weights:  96%|█████████▋| 688/713 [00:01<00:00, 987.62it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 446.71it/s]
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+[12-03 17:12:06] L1_s42 epoch 1 step 50 loss 0.1269 elapsed 369s peak 10.79GiB
+[12-03 17:18:01] L1_s42 epoch 1 step 100 loss 0.0756 elapsed 725s peak 10.79GiB
+[12-03 17:24:05] L1_s42 epoch 1 step 150 loss 0.0766 elapsed 1089s peak 10.79GiB
+[12-03 17:30:17] L1_s42 epoch 1 step 200 loss 0.0628 elapsed 1461s peak 10.79GiB
+[12-03 17:36:30] L1_s42 epoch 1 step 250 loss 0.0716 elapsed 1833s peak 10.79GiB
+[12-03 17:42:35] L1_s42 epoch 1 step 300 loss 0.0777 elapsed 2199s peak 10.79GiB
+[12-03 17:48:41] L1_s42 epoch 1 step 350 loss 0.0818 elapsed 2564s peak 10.79GiB
+[12-03 17:54:38] L1_s42 epoch 1 step 400 loss 0.0640 elapsed 2921s peak 10.79GiB
+[12-03 18:00:43] L1_s42 epoch 1 step 450 loss 0.0891 elapsed 3286s peak 10.79GiB
+[12-03 18:06:49] L1_s42 epoch 1 step 500 loss 0.0560 elapsed 3652s peak 10.79GiB
+[12-03 18:12:50] L1_s42 epoch 1 step 550 loss 0.0550 elapsed 4013s peak 10.79GiB
+[12-03 18:18:42] L1_s42 epoch 1 step 600 loss 0.0896 elapsed 4365s peak 10.79GiB
+[12-03 18:24:47] L1_s42 epoch 1 step 650 loss 0.0706 elapsed 4731s peak 10.79GiB
+[12-03 18:30:57] L1_s42 epoch 1 step 700 loss 0.0613 elapsed 5100s peak 10.79GiB
+[12-03 18:37:00] L1_s42 epoch 1 step 750 loss 0.0577 elapsed 5463s peak 10.79GiB
+$TENNIS_WORKSPACE/tennis-vlm-env/lib/python3.11/site-packages/peft/utils/save_and_load.py:307: UserWarning: Could not find a config file in Qwen/Qwen3-VL-4B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[12-03 18:40:28] L1_s42 epoch 1 done loss 0.0830 saved $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/L1/runs/L1_s42/adapters/epoch1
+[12-03 18:42:54] L1_s42 epoch 2 step 800 loss 0.0609 elapsed 5817s peak 10.79GiB
+[12-03 18:48:57] L1_s42 epoch 2 step 850 loss 0.0370 elapsed 6180s peak 10.79GiB
+[12-03 18:55:02] L1_s42 epoch 2 step 900 loss 0.0870 elapsed 6545s peak 10.79GiB
+[12-03 19:01:12] L1_s42 epoch 2 step 950 loss 0.0509 elapsed 6915s peak 10.79GiB
+[12-03 19:07:15] L1_s42 epoch 2 step 1000 loss 0.0978 elapsed 7279s peak 10.79GiB
+[12-03 19:13:20] L1_s42 epoch 2 step 1050 loss 0.0653 elapsed 7643s peak 10.79GiB
+[12-03 19:19:26] L1_s42 epoch 2 step 1100 loss 0.0394 elapsed 8010s peak 10.79GiB
+[12-03 19:25:41] L1_s42 epoch 2 step 1150 loss 0.0333 elapsed 8385s peak 10.79GiB
+[12-03 19:31:51] L1_s42 epoch 2 step 1200 loss 0.0396 elapsed 8754s peak 10.79GiB
+[12-03 19:37:54] L1_s42 epoch 2 step 1250 loss 0.0640 elapsed 9118s peak 10.79GiB
+[12-03 19:43:51] L1_s42 epoch 2 step 1300 loss 0.0426 elapsed 9475s peak 10.79GiB
+[12-03 19:49:53] L1_s42 epoch 2 step 1350 loss 0.0502 elapsed 9837s peak 10.79GiB
+[12-03 19:56:05] L1_s42 epoch 2 step 1400 loss 0.0645 elapsed 10209s peak 10.79GiB
+[12-03 20:02:05] L1_s42 epoch 2 step 1450 loss 0.0522 elapsed 10568s peak 10.79GiB
+[12-03 20:08:06] L1_s42 epoch 2 step 1500 loss 0.0492 elapsed 10929s peak 10.79GiB
+[12-03 20:14:15] L1_s42 epoch 2 step 1550 loss 0.0581 elapsed 11298s peak 10.79GiB
+[12-03 20:15:04] L1_s42 epoch 2 done loss 0.0555 saved $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/L1/runs/L1_s42/adapters/epoch2
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.34it/s]
+Loading weights:   4%|▍         | 32/713 [00:00<00:03, 181.14it/s]
+Loading weights:   8%|▊         | 60/713 [00:00<00:02, 222.94it/s]
+Loading weights:  13%|█▎        | 93/713 [00:00<00:02, 260.96it/s]
+Loading weights:  18%|█▊        | 126/713 [00:00<00:02, 282.48it/s]
+Loading weights:  22%|██▏       | 159/713 [00:00<00:01, 295.97it/s]
+Loading weights:  27%|██▋       | 192/713 [00:00<00:01, 305.94it/s]
+Loading weights:  32%|███▏      | 225/713 [00:00<00:01, 309.91it/s]
+Loading weights:  36%|███▌      | 258/713 [00:00<00:01, 313.33it/s]
+Loading weights:  41%|████      | 290/713 [00:01<00:01, 308.65it/s]
+Loading weights:  45%|████▌     | 322/713 [00:01<00:01, 304.22it/s]
+Loading weights:  50%|████▉     | 353/713 [00:01<00:01, 298.71it/s]
+Loading weights:  54%|█████▎    | 383/713 [00:01<00:01, 291.90it/s]
+Loading weights:  75%|███████▌  | 538/713 [00:01<00:00, 652.18it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 458.67it/s]
+[12-03 20:15:07] L1_s42 done 1558 steps 11347.7s reload 504/504
+L1_TRAIN_OK 1558
+TRAIN_L1_DONE 20:15:08
+L1/runs/L1_s42:
+total 828
+drwxrwx---+ 3 <account> <account>   4096 Dec  3 20:15 .
+drwxrwx---+ 3 <account> <account>   4096 Dec  3 17:05 ..
+drwxrwx---+ 4 <account> <account>   4096 Dec  3 20:15 adapters
+-rw-rw----+ 1 <account> <account>   2087 Dec  3 17:05 config.json
+-rw-rw----+ 1 <account> <account>  70786 Dec  3 20:15 lr_log.jsonl
+-rw-rw----+ 1 <account> <account>    287 Dec  3 17:06 schedule.json
+-rw-rw----+ 1 <account> <account> 723723 Dec  3 20:15 steps.jsonl
+-rw-rw----+ 1 <account> <account>   4583 Dec  3 20:15 training_report.json
+
+L1/runs/L1_s42/adapters:
+total 32
+drwxrwx---+ 4 <account> <account> 4096 Dec  3 20:15 .
+drwxrwx---+ 3 <account> <account> 4096 Dec  3 20:15 ..
+drwxrwx---+ 2 <account> <account> 4096 Dec  3 18:40 epoch1
+drwxrwx---+ 2 <account> <account> 4096 Dec  3 20:15 epoch2
+{"n_train": 3113, "order_equal_r1": true, "n_examples": 6226, "total_updates": 1558, "warmup_updates": 47, "peak_lr": 0.0001, "accumulation": 4}
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.33it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 110.93it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 186.68it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 238.08it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 268.72it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 285.80it/s]
+Loading weights:  26%|██▌       | 184/713 [00:00<00:01, 308.28it/s]
+Loading weights:  30%|███       | 215/713 [00:00<00:01, 307.24it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 306.02it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 308.73it/s]
+Loading weights:  44%|████▎     | 311/713 [00:01<00:01, 304.36it/s]
+Loading weights:  48%|████▊     | 342/713 [00:01<00:01, 298.78it/s]
+Loading weights:  52%|█████▏    | 372/713 [00:01<00:01, 289.87it/s]
+Loading weights:  63%|██████▎   | 452/713 [00:01<00:00, 436.04it/s]
+Loading weights:  96%|█████████▋| 688/713 [00:01<00:00, 991.68it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 447.61it/s]
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+0 680 20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep_19258_19495 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":5,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":5,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 9s
+25 680 20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep_70282_70378 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}'} 205s
+50 680 20190124-M-Australian_Open-SF-Stefanos_Tsitsipas-Rafael_Nadal_43106_43303 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":5,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 402s
+75 680 20190124-M-Australian_Open-SF-Stefanos_Tsitsipas-Rafael_Nadal_125172_125351 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 594s
+100 680 20200130-M-Australian_Open-SF-Roger_Federer-Novak_Djokovic_141927_142049 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"위쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 786s
+125 680 20200131-M-Australian_Open-SF-Dominic_Thiem-Alexander_Zverev_29842_30372 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":12,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":12,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 980s
+150 680 20200131-M-Australian_Open-SF-Dominic_Thiem-Alexander_Zverev_151073_151184 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"위쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 1177s
+175 680 20200201-W-Australian_Open-F-Sofia_Kenin-Garbine_Muguruza_95416_95711 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":8,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":8,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 1375s
+200 680 20200907-W-US_Open-R16-Serena_Williams-Maria_Sakkari_75656_75959 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":7,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":7,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 1574s
+225 680 20200907-W-US_Open-R16-Serena_Williams-Maria_Sakkari_106001_106239 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 1769s
+250 680 20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_215663_215955 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}'} 1968s
+275 680 20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_102379_103081 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":10,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":10,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 2164s
+300 680 20210830-M-US_Open-R128-Stefanos_Tsitsipas-Andy_Murray_30750_30933 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":5,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 2361s
+325 680 20210909-W-US_Open-SF-Emma_Raducanu-Maria_Sakkari_80839_81364 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":12,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":12,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 2555s
+350 680 20210909-W-US_Open-SF-Emma_Raducanu-Maria_Sakkari_24740_24966 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":5,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":5,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 2749s
+375 680 20220909-M-US_Open-SF-Casper_Ruud-Karen_Khachanov_236469_236648 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 2941s
+400 680 20230123-M-Australian_Open-R16-Novak_Djokovic-Alex_De_Minaur_77056_77492 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":10,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":10,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 3135s
+425 680 20230123-M-Australian_Open-R16-Novak_Djokovic-Alex_De_Minaur_48232_48514 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":8,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":7,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 3330s
+450 680 20230124-W-Australian_Open-QF-Victoria_Azarenka-Jessica_Pegula_17974_18215 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 3528s
+475 680 20230124-W-Australian_Open-QF-Victoria_Azarenka-Jessica_Pegula_33266_33426 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 3725s
+500 680 20230905-M-US_Open-QF-Frances_Tiafoe-Ben_Shelton_40386_40602 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":5,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":6,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 3921s
+525 680 20240607-M-Roland_Garros-SF-Carlos_Alcaraz-Jannik_Sinner_372049_372431 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":11,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":11,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"'} 4114s
+550 680 20240607-M-Roland_Garros-SF-Carlos_Alcaraz-Jannik_Sinner_254120_254376 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 4311s
+575 680 20240831-W-US_Open-R32-Jasmine_Paolini-Yulia_Putintseva_51629_51998 {'L1_s42/epoch1': '{"server":"위쪽","shot_count":9,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"위쪽","shot_count":9,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}'} 4511s
+600 680 20250603-W-Roland_Garros-QF-Iga_Swiatek-Elina_Svitolina_155478_155835 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":3,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":4,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"위쪽"}'} 4709s
+625 680 20250603-W-Roland_Garros-QF-Iga_Swiatek-Elina_Svitolina_48922_49354 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":12,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":12,"last_shot":"포핸드","end_phase":"랠리 종료","point_winner":"아래쪽"'} 4907s
+650 680 20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova_5565_5680 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}'} 5104s
+675 680 20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova_118301_118415 {'L1_s42/epoch1': '{"server":"아래쪽","shot_count":2,"last_shot":"백핸드","end_phase":"서브 종료","point_winner":"아래쪽"}', 'L1_s42/epoch2': '{"server":"아래쪽","shot_count":2,"last_shot":"포핸드","end_phase":"서브 종료","point_winner":"아래쪽"}'} 5297s
+{
+ "meta": {
+  "data": "tvl_val",
+  "n": 680,
+  "systems": [
+   "L1_s42/epoch1",
+   "L1_s42/epoch2"
+  ],
+  "adapters": {
+   "L1_s42/epoch1": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/L1/valB/runs/L1_s42/adapters/epoch1",
+   "L1_s42/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/L1/valB/runs/L1_s42/adapters/epoch2"
+  },
+  "seconds": 5327.0,
+  "peak_reserved_gib": 4.39,
+  "final_run": false,
+  "at": "2026-12-03 21:44:09"
+ },
+ "metrics": {
+  "L1_s42/epoch1": {
+   "gold": {
+    "n": 680,
+    "json_parsed": 680,
+    "server": {
+     "acc": 0.9882,
+     "correct": 672,
+     "n": 680
+    },
+    "point_winner": {
+     "acc": 0.6574,
+     "correct": 447,
+     "n": 680,
+     "macro_f1_server_vs_receiver": 0.5831,
+     "macro_f1_position": 0.6429,
+     "pred_server_win_rate": 0.7662,
+     "gold_server_win_rate": 0.6559,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 80,
+      "리시버 득점→서버 득점": 154,
+      "서버 득점→리시버 득점": 79,
+      "서버 득점→서버 득점": 367
+     }
+    },
+    "end_phase": {
+     "acc": 0.9162,
+     "correct": 623,
+     "n": 680,
+     "macro_f1": 0.9082,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 412,
+      "랠리 종료→서브 종료": 55,
+      "서브 종료→랠리 종료": 2,
+      "서브 종료→서브 종료": 211
+     }
+    },
+    "last_shot": {
+     "acc": 0.5574,
+     "correct": 379,
+     "n": 680,
+     "macro_f1": 0.5914,
+     "confusion_gold_x_pred": {
+      "백핸드→백핸드": 81,
+      "백핸드→서브": 10,
+      "백핸드→포핸드": 188,
+      "서브→백핸드": 16,
+      "서브→서브": 68,
+      "포핸드→백핸드": 77,
+      "포핸드→서브": 10,
+      "포핸드→포핸드": 230
+     }
+    },
+    "shot_count": {
+     "mae": 0.416,
+     "exact": 0.6456,
+     "within1": 0.9544,
+     "n": 680,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 88,
+      "10": 24,
+      "11": 25,
+      "12": 50,
+      "2": 178,
+      "3": 83,
+      "4": 64,
+      "5": 60,
+      "6": 37,
+      "7": 24,
+      "8": 27,
+      "9": 20
+     }
+    },
+    "server+winner+end_phase": 0.6235
+   }
+  },
+  "L1_s42/epoch2": {
+   "gold": {
+    "n": 680,
+    "json_parsed": 680,
+    "server": {
+     "acc": 0.9926,
+     "correct": 675,
+     "n": 680
+    },
+    "point_winner": {
+     "acc": 0.6926,
+     "correct": 471,
+     "n": 680,
+     "macro_f1_server_vs_receiver": 0.6485,
+     "macro_f1_position": 0.6922,
+     "pred_server_win_rate": 0.6985,
+     "gold_server_win_rate": 0.6559,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 115,
+      "리시버 득점→서버 득점": 119,
+      "서버 득점→리시버 득점": 90,
+      "서버 득점→서버 득점": 356
+     }
+    },
+    "end_phase": {
+     "acc": 0.9368,
+     "correct": 637,
+     "n": 680,
+     "macro_f1": 0.9284,
+     "confusion_gold_x_pred": {
+      "랠리 종료→랠리 종료": 435,
+      "랠리 종료→서브 종료": 32,
+      "서브 종료→랠리 종료": 11,
+      "서브 종료→서브 종료": 202
+     }
+    },
+    "last_shot": {
+     "acc": 0.5515,
+     "correct": 375,
+     "n": 680,
+     "macro_f1": 0.4982,
+     "confusion_gold_x_pred": {
+      "백핸드→서브": 2,
+      "백핸드→포핸드": 277,
+      "서브→서브": 65,
+      "서브→포핸드": 19,
+      "포핸드→서브": 7,
+      "포핸드→포핸드": 310
+     }
+    },
+    "shot_count": {
+     "mae": 0.347,
+     "exact": 0.6882,
+     "within1": 0.9691,
+     "n": 680,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "1": 74,
+      "10": 28,
+      "11": 7,
+      "12": 50,
+      "2": 160,
+      "3": 94,
+      "4": 75,
+      "5": 62,
+      "6": 44,
+      "7": 32,
+      "8": 32,
+      "9": 22
+     }
+    },
+    "server+winner+end_phase": 0.675
+   }
+  }
+ }
+}
+EVAL_L1_DONE 21:44:10
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/scripts/analyze_l1.py:74: UserWarning: Glyph 44256 (\N{HANGUL SYLLABLE GO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(); fig.savefig(OUT / 'fig_l1_lr.png', dpi=150)
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/scripts/analyze_l1.py:74: UserWarning: Glyph 51221 (\N{HANGUL SYLLABLE JEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(); fig.savefig(OUT / 'fig_l1_lr.png', dpi=150)
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/scripts/analyze_l1.py:74: UserWarning: Glyph 54217 (\N{HANGUL SYLLABLE PYEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(); fig.savefig(OUT / 'fig_l1_lr.png', dpi=150)
+$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/scripts/analyze_l1.py:74: UserWarning: Glyph 44512 (\N{HANGUL SYLLABLE GYUN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(); fig.savefig(OUT / 'fig_l1_lr.png', dpi=150)
+# L1 학습률 스케줄 탐색 실험 — val-B 680
+
+- **탐색적 개선 실험. 공식 선정 후보 아님**(PROTOCOL.md 불변). test-B 미사용.
+- 변경 변수 하나: 학습률 스케줄(warmup 3% = 47 update + cosine → 0, 최대 1e-4). 데이터 A 3,113·seed 42·2 epoch·나머지 설정 = A(r1).
+- **seed 1개 결과다. 학습 안정성 개선이 입증됐다고 해석하지 않는다.** seed 변동 참고값: A_s43 − A_s42.
+
+## 1. 지표
+
+| 지표 | A_s42_e1 | A_s42_e2 | L1_e1 | L1_e2 | A_s43_e1 | A_s43_e2 |
+|---|---|---|---|---|---|---|
+| 득점자 MF1 | 0.608 | 0.625 | 0.583 | 0.648 | 0.580 | 0.566 |
+| 리시버 Recall | 0.359 | 0.359 | 0.342 | 0.491 | 0.517 | 0.427 |
+| 백핸드 P | 0.479 | 0.000 | 0.466 | 0.000 | 0.468 | 0.000 |
+| 백핸드 R | 0.290 | 0.000 | 0.290 | 0.000 | 0.989 | 0.000 |
+| 백핸드 F1 | 0.362 | 0.000 | 0.358 | 0.000 | 0.635 | 0.000 |
+| 백핸드 예측 수(정답 279) | 169 | 0 | 174 | 0 | 590 | 0 |
+| 포·백 κ | 0.052 | 0.000 | 0.052 | 0.000 | 0.021 | 0.000 |
+| 예측 서버득점률(정답 0.656) | 0.779 | 0.800 | 0.766 | 0.699 | 0.594 | 0.659 |
+| 서버 편향 | 0.123 | 0.144 | 0.110 | 0.043 | -0.062 | 0.003 |
+| 위치 편향(위쪽) | -0.065 | -0.100 | -0.202 | -0.040 | 0.353 | -0.335 |
+| 서버 식별 | 0.985 | 0.996 | 0.988 | 0.993 | 0.987 | 0.997 |
+| 마지막 타구 MF1 | 0.609 | 0.453 | 0.591 | 0.498 | 0.507 | 0.492 |
+| 5항목 전체 | 0.293 | 0.257 | 0.278 | 0.291 | 0.247 | 0.240 |
+| 해설 사실 | 0.468 | 0.441 | 0.444 | 0.496 | 0.428 | 0.421 |
+| 서비스 점수(탐색) | 53.120 | 49.410 | 51.150 | 53.470 | 49.120 | 48.230 |
+
+## 2. 기준 대비 차이 (compare_models: 득점자 MF1·Acc, 경기 군집 bootstrap 95% CI, McNemar)
+
+| 비교 | MF1 차 [CI] | Acc 차 [CI] | McNemar |
+|---|---|---|---|
+| L1_e2 − A_s42_e2 | +0.024 [-0.0025, 0.0525] | -0.010 [-0.0309, 0.0103] | [46, 53] p=0.5467 |
+| L1_e1 − A_s42_e1 | -0.025 [-0.074, 0.0173] | -0.025 [-0.0647, 0.0118] | [42, 59] p=0.1109 |
+| (참고 seed 변동) A_s43_e2 − A_s42_e2 | -0.059 [-0.0992, -0.0187] | -0.094 [-0.1309, -0.0559] | [57, 121] p=0.0 |
+
+## 3. 체크포인트별 변동 (e2 − e1, 같은 학습 안)
+
+| 지표 | A_s42 | A_s43 | L1 |
+|---|---|---|---|
+| 득점자 MF1 | 0.017 | -0.014 | 0.065 |
+| 리시버 Recall | 0.000 | -0.090 | 0.150 |
+| 백핸드 P | -0.479 | -0.468 | -0.466 |
+| 백핸드 R | -0.290 | -0.989 | -0.290 |
+| 백핸드 F1 | -0.362 | -0.635 | -0.358 |
+| 백핸드 예측 수(정답 279) | -169 | -590 | -174 |
+| 포·백 κ | -0.052 | -0.021 | -0.052 |
+| 예측 서버득점률(정답 0.656) | 0.021 | 0.065 | -0.068 |
+| 서버 편향 | 0.021 | 0.065 | -0.068 |
+| 위치 편향(위쪽) | -0.035 | -0.688 | 0.162 |
+| 서버 식별 | 0.010 | 0.010 | 0.004 |
+| 마지막 타구 MF1 | -0.155 | -0.015 | -0.093 |
+| 5항목 전체 | -0.035 | -0.007 | 0.013 |
+| 해설 사실 | -0.026 | -0.007 | 0.051 |
+| 서비스 점수(탐색) | -3.710 | -0.890 | 2.320 |
+
+## 4. 학습 기록
+
+- update 1558, 실제 lr: 처음 [0.0, 2.1276595744680853e-06, 4.255319148936171e-06, 6.3829787234042555e-06, 8.510638297872341e-06], 최대 1.00e-04, epoch1 끝 5.25e-05, 마지막 1.08e-10 (`runs/L1_s42/lr_log.jsonl`, `fig_l1_lr.png`)
+- 데이터 순서 r1 과 동일: True; 첫 update 손실 L1 0.8363 vs r1 0.8363(갱신 전이라 같아야 함)
+- epoch 평균 손실 [L1, r1]: {1: [0.0829, 0.0767], 2: [0.0555, 0.0622]}; 최대 예약 10.793 GiB
+
+## 해석 제한
+- 같은 학습 안 e1↔e2 변동이 줄었더라도 seed 1개·체크포인트 2개라 "안정화"로 일반화하지 않는다. cosine 은 epoch 2 끝에서 lr→0 이라 e2 는 구조적으로 덜 움직인다(비교 시 감안).
+- 차이가 seed 변동(A_s43 − A_s42) 이하이면 판단 보류. L2(고정 5e-5)는 이 결과를 본 뒤 별도 승인.
+ANALYZE_L1_DONE 21:44:26
+/dev/sda        1.8T  279G  1.5T  16% /data
+exit 0 2026-12-03 21:44:26

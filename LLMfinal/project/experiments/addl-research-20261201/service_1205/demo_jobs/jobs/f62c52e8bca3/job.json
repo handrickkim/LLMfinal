@@ -1,0 +1,57 @@
+{
+ "id": "f62c52e8bca3",
+ "type": "match",
+ "step": "done",
+ "original_name": "match-videos/조코비치.mp4",
+ "source": "server_library",
+ "video_abs": "$TENNIS_WORKSPACE/tennis-commentary/match-videos/조코비치.mp4",
+ "history": [
+  {
+   "step": "created",
+   "at": "16:11:39"
+  },
+  {
+   "step": "queued",
+   "at": "16:11:39"
+  },
+  {
+   "step": "validating",
+   "at": "16:11:39"
+  },
+  {
+   "step": "segmenting",
+   "at": "16:11:39"
+  },
+  {
+   "step": "done",
+   "at": "16:13:13"
+  }
+ ],
+ "video": {
+  "frames": 4556,
+  "fps": 30.0,
+  "duration": 151.87,
+  "width": 1314,
+  "height": 740,
+  "fourcc": "h264",
+  "browser_playable": true
+ },
+ "progress": {
+  "stage": "points",
+  "frac": 1.0,
+  "done": 11,
+  "total": 11
+ },
+ "mock": false,
+ "summary": {
+  "auto": 11,
+  "auto_adjusted": 0,
+  "user_added": 0,
+  "active": 11,
+  "deleted": 0,
+  "excluded_by_rule": 0,
+  "analyzed": 11,
+  "failed": 0,
+  "stale": 0
+ }
+}

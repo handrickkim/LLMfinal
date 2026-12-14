@@ -1,0 +1,41 @@
+{
+  "tag": "pilot",
+  "epochs": 1,
+  "limit": 40,
+  "sampler": "natural",
+  "seed": 42,
+  "learning_rate": 0.0001,
+  "gradient_accumulation": 4,
+  "max_grad_norm": 1.0,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules_regex": "model\\.language_model\\.layers\\.\\d+\\.(self_attn\\.(q_proj|k_proj|v_proj|o_proj)|mlp\\.(gate_proj|up_proj|down_proj))",
+    "vision_encoder": "frozen"
+  },
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "prompt": "이 테니스 포인트를 끝낸 마지막 타구의 기술은 무엇인가요? 서브, 그라운드, 발리, 스매시, 드롭샷, 로브 중 하나를 JSON {\"technique\": \"기술 이름\"} 한 줄로만 답하세요.",
+  "target_example": "{\"technique\":\"서브\"}",
+  "frames": "variable16 (cap 16, MAX_SIDE 640)",
+  "train_n": 40,
+  "train_sha256": "a82286d1500634ea0e98a58ff8eba3a60eceb981a049a9e78119026a58e4cfa3",
+  "frame_manifest_sha256": "91d2b45e2a7ebcf998f7ccd09908524ae1c4c5ed6d897e3f66fd71df95ad7773",
+  "split_checks": {
+    "clip_overlap_val": 0,
+    "clip_overlap_test": 0,
+    "match_overlap_val": 0,
+    "match_overlap_test": 0
+  },
+  "alloc_conf": "expandable_segments:True",
+  "packages": {
+    "torch": "2.14.1+cu126",
+    "transformers": "5.22.2",
+    "peft": "0.21.3",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.15.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "memory_note": "클립별 backward 후 torch.cuda.empty_cache() (2026-11-27 smoke40 예약 11.01 GiB 중단 후 추가)"
+}

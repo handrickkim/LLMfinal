@@ -1,0 +1,45 @@
+TennisCast 추론 웹: backend=qwen http://127.0.0.1:8783/
+127.0.0.1 - - [04/Dec/2026 08:34:02] "GET /api/config HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:34:02] "GET /api/config HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:34:02] "POST /api/jobs HTTP/1.1" 202 -
+127.0.0.1 - - [04/Dec/2026 08:34:02] "GET /api/jobs/3a3d3354f8a9 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:34:04] "GET /api/jobs/3a3d3354f8a9 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:34:06] "GET /api/jobs/3a3d3354f8a9 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:34:08] "GET /api/jobs/3a3d3354f8a9 HTTP/1.1" 200 -
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.33it/s]
+Loading weights:   3%|▎         | 19/713 [00:00<00:06, 106.77it/s]
+Loading weights:   7%|▋         | 48/713 [00:00<00:03, 188.38it/s]
+Loading weights:  11%|█▏        | 81/713 [00:00<00:02, 240.10it/s]
+Loading weights:  16%|█▌        | 114/713 [00:00<00:02, 269.52it/s]
+Loading weights:  21%|██        | 147/713 [00:00<00:01, 286.68it/s]
+Loading weights:  25%|██▌       | 180/713 [00:00<00:01, 298.42it/s]
+Loading weights:  30%|██▉       | 213/713 [00:00<00:01, 305.40it/s]
+Loading weights:  35%|███▍      | 246/713 [00:00<00:01, 307.55it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 305.82it/s]
+Loading weights:  44%|████▎     | 311/713 [00:01<00:01, 302.35it/s]
+Loading weights:  48%|████▊     | 342/713 [00:01<00:01, 297.33it/s]
+Loading weights:  52%|█████▏    | 372/713 [00:01<00:01, 288.62it/s]
+Loading weights:  63%|██████▎   | 452/713 [00:01<00:00, 433.33it/s]
+Loading weights:  96%|█████████▋| 688/713 [00:01<00:00, 984.88it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 445.94it/s]
+127.0.0.1 - - [04/Dec/2026 08:34:10] "GET /api/jobs/3a3d3354f8a9 HTTP/1.1" 200 -
+{"qwen_stats": "model_loaded", "load_seconds": 3.21, "reserved_gib": 3.53}
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+127.0.0.1 - - [04/Dec/2026 08:34:12] "GET /api/jobs/3a3d3354f8a9 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:34:14] "GET /api/jobs/3a3d3354f8a9 HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "14fd099ff57d", "seconds": 4.37, "peak_reserved_gib": 4.09}
+127.0.0.1 - - [04/Dec/2026 08:34:16] "GET /api/jobs/3a3d3354f8a9 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:34:16] "POST /api/jobs HTTP/1.1" 202 -
+127.0.0.1 - - [04/Dec/2026 08:34:16] "GET /api/jobs/f2299c0fdbdc HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:34:18] "GET /api/jobs/f2299c0fdbdc HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:34:20] "GET /api/jobs/f2299c0fdbdc HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "6c0ecef4df7b", "seconds": 3.55, "peak_reserved_gib": 4.09}
+127.0.0.1 - - [04/Dec/2026 08:34:22] "GET /api/jobs/f2299c0fdbdc HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:34:22] "POST /api/jobs HTTP/1.1" 202 -
+127.0.0.1 - - [04/Dec/2026 08:34:22] "GET /api/jobs/6079fed4f7fe HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:34:24] "GET /api/jobs/6079fed4f7fe HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 08:34:26] "GET /api/jobs/6079fed4f7fe HTTP/1.1" 200 -
+{"qwen_stats": "predict", "job": "6aa7dcaf4d88", "seconds": 3.99, "peak_reserved_gib": 4.09}
+127.0.0.1 - - [04/Dec/2026 08:34:28] "GET /api/jobs/6079fed4f7fe HTTP/1.1" 200 -

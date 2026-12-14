@@ -1,0 +1,1276 @@
+{
+ "adapter": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/B/runs/B_s42/adapters/epoch2",
+ "started": "2026-12-04 09:03:27",
+ "sets": {
+  "S1": {
+   "video": "$TENNIS_WORKSPACE/tennis-commentary/match-videos/alcaraz-fritz/알카프리츠1SET.mp4",
+   "wall_seconds": 510.5,
+   "stages": [
+    {
+     "t": "09:03:33",
+     "stage": "probe",
+     "frac": 0.031
+    },
+    {
+     "t": "09:04:00",
+     "stage": "probe",
+     "frac": 0.155
+    },
+    {
+     "t": "09:04:27",
+     "stage": "probe",
+     "frac": 0.279
+    },
+    {
+     "t": "09:04:54",
+     "stage": "probe",
+     "frac": 0.403
+    },
+    {
+     "t": "09:05:20",
+     "stage": "probe",
+     "frac": 0.527
+    },
+    {
+     "t": "09:05:47",
+     "stage": "probe",
+     "frac": 0.651
+    },
+    {
+     "t": "09:06:14",
+     "stage": "probe",
+     "frac": 0.775
+    },
+    {
+     "t": "09:06:41",
+     "stage": "probe",
+     "frac": 0.899
+    },
+    {
+     "t": "09:07:03",
+     "stage": "segment",
+     "frac": 0.0
+    },
+    {
+     "t": "09:08:08",
+     "stage": "points",
+     "frac": 0.0,
+     "done": 0,
+     "total": 47
+    },
+    {
+     "t": "09:08:39",
+     "stage": "points",
+     "frac": 0.106,
+     "done": 5,
+     "total": 47
+    },
+    {
+     "t": "09:09:02",
+     "stage": "points",
+     "frac": 0.213,
+     "done": 10,
+     "total": 47
+    },
+    {
+     "t": "09:09:26",
+     "stage": "points",
+     "frac": 0.319,
+     "done": 15,
+     "total": 47
+    },
+    {
+     "t": "09:09:49",
+     "stage": "points",
+     "frac": 0.426,
+     "done": 20,
+     "total": 47
+    },
+    {
+     "t": "09:10:13",
+     "stage": "points",
+     "frac": 0.532,
+     "done": 25,
+     "total": 47
+    },
+    {
+     "t": "09:10:37",
+     "stage": "points",
+     "frac": 0.638,
+     "done": 30,
+     "total": 47
+    },
+    {
+     "t": "09:11:01",
+     "stage": "points",
+     "frac": 0.745,
+     "done": 35,
+     "total": 47
+    },
+    {
+     "t": "09:11:25",
+     "stage": "points",
+     "frac": 0.851,
+     "done": 40,
+     "total": 47
+    },
+    {
+     "t": "09:11:48",
+     "stage": "points",
+     "frac": 0.957,
+     "done": 45,
+     "total": 47
+    },
+    {
+     "t": "09:11:57",
+     "stage": "points",
+     "frac": 1.0,
+     "done": 47,
+     "total": 47
+    }
+   ],
+   "counts": {
+    "auto": 50,
+    "auto_adjusted": 0,
+    "user_added": 0,
+    "active": 47,
+    "deleted": 0,
+    "excluded_by_rule": 3,
+    "analyzed": 47,
+    "failed": 0,
+    "stale": 0
+   },
+   "segmenter": "af",
+   "mock": false,
+   "predict_seconds": [
+    4.74,
+    3.62,
+    3.93,
+    3.81,
+    3.81,
+    3.72,
+    3.62,
+    3.82,
+    3.61,
+    4.22,
+    3.83,
+    4.23,
+    4.02,
+    4.03,
+    4.13,
+    3.81,
+    4.03,
+    4.04,
+    3.92,
+    3.83,
+    4.12,
+    4.13,
+    4.22,
+    3.82,
+    3.83,
+    4.34,
+    4.23,
+    3.82,
+    3.83,
+    3.82,
+    4.02,
+    3.84,
+    4.03,
+    4.03,
+    4.13,
+    3.94,
+    4.24,
+    3.62,
+    4.03,
+    3.83,
+    3.62,
+    3.83,
+    4.04,
+    4.04,
+    4.02,
+    3.93,
+    3.95
+   ]
+  },
+  "S2": {
+   "video": "$TENNIS_WORKSPACE/tennis-commentary/match-videos/alcaraz-fritz/알카프리츠2SET.mp4",
+   "wall_seconds": 511.6,
+   "stages": [
+    {
+     "t": "09:12:04",
+     "stage": "probe",
+     "frac": 0.028
+    },
+    {
+     "t": "09:12:31",
+     "stage": "probe",
+     "frac": 0.14
+    },
+    {
+     "t": "09:12:58",
+     "stage": "probe",
+     "frac": 0.252
+    },
+    {
+     "t": "09:13:25",
+     "stage": "probe",
+     "frac": 0.365
+    },
+    {
+     "t": "09:13:52",
+     "stage": "probe",
+     "frac": 0.477
+    },
+    {
+     "t": "09:14:19",
+     "stage": "probe",
+     "frac": 0.589
+    },
+    {
+     "t": "09:14:46",
+     "stage": "probe",
+     "frac": 0.701
+    },
+    {
+     "t": "09:15:13",
+     "stage": "probe",
+     "frac": 0.813
+    },
+    {
+     "t": "09:15:40",
+     "stage": "probe",
+     "frac": 0.926
+    },
+    {
+     "t": "09:15:58",
+     "stage": "segment",
+     "frac": 0.0
+    },
+    {
+     "t": "09:17:06",
+     "stage": "points",
+     "frac": 0.0,
+     "done": 0,
+     "total": 44
+    },
+    {
+     "t": "09:17:29",
+     "stage": "points",
+     "frac": 0.114,
+     "done": 5,
+     "total": 44
+    },
+    {
+     "t": "09:17:51",
+     "stage": "points",
+     "frac": 0.227,
+     "done": 10,
+     "total": 44
+    },
+    {
+     "t": "09:18:14",
+     "stage": "points",
+     "frac": 0.341,
+     "done": 15,
+     "total": 44
+    },
+    {
+     "t": "09:18:39",
+     "stage": "points",
+     "frac": 0.455,
+     "done": 20,
+     "total": 44
+    },
+    {
+     "t": "09:19:02",
+     "stage": "points",
+     "frac": 0.568,
+     "done": 25,
+     "total": 44
+    },
+    {
+     "t": "09:19:25",
+     "stage": "points",
+     "frac": 0.682,
+     "done": 30,
+     "total": 44
+    },
+    {
+     "t": "09:19:49",
+     "stage": "points",
+     "frac": 0.795,
+     "done": 35,
+     "total": 44
+    },
+    {
+     "t": "09:20:11",
+     "stage": "points",
+     "frac": 0.909,
+     "done": 40,
+     "total": 44
+    },
+    {
+     "t": "09:20:29",
+     "stage": "points",
+     "frac": 1.0,
+     "done": 44,
+     "total": 44
+    }
+   ],
+   "counts": {
+    "auto": 46,
+    "auto_adjusted": 0,
+    "user_added": 0,
+    "active": 44,
+    "deleted": 0,
+    "excluded_by_rule": 2,
+    "analyzed": 44,
+    "failed": 0,
+    "stale": 0
+   },
+   "segmenter": "af",
+   "mock": false,
+   "predict_seconds": [
+    4.02,
+    3.71,
+    4.03,
+    4.13,
+    3.71,
+    3.62,
+    4.01,
+    4.22,
+    3.83,
+    3.62,
+    3.84,
+    4.13,
+    4.32,
+    3.72,
+    4.02,
+    4.13,
+    4.22,
+    4.22,
+    4.24,
+    4.03,
+    4.12,
+    3.83,
+    3.61,
+    3.82,
+    4.03,
+    3.73,
+    3.83,
+    4.14,
+    4.14,
+    4.13,
+    4.02,
+    3.93,
+    4.13,
+    3.62,
+    4.14,
+    3.62,
+    4.12,
+    3.83,
+    4.04,
+    3.52,
+    3.52,
+    3.82,
+    3.94,
+    3.93
+   ]
+  },
+  "S3": {
+   "video": "$TENNIS_WORKSPACE/tennis-commentary/match-videos/alcaraz-fritz/알카프리츠3SET.mp4",
+   "wall_seconds": 280.7,
+   "stages": [
+    {
+     "t": "09:20:35",
+     "stage": "probe",
+     "frac": 0.056
+    },
+    {
+     "t": "09:20:49",
+     "stage": "probe",
+     "frac": 0.168
+    },
+    {
+     "t": "09:21:02",
+     "stage": "probe",
+     "frac": 0.279
+    },
+    {
+     "t": "09:21:16",
+     "stage": "probe",
+     "frac": 0.391
+    },
+    {
+     "t": "09:21:29",
+     "stage": "probe",
+     "frac": 0.503
+    },
+    {
+     "t": "09:21:42",
+     "stage": "probe",
+     "frac": 0.615
+    },
+    {
+     "t": "09:21:56",
+     "stage": "probe",
+     "frac": 0.727
+    },
+    {
+     "t": "09:22:09",
+     "stage": "probe",
+     "frac": 0.838
+    },
+    {
+     "t": "09:22:23",
+     "stage": "probe",
+     "frac": 0.95
+    },
+    {
+     "t": "09:22:29",
+     "stage": "segment",
+     "frac": 0.0
+    },
+    {
+     "t": "09:23:03",
+     "stage": "points",
+     "frac": 0.0,
+     "done": 0,
+     "total": 28
+    },
+    {
+     "t": "09:23:17",
+     "stage": "points",
+     "frac": 0.107,
+     "done": 3,
+     "total": 28
+    },
+    {
+     "t": "09:23:31",
+     "stage": "points",
+     "frac": 0.214,
+     "done": 6,
+     "total": 28
+    },
+    {
+     "t": "09:23:44",
+     "stage": "points",
+     "frac": 0.321,
+     "done": 9,
+     "total": 28
+    },
+    {
+     "t": "09:23:57",
+     "stage": "points",
+     "frac": 0.429,
+     "done": 12,
+     "total": 28
+    },
+    {
+     "t": "09:24:10",
+     "stage": "points",
+     "frac": 0.536,
+     "done": 15,
+     "total": 28
+    },
+    {
+     "t": "09:24:25",
+     "stage": "points",
+     "frac": 0.643,
+     "done": 18,
+     "total": 28
+    },
+    {
+     "t": "09:24:38",
+     "stage": "points",
+     "frac": 0.75,
+     "done": 21,
+     "total": 28
+    },
+    {
+     "t": "09:24:52",
+     "stage": "points",
+     "frac": 0.857,
+     "done": 24,
+     "total": 28
+    },
+    {
+     "t": "09:25:05",
+     "stage": "points",
+     "frac": 0.964,
+     "done": 27,
+     "total": 28
+    },
+    {
+     "t": "09:25:09",
+     "stage": "points",
+     "frac": 1.0,
+     "done": 28,
+     "total": 28
+    }
+   ],
+   "counts": {
+    "auto": 29,
+    "auto_adjusted": 0,
+    "user_added": 0,
+    "active": 28,
+    "deleted": 0,
+    "excluded_by_rule": 1,
+    "analyzed": 28,
+    "failed": 0,
+    "stale": 0
+   },
+   "segmenter": "af",
+   "mock": false,
+   "predict_seconds": [
+    4.03,
+    4.13,
+    4.13,
+    4.21,
+    4.03,
+    3.93,
+    3.52,
+    3.72,
+    4.03,
+    3.62,
+    3.93,
+    3.71,
+    3.73,
+    3.73,
+    3.72,
+    4.24,
+    4.35,
+    4.03,
+    4.03,
+    3.83,
+    4.14,
+    3.81,
+    4.04,
+    3.94,
+    3.82,
+    3.62,
+    3.73,
+    4.12
+   ]
+  }
+ },
+ "finished": "2026-12-04 09:25:09",
+ "model_load_seconds": 3.07,
+ "peak_reserved_gib": 4.27,
+ "predicts": [
+  {
+   "id": "알카프리츠1SET.mp4:P001:2.0",
+   "seconds": 4.74,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P002:26.0",
+   "seconds": 3.62,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P003:31.933",
+   "seconds": 3.93,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P004:44.2",
+   "seconds": 3.81,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P005:60.667",
+   "seconds": 3.81,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P006:66.233",
+   "seconds": 3.72,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P008:73.967",
+   "seconds": 3.62,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P009:79.967",
+   "seconds": 3.82,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P010:88.8",
+   "seconds": 3.61,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P011:94.733",
+   "seconds": 4.22,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P012:112.6",
+   "seconds": 3.83,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P013:118.933",
+   "seconds": 4.23,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P015:171.033",
+   "seconds": 4.02,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P016:179.133",
+   "seconds": 4.03,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P017:188.467",
+   "seconds": 4.13,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P018:195.367",
+   "seconds": 3.81,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P019:203.667",
+   "seconds": 4.03,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P020:211.5",
+   "seconds": 4.04,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P021:222.867",
+   "seconds": 3.92,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P022:235.567",
+   "seconds": 3.83,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P023:243.133",
+   "seconds": 4.12,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P024:261.967",
+   "seconds": 4.13,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P026:288.5",
+   "seconds": 4.22,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P027:301.133",
+   "seconds": 3.82,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P028:307.433",
+   "seconds": 3.83,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P029:311.8",
+   "seconds": 4.34,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P030:334.833",
+   "seconds": 4.23,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P031:359.533",
+   "seconds": 3.82,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P032:368.4",
+   "seconds": 3.83,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P033:379.933",
+   "seconds": 3.82,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P034:384.6",
+   "seconds": 4.02,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P035:402.6",
+   "seconds": 3.84,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P036:410.233",
+   "seconds": 4.03,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P037:415.867",
+   "seconds": 4.03,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P038:424.6",
+   "seconds": 4.13,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P039:440.867",
+   "seconds": 3.94,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P040:451.5",
+   "seconds": 4.24,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P041:467.7",
+   "seconds": 3.62,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P042:473.4",
+   "seconds": 4.03,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P043:482.567",
+   "seconds": 3.83,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P044:489.933",
+   "seconds": 3.62,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P045:494.867",
+   "seconds": 3.83,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P046:506.8",
+   "seconds": 4.04,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P047:513.867",
+   "seconds": 4.04,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P048:526.2",
+   "seconds": 4.02,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P049:536.233",
+   "seconds": 3.93,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠1SET.mp4:P050:545.967",
+   "seconds": 3.95,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P001:4.5",
+   "seconds": 4.02,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P002:14.4",
+   "seconds": 3.71,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P003:19.4",
+   "seconds": 4.03,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P004:27.2",
+   "seconds": 4.13,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P005:36.333",
+   "seconds": 3.71,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P006:43.4",
+   "seconds": 3.62,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P007:49.967",
+   "seconds": 4.01,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P008:63.333",
+   "seconds": 4.22,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P009:90.867",
+   "seconds": 3.83,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P010:99.533",
+   "seconds": 3.62,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P011:103.867",
+   "seconds": 3.84,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P012:111.567",
+   "seconds": 4.13,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P013:124.833",
+   "seconds": 4.32,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P014:140.767",
+   "seconds": 3.72,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P015:145.833",
+   "seconds": 4.02,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P016:154.067",
+   "seconds": 4.13,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P017:166.533",
+   "seconds": 4.22,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P018:180.4",
+   "seconds": 4.22,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P019:195.667",
+   "seconds": 4.24,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P020:214.533",
+   "seconds": 4.03,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P021:229.6",
+   "seconds": 4.12,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P022:251.567",
+   "seconds": 3.83,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P023:261.633",
+   "seconds": 3.61,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P024:266.233",
+   "seconds": 3.82,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P025:271.633",
+   "seconds": 4.03,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P026:284.433",
+   "seconds": 3.73,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P027:289.3",
+   "seconds": 3.83,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P028:296.733",
+   "seconds": 4.14,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P030:332.2",
+   "seconds": 4.14,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P032:382.667",
+   "seconds": 4.13,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P033:424.533",
+   "seconds": 4.02,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P034:439.733",
+   "seconds": 3.93,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P035:449.467",
+   "seconds": 4.13,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P036:469.167",
+   "seconds": 3.62,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P037:475.167",
+   "seconds": 4.14,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P038:489.367",
+   "seconds": 3.62,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P039:495.1",
+   "seconds": 4.12,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P040:522.933",
+   "seconds": 3.83,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P041:532.8",
+   "seconds": 4.04,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P042:548.833",
+   "seconds": 3.52,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P043:554.267",
+   "seconds": 3.52,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P044:559.267",
+   "seconds": 3.82,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P045:569.867",
+   "seconds": 3.94,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠2SET.mp4:P046:581.5",
+   "seconds": 3.93,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P001:2.333",
+   "seconds": 4.03,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P002:8.567",
+   "seconds": 4.13,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P003:19.533",
+   "seconds": 4.13,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P004:26.967",
+   "seconds": 4.21,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P005:42.2",
+   "seconds": 4.03,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P006:49.2",
+   "seconds": 3.93,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P007:59.633",
+   "seconds": 3.52,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P008:65.4",
+   "seconds": 3.72,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P009:70.5",
+   "seconds": 4.03,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P010:89.333",
+   "seconds": 3.62,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P011:94.733",
+   "seconds": 3.93,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P012:103.0",
+   "seconds": 3.71,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P013:109.333",
+   "seconds": 3.73,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P014:113.967",
+   "seconds": 3.73,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P015:119.233",
+   "seconds": 3.72,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P016:125.433",
+   "seconds": 4.24,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P017:140.067",
+   "seconds": 4.35,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P018:160.767",
+   "seconds": 4.03,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P019:170.833",
+   "seconds": 4.03,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P020:182.667",
+   "seconds": 3.83,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P021:187.767",
+   "seconds": 4.14,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P022:195.767",
+   "seconds": 3.81,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P023:199.967",
+   "seconds": 4.04,
+   "frames": 16,
+   "video_tokens": 1760
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P024:214.967",
+   "seconds": 3.94,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P025:226.767",
+   "seconds": 3.82,
+   "frames": 12,
+   "video_tokens": 1320
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P026:240.667",
+   "seconds": 3.62,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P027:247.5",
+   "seconds": 3.73,
+   "frames": 8,
+   "video_tokens": 880
+  },
+  {
+   "id": "알카프리츠3SET.mp4:P028:256.767",
+   "seconds": 4.12,
+   "frames": 12,
+   "video_tokens": 1320
+  }
+ ]
+}

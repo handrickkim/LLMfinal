@@ -1,0 +1,46 @@
+download 0 18123 ok 5
+download 500 18123 exists 185
+download 1000 18123 ok 321
+download 1500 18123 ok 480
+download 2000 18123 ok 660
+download 2500 18123 ok 839
+download 3000 18123 ok 984
+download 3500 18123 ok 1145
+download 4000 18123 exists 1321
+download 4500 18123 ok 1490
+download 5000 18123 ok 1648
+download 5500 18123 ok 1799
+download 6000 18123 ok 1957
+download 6500 18123 ok 2112
+download 7000 18123 ok 2267
+download 7500 18123 exists 2398
+download 8000 18123 exists 2544
+download 8500 18123 ok 2677
+download 9000 18123 exists 2843
+download 9500 18123 ok 2998
+download 10000 18123 ok 3160
+download 10500 18123 ok 3319
+download 11000 18123 ok 3468
+download 11500 18123 exists 3635
+download 12000 18123 ok 3793
+download 12500 18123 ok 3947
+download 13000 18123 exists 4113
+download 13500 18123 exists 4282
+download 14000 18123 ok 4447
+download 14500 18123 ok 4586
+download 15000 18123 ok 4728
+download 15500 18123 ok 4898
+download 16000 18123 exists 5049
+download 16500 18123 ok 5188
+download 17000 18123 ok 5332
+download 17500 18123 ok 5471
+download 18000 18123 ok 5611
+DOWNLOAD_DONE 18123 5650
+EXTRACT_DONE 18123 failed 0 9719
+C manifest 10279 8310130df53b76b8
+D manifest 21976 1e1ee0479f676b4d
+POOL_DONE 9721
+FETCH2_DONE 22:22:58
+{"ok": true, "problems": [], "clips_expected": 18123, "download_status": {"ok": 14794, "exists": 3329}, "n_size_mismatch": 0, "frame_failures": 0, "n_clips_without_frames": 0, "frames_per_clip": {"16": 4874, "8": 5863, "12": 7386}, "manifests": {"C": {"rows": 9539, "missing_frames": 0, "clip_id_video_match_consistent": true, "manifest_sha256": "8310130df53b76b8"}, "D": {"rows": 21236, "missing_frames": 0, "clip_id_video_match_consistent": true, "manifest_sha256": "1e1ee0479f676b4d"}}, "overlap": {"B": {"val340": 0, "test380": 0, "valB": 0, "testB": 0, "non_train_matches": 0}, "C": {"val340": 0, "test380": 0, "valB": 0, "testB": 0, "non_train_matches": 0}, "D": {"val340": 0, "test380": 0, "valB": 0, "testB": 0, "non_train_matches": 0}, "valB_x_testB": 0, "valB_x_val340": 0, "testB_x_test380": 0}}
+VERIFY2_OK 22:23:02
+exit 0 2026-12-01 22:23:02

@@ -1,0 +1,191 @@
+{
+ "set": "dstep_1611_vs_Be1_valB",
+ "ref": "B_e1",
+ "files": {
+  "B_e1": "valB/results/eval/tvl_val__B_s42-epoch1.jsonl",
+  "D_1611": "valB/results/eval/tvl_val__D_s42-step1611.jsonl"
+ },
+ "n_clips": 680,
+ "n_matches": 17,
+ "metrics": {
+  "B_e1": {
+   "n": 680,
+   "parse_failure_rate": 0.0,
+   "winner_acc": 0.6647,
+   "winner_macro_f1": 0.5546,
+   "server_win_PRF": [
+    0.6906,
+    0.8857,
+    0.776
+   ],
+   "receiver_win_PRF": [
+    0.5278,
+    0.2436,
+    0.3333
+   ],
+   "pred_server_win_rate": 0.8412,
+   "gold_server_win_rate": 0.6559,
+   "winner_confusion": {
+    "서버 득점→서버 득점": 395,
+    "서버 득점→리시버 득점": 51,
+    "서버 득점→None": 0,
+    "리시버 득점→서버 득점": 177,
+    "리시버 득점→리시버 득점": 57,
+    "리시버 득점→None": 0
+   },
+   "server_acc": 0.9588,
+   "end_phase_acc": 0.9118,
+   "shot_exact": 0.6662,
+   "shot_within1": 0.9559,
+   "last_shot_acc": 0.5515,
+   "last_shot_PRF": {
+    "서브": [
+     0.6964,
+     0.9286,
+     0.7959
+    ],
+    "포핸드": [
+     0.5229,
+     0.9369,
+     0.6712
+    ],
+    "백핸드": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "last_shot_macro_f1": 0.489,
+   "last_shot_gold_dist": {
+    "백핸드": 279,
+    "포핸드": 317,
+    "서브": 84
+   },
+   "last_shot_pred_dist": {
+    "포핸드": 568,
+    "서브": 112
+   },
+   "last_shot_confusion": {
+    "백핸드→서브": 14,
+    "백핸드→포핸드": 265,
+    "서브→서브": 78,
+    "서브→포핸드": 6,
+    "포핸드→서브": 20,
+    "포핸드→포핸드": 297
+   },
+   "raw_output_contains_backhand": 0,
+   "all_5_fields": 0.275,
+   "commentary_v2": {
+    "input_preserved": 680,
+    "all_stated_facts_correct": 0.4471,
+    "severity": {
+     "none": 304,
+     "critical": 243,
+     "major": 16,
+     "minor": 117
+    }
+   }
+  },
+  "D_1611": {
+   "n": 680,
+   "parse_failure_rate": 0.0,
+   "winner_acc": 0.7191,
+   "winner_macro_f1": 0.6706,
+   "server_win_PRF": [
+    0.7576,
+    0.8408,
+    0.797
+   ],
+   "receiver_win_PRF": [
+    0.6162,
+    0.4872,
+    0.5442
+   ],
+   "pred_server_win_rate": 0.7279,
+   "gold_server_win_rate": 0.6559,
+   "winner_confusion": {
+    "서버 득점→서버 득점": 375,
+    "서버 득점→리시버 득점": 71,
+    "서버 득점→None": 0,
+    "리시버 득점→서버 득점": 120,
+    "리시버 득점→리시버 득점": 114,
+    "리시버 득점→None": 0
+   },
+   "server_acc": 0.9941,
+   "end_phase_acc": 0.9515,
+   "shot_exact": 0.7088,
+   "shot_within1": 0.9735,
+   "last_shot_acc": 0.5662,
+   "last_shot_PRF": {
+    "서브": [
+     0.9286,
+     0.7738,
+     0.8442
+    ],
+    "포핸드": [
+     0.542,
+     0.7539,
+     0.6306
+    ],
+    "백핸드": [
+     0.4793,
+     0.2903,
+     0.3616
+    ]
+   },
+   "last_shot_macro_f1": 0.6121,
+   "last_shot_gold_dist": {
+    "백핸드": 279,
+    "포핸드": 317,
+    "서브": 84
+   },
+   "last_shot_pred_dist": {
+    "백핸드": 169,
+    "포핸드": 441,
+    "서브": 70
+   },
+   "last_shot_confusion": {
+    "백핸드→백핸드": 81,
+    "백핸드→서브": 2,
+    "백핸드→포핸드": 196,
+    "서브→백핸드": 13,
+    "서브→서브": 65,
+    "서브→포핸드": 6,
+    "포핸드→백핸드": 75,
+    "포핸드→서브": 3,
+    "포핸드→포핸드": 239
+   },
+   "raw_output_contains_backhand": 169,
+   "all_5_fields": 0.3221,
+   "commentary_v2": {
+    "input_preserved": 680,
+    "all_stated_facts_correct": 0.5206,
+    "severity": {
+     "none": 354,
+     "critical": 193,
+     "minor": 125,
+     "major": 8
+    }
+   },
+   "vs_ref": {
+    "ref": "B_e1",
+    "acc_diff": 0.0544,
+    "macro_f1_diff": 0.116,
+    "mcnemar_this_only:ref_only": [
+     90,
+     53
+    ],
+    "mcnemar_p": 0.0025,
+    "acc_diff_ci95": [
+     0.0206,
+     0.0897
+    ],
+    "macro_f1_diff_ci95": [
+     0.0699,
+     0.1602
+    ],
+    "winner_disagreement_with_ref": 143
+   }
+  }
+ }
+}

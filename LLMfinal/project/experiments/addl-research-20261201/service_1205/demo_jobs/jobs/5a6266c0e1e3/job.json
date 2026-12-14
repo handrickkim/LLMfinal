@@ -1,0 +1,57 @@
+{
+ "id": "5a6266c0e1e3",
+ "type": "match",
+ "step": "done",
+ "original_name": "즈베알카2SET.mp4",
+ "source": "upload",
+ "video_abs": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/service_1205/demo_jobs/match_uploads/e08cd42be5724f51.mp4",
+ "history": [
+  {
+   "step": "created",
+   "at": "09:48:54"
+  },
+  {
+   "step": "queued",
+   "at": "09:48:54"
+  },
+  {
+   "step": "validating",
+   "at": "09:48:54"
+  },
+  {
+   "step": "segmenting",
+   "at": "09:48:54"
+  },
+  {
+   "step": "done",
+   "at": "09:55:59"
+  }
+ ],
+ "video": {
+  "frames": 20373,
+  "fps": 30.0,
+  "duration": 679.1,
+  "width": 1320,
+  "height": 740,
+  "fourcc": "h264",
+  "browser_playable": true
+ },
+ "progress": {
+  "stage": "points",
+  "frac": 1.0,
+  "done": 51,
+  "total": 51
+ },
+ "mock": false,
+ "summary": {
+  "auto": 51,
+  "auto_adjusted": 0,
+  "user_added": 0,
+  "active": 51,
+  "deleted": 0,
+  "excluded_by_rule": 0,
+  "analyzed": 51,
+  "failed": 0,
+  "stale": 0
+ }
+}

@@ -1,0 +1,72 @@
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:15,  9.39it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 112.03it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 188.03it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 239.48it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 270.33it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 287.21it/s]
+Loading weights:  26%|██▌       | 184/713 [00:00<00:01, 309.84it/s]
+Loading weights:  30%|███       | 216/713 [00:00<00:01, 311.76it/s]
+Loading weights:  35%|███▍      | 248/713 [00:00<00:01, 309.45it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 308.67it/s]
+Loading weights:  44%|████▎     | 311/713 [00:01<00:01, 304.68it/s]
+Loading weights:  48%|████▊     | 342/713 [00:01<00:01, 299.17it/s]
+Loading weights:  52%|█████▏    | 372/713 [00:01<00:01, 290.24it/s]
+Loading weights:  63%|██████▎   | 452/713 [00:01<00:00, 436.28it/s]
+Loading weights:  96%|█████████▋| 688/713 [00:01<00:00, 991.62it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 449.26it/s]
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+[12-04 03:05:57] M1_s42 epoch 1 step 50 loss 0.1153 elapsed 350s peak 10.81GiB
+[12-04 03:11:47] M1_s42 epoch 1 step 100 loss 0.1445 elapsed 701s peak 10.81GiB
+[12-04 03:17:40] M1_s42 epoch 1 step 150 loss 0.1094 elapsed 1053s peak 10.81GiB
+[12-04 03:23:33] M1_s42 epoch 1 step 200 loss 0.0881 elapsed 1406s peak 10.81GiB
+[12-04 03:29:20] M1_s42 epoch 1 step 250 loss 0.0643 elapsed 1753s peak 10.81GiB
+[12-04 03:35:07] M1_s42 epoch 1 step 300 loss 0.1227 elapsed 2100s peak 10.81GiB
+[12-04 03:41:08] M1_s42 epoch 1 step 350 loss 0.1262 elapsed 2461s peak 10.81GiB
+[12-04 03:47:06] M1_s42 epoch 1 step 400 loss 0.0899 elapsed 2819s peak 10.81GiB
+[12-04 03:52:51] M1_s42 epoch 1 step 450 loss 0.0818 elapsed 3164s peak 10.81GiB
+[12-04 03:58:35] M1_s42 epoch 1 step 500 loss 0.0806 elapsed 3509s peak 10.81GiB
+[12-04 04:04:28] M1_s42 epoch 1 step 550 loss 0.0758 elapsed 3861s peak 10.81GiB
+[12-04 04:10:24] M1_s42 epoch 1 step 600 loss 0.0591 elapsed 4218s peak 10.81GiB
+[12-04 04:16:18] M1_s42 epoch 1 step 650 loss 0.0604 elapsed 4572s peak 10.81GiB
+[12-04 04:22:12] M1_s42 epoch 1 step 700 loss 0.0925 elapsed 4925s peak 10.81GiB
+[12-04 04:28:06] M1_s42 epoch 1 step 750 loss 0.0515 elapsed 5279s peak 10.81GiB
+[12-04 04:33:59] M1_s42 epoch 1 step 800 loss 0.0550 elapsed 5632s peak 10.81GiB
+[12-04 04:39:52] M1_s42 epoch 1 step 850 loss 0.0704 elapsed 5985s peak 10.81GiB
+[12-04 04:45:47] M1_s42 epoch 1 step 900 loss 0.0619 elapsed 6340s peak 10.81GiB
+[12-04 04:51:45] M1_s42 epoch 1 step 950 loss 0.0620 elapsed 6698s peak 10.81GiB
+[12-04 04:57:36] M1_s42 epoch 1 step 1000 loss 0.0355 elapsed 7049s peak 10.81GiB
+[12-04 05:03:27] M1_s42 epoch 1 step 1050 loss 0.0505 elapsed 7400s peak 10.81GiB
+[12-04 05:09:28] M1_s42 epoch 1 step 1100 loss 0.0867 elapsed 7762s peak 10.81GiB
+[12-04 05:15:23] M1_s42 epoch 1 step 1150 loss 0.0660 elapsed 8116s peak 10.81GiB
+[12-04 05:21:08] M1_s42 epoch 1 step 1200 loss 0.0492 elapsed 8461s peak 10.81GiB
+[12-04 05:27:06] M1_s42 epoch 1 step 1250 loss 0.0875 elapsed 8820s peak 10.81GiB
+[12-04 05:32:51] M1_s42 epoch 1 step 1300 loss 0.0848 elapsed 9164s peak 10.81GiB
+[12-04 05:38:29] M1_s42 epoch 1 step 1350 loss 0.0821 elapsed 9502s peak 10.81GiB
+[12-04 05:44:18] M1_s42 epoch 1 step 1400 loss 0.0604 elapsed 9851s peak 10.81GiB
+[12-04 05:50:14] M1_s42 epoch 1 step 1450 loss 0.0967 elapsed 10208s peak 10.81GiB
+[12-04 05:56:14] M1_s42 epoch 1 step 1500 loss 0.0791 elapsed 10568s peak 10.81GiB
+[12-04 06:02:07] M1_s42 epoch 1 step 1550 loss 0.0645 elapsed 10921s peak 10.81GiB
+$TENNIS_WORKSPACE/tennis-vlm-env/lib/python3.11/site-packages/peft/utils/save_and_load.py:307: UserWarning: Could not find a config file in Qwen/Qwen3-VL-4B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[12-04 06:02:54] M1_s42 epoch 1 done loss 0.0921 saved $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/M1/runs/M1_s42/adapters/epoch1
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.34it/s]
+Loading weights:   4%|▍         | 31/713 [00:00<00:03, 175.31it/s]
+Loading weights:   8%|▊         | 60/713 [00:00<00:02, 224.05it/s]
+Loading weights:  13%|█▎        | 93/713 [00:00<00:02, 261.98it/s]
+Loading weights:  18%|█▊        | 126/713 [00:00<00:02, 282.88it/s]
+Loading weights:  22%|██▏       | 159/713 [00:00<00:01, 296.16it/s]
+Loading weights:  27%|██▋       | 192/713 [00:00<00:01, 305.96it/s]
+Loading weights:  32%|███▏      | 225/713 [00:00<00:01, 309.68it/s]
+Loading weights:  36%|███▌      | 258/713 [00:00<00:01, 312.80it/s]
+Loading weights:  41%|████      | 290/713 [00:01<00:01, 307.85it/s]
+Loading weights:  45%|████▌     | 322/713 [00:01<00:01, 303.42it/s]
+Loading weights:  50%|████▉     | 353/713 [00:01<00:01, 298.08it/s]
+Loading weights:  54%|█████▎    | 383/713 [00:01<00:01, 291.23it/s]
+Loading weights:  75%|███████▌  | 538/713 [00:01<00:00, 651.32it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 457.93it/s]
+[12-04 06:02:57] M1_s42 done 1557 steps 10967.4s reload 504/504
+M1_TRAIN_OK

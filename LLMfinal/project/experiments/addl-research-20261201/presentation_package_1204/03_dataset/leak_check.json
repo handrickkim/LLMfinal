@@ -1,0 +1,250 @@
+{
+ "sizes": {
+  "train_A(r1)": {
+   "clips": 3113,
+   "unique": 3113,
+   "matches": 165
+  },
+  "train_B": {
+   "clips": 6442,
+   "unique": 6442,
+   "matches": 165
+  },
+  "train_C": {
+   "clips": 9539,
+   "unique": 9539,
+   "matches": 165
+  },
+  "train_D": {
+   "clips": 21236,
+   "unique": 21236,
+   "matches": 165
+  },
+  "val340": {
+   "clips": 340,
+   "unique": 340,
+   "matches": 17
+  },
+  "valB": {
+   "clips": 680,
+   "unique": 680,
+   "matches": 17
+  },
+  "test400": {
+   "clips": 400,
+   "unique": 400,
+   "matches": 20
+  },
+  "test380": {
+   "clips": 380,
+   "unique": 380,
+   "matches": 19
+  },
+  "testB": {
+   "clips": 380,
+   "unique": 380,
+   "matches": 19
+  }
+ },
+ "train_nesting": {
+  "train_A(r1)⊂train_B": true,
+  "train_B⊂train_C": true,
+  "train_C⊂train_D": true
+ },
+ "pairs": {
+  "train_A(r1)|val340": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_A(r1)|valB": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_A(r1)|test400": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_A(r1)|test380": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_A(r1)|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_B|val340": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_B|valB": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_B|test400": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_B|test380": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_B|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_C|val340": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_C|valB": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_C|test400": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_C|test380": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_C|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_D|val340": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_D|valB": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_D|test400": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_D|test380": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "train_D|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "val340|valB": {
+   "clip_overlap": 0,
+   "match_overlap": 17
+  },
+  "val340|test400": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "val340|test380": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "val340|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "valB|test400": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "valB|test380": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "valB|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 0
+  },
+  "test400|test380": {
+   "clip_overlap": 380,
+   "match_overlap": 19
+  },
+  "test400|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 19
+  },
+  "test380|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 19
+  }
+ },
+ "interval_overlap_cross_set": {},
+ "same_players_year_diff_match_id": [
+  [
+   "20250608-M-Roland_Garros-F-Jannik_Sinner-Carlos_Alcaraz",
+   "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner",
+   "20250907-M-US_Open-F-Jannik_Sinner-Carlos_Alcaraz"
+  ],
+  [
+   "20210216-M-Australian_Open-QF-Novak_Djokovic-Alexander_Zverev",
+   "20210910-M-US_Open-SF-Novak_Djokovic-Alexander_Zverev"
+  ],
+  [
+   "20250124-M-Australian_Open-SF-Novak_Djokovic-Alexander_Zverev",
+   "20250604-M-Roland_Garros-QF-Novak_Djokovic-Alexander_Zverev"
+  ],
+  [
+   "20200131-M-Australian_Open-SF-Dominic_Thiem-Alexander_Zverev",
+   "20200913-M-US_Open-F-Dominic_Thiem-Alexander_Zverev"
+  ],
+  [
+   "20240124-M-Australian_Open-QF-Alexander_Zverev-Carlos_Alcaraz",
+   "20240609-M-Roland_Garros-F-Alexander_Zverev-Carlos_Alcaraz"
+  ],
+  [
+   "20250121-M-Australian_Open-QF-Novak_Djokovic-Carlos_Alcaraz",
+   "20250905-M-US_Open-SF-Novak_Djokovic-Carlos_Alcaraz"
+  ],
+  [
+   "20210221-M-Australian_Open-F-Novak_Djokovic-Daniil_Medvedev",
+   "20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev"
+  ],
+  [
+   "20230609-M-Roland_Garros-SF-Novak_Djokovic-Carlos_Alcaraz",
+   "20230716-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz"
+  ],
+  [
+   "20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep",
+   "20190713-W-Wimbledon-F-Serena_Williams-Simona_Halep"
+  ]
+ ],
+ "train_vs_eval_same_players_year": [
+  "20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep",
+  "20200131-M-Australian_Open-SF-Dominic_Thiem-Alexander_Zverev",
+  "20230716-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz",
+  "20250907-M-US_Open-F-Jannik_Sinner-Carlos_Alcaraz"
+ ],
+ "within_set_duplicates": {
+  "train_A(r1)": 0,
+  "train_B": 0,
+  "train_C": 0,
+  "train_D": 0,
+  "val340": 0,
+  "valB": 0,
+  "test400": 0,
+  "test380": 0,
+  "testB": 0
+ },
+ "frame_content_dup_cross_set": {
+  "frames_hashed": 279828,
+  "pairs": {}
+ },
+ "testB_ready": {
+  "ids": 380,
+  "video_present": 380,
+  "frames_in_pool_manifest": 380,
+  "labels_file_opened": false
+ },
+ "verdict": {
+  "train_eval_overlap": {},
+  "eval_eval_clip_overlap(test380⊂test400 제외)": {},
+  "interval_overlap_involving_train": {},
+  "frame_dup_involving_train": {},
+  "ok": true
+ }
+}

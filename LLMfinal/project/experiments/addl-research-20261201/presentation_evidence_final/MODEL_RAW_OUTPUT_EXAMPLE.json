@@ -1,0 +1,54 @@
+{
+  "_what": "2026-12-09 8783 실제 서비스 신규 추론 1회의 모델 원문 출력(가공 없음). 서버 경로는 이 파일에서 제외.",
+  "job_id": "65d672915e40",
+  "backend": "qwen",
+  "mock": false,
+  "adapter": "B/runs/B_s42/adapters/epoch2 (B_s42_e2)",
+  "created_at": "2026-12-09 10:57:13",
+  "raw_output": "{\"server\":\"위쪽\",\"shot_count\":3,\"last_shot\":\"백핸드\",\"end_phase\":\"랠리 종료\",\"point_winner\":\"아래쪽\"}",
+  "parsed": true,
+  "inference_seconds": 4.54,
+  "frames": 12,
+  "video": {
+    "filename": "20250605-W-Roland_Garros-SF-Iga_Swiatek-Aryna_Sabalenka_131687_131834.mp4",
+    "sha256": "6aa7dcaf4d8896791a7f0dcbe1b022ac7bcaff4aba8e3d1be7e9c0a65951ee6e",
+    "frames": 148,
+    "fps": 25.0,
+    "duration": 5.92,
+    "width": 1280,
+    "height": 720,
+    "fourcc": "h264",
+    "browser_playable": true
+  },
+  "history": [
+    {
+      "step": "uploaded",
+      "at": "10:56:59"
+    },
+    {
+      "step": "validating",
+      "at": "10:56:59"
+    },
+    {
+      "step": "extracting",
+      "at": "10:56:59"
+    },
+    {
+      "step": "inferring",
+      "at": "10:57:01"
+    },
+    {
+      "step": "commentary",
+      "at": "10:57:13"
+    },
+    {
+      "step": "done",
+      "at": "10:57:13"
+    }
+  ],
+  "frame_rule": {
+    "T": 5.92,
+    "N": 12,
+    "layout": "head 3 in 1.48s / mid 6 / tail 3 in 1.48s"
+  }
+}

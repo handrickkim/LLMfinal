@@ -1,0 +1,83 @@
+{
+ "job": "ffd71f540b45",
+ "library_item": {
+  "id": "85de39f65ff267b2",
+  "name": "full-match-videos/zverev-alcaraz/즈베알카1SET.mp4",
+  "size_mb": 241.4,
+  "duration": 489.4,
+  "fps": 30.0,
+  "width": 1312,
+  "height": 738,
+  "fourcc": "h264"
+ },
+ "step": "done",
+ "error": null,
+ "wall_seconds": 300.2,
+ "history": [
+  {
+   "step": "created",
+   "at": "08:57:20"
+  },
+  {
+   "step": "queued",
+   "at": "08:57:20"
+  },
+  {
+   "step": "validating",
+   "at": "08:57:20"
+  },
+  {
+   "step": "segmenting",
+   "at": "08:57:20"
+  },
+  {
+   "step": "done",
+   "at": "09:02:19"
+  }
+ ],
+ "summary": {
+  "auto": 33,
+  "auto_adjusted": 0,
+  "user_added": 0,
+  "active": 33,
+  "deleted": 0,
+  "excluded_by_rule": 0,
+  "analyzed": 33,
+  "failed": 0,
+  "stale": 0
+ },
+ "mock": false,
+ "progress_samples": 61,
+ "progress_stages_seen": [
+  "points",
+  "probe",
+  "segment"
+ ],
+ "video_range": {
+  "status": 206,
+  "content_range": "bytes 0-1023/253162167",
+  "content_type": "video/mp4",
+  "bytes": 1024
+ },
+ "timeline": {
+  "points": 33,
+  "counts": {
+   "auto": 33,
+   "auto_adjusted": 0,
+   "user_added": 0,
+   "active": 33,
+   "deleted": 0,
+   "excluded_by_rule": 0,
+   "analyzed": 33,
+   "failed": 0,
+   "stale": 0
+  },
+  "mock": false,
+  "segmenter": "za",
+  "auto_choice": "za"
+ },
+ "index_html": {
+  "status": 200,
+  "bytes": 5676
+ }
+}

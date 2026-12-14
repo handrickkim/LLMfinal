@@ -1,0 +1,40 @@
+{
+ "id": "8c0f372e4b65",
+ "type": "match",
+ "step": "error",
+ "original_name": "즈베알카1SET.mp4",
+ "source": "upload",
+ "video_abs": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/service_1205/demo_jobs/match_uploads/132e968566bb4222.mp4",
+ "history": [
+  {
+   "step": "created",
+   "at": "09:42:07"
+  },
+  {
+   "step": "queued",
+   "at": "09:42:07"
+  },
+  {
+   "step": "validating",
+   "at": "09:42:07"
+  },
+  {
+   "step": "segmenting",
+   "at": "09:42:07"
+  },
+  {
+   "step": "error",
+   "at": "09:42:07"
+  }
+ ],
+ "video": {
+  "frames": 14682,
+  "fps": 30.0,
+  "duration": 489.4,
+  "width": 1312,
+  "height": 738,
+  "fourcc": "h264",
+  "browser_playable": true
+ },
+ "error": "처리 중 오류: ImportError"
+}

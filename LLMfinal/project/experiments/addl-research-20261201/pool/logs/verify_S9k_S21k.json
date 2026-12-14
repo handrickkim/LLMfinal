@@ -1,0 +1,73 @@
+{
+ "freeze_hashes_ok": {
+  "C/data/train.jsonl": true,
+  "D/data/train.jsonl": true,
+  "B/data/train.jsonl": true,
+  "pool/plan/download_S21k.txt": true,
+  "pool/plan/download_S6k.txt": true,
+  "pool/plan/download_S9k.txt": true,
+  "pool/plan/download_testB.txt": true,
+  "pool/plan/download_valB.txt": true
+ },
+ "r1_train_sha_ok": true,
+ "download_status": {
+  "ok": 14794,
+  "exists": 3329
+ },
+ "clips_expected": 18123,
+ "download_fail": [],
+ "n_download_fail": 0,
+ "size_mismatch": [],
+ "n_size_mismatch": 0,
+ "n_sha_missing": 0,
+ "frame_failures": 0,
+ "clips_without_frames": [],
+ "n_clips_without_frames": 0,
+ "frames_per_clip": {
+  "16": 4874,
+  "8": 5863,
+  "12": 7386
+ },
+ "manifests": {
+  "C": {
+   "rows": 9539,
+   "missing_frames": 0,
+   "clip_id_video_match_consistent": true,
+   "manifest_sha256": "8310130df53b76b8"
+  },
+  "D": {
+   "rows": 21236,
+   "missing_frames": 0,
+   "clip_id_video_match_consistent": true,
+   "manifest_sha256": "1e1ee0479f676b4d"
+  }
+ },
+ "overlap": {
+  "B": {
+   "val340": 0,
+   "test380": 0,
+   "valB": 0,
+   "testB": 0,
+   "non_train_matches": 0
+  },
+  "C": {
+   "val340": 0,
+   "test380": 0,
+   "valB": 0,
+   "testB": 0,
+   "non_train_matches": 0
+  },
+  "D": {
+   "val340": 0,
+   "test380": 0,
+   "valB": 0,
+   "testB": 0,
+   "non_train_matches": 0
+  },
+  "valB_x_testB": 0,
+  "valB_x_val340": 0,
+  "testB_x_test380": 0
+ },
+ "ok": true,
+ "problems": []
+}

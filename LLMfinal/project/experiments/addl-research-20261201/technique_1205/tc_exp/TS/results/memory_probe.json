@@ -1,0 +1,73 @@
+{
+  "runs": [
+    {
+      "round": 1,
+      "clip": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_111894_112060",
+      "video_tokens": 880,
+      "prompt_tokens": 990,
+      "supervised_tokens": 9,
+      "peak_reserved_gib": 7.52,
+      "peak_allocated_gib": 6.88
+    },
+    {
+      "round": 1,
+      "clip": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_124064_124206",
+      "video_tokens": 880,
+      "prompt_tokens": 990,
+      "supervised_tokens": 9,
+      "peak_reserved_gib": 7.57,
+      "peak_allocated_gib": 7.02
+    },
+    {
+      "round": 1,
+      "clip": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_143909_144794",
+      "video_tokens": 880,
+      "prompt_tokens": 994,
+      "supervised_tokens": 11,
+      "peak_reserved_gib": 7.57,
+      "peak_allocated_gib": 7.03
+    },
+    {
+      "round": 1,
+      "phase": "optimizer.step",
+      "peak_reserved_gib": 7.88,
+      "peak_allocated_gib": 7.03
+    },
+    {
+      "round": 2,
+      "clip": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_111894_112060",
+      "video_tokens": 880,
+      "prompt_tokens": 990,
+      "supervised_tokens": 9,
+      "peak_reserved_gib": 7.88,
+      "peak_allocated_gib": 7.14
+    },
+    {
+      "round": 2,
+      "clip": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_124064_124206",
+      "video_tokens": 880,
+      "prompt_tokens": 990,
+      "supervised_tokens": 9,
+      "peak_reserved_gib": 7.88,
+      "peak_allocated_gib": 7.26
+    },
+    {
+      "round": 2,
+      "clip": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_143909_144794",
+      "video_tokens": 880,
+      "prompt_tokens": 994,
+      "supervised_tokens": 11,
+      "peak_reserved_gib": 7.88,
+      "peak_allocated_gib": 7.27
+    },
+    {
+      "round": 2,
+      "phase": "optimizer.step",
+      "peak_reserved_gib": 7.88,
+      "peak_allocated_gib": 7.27
+    }
+  ],
+  "max_peak_reserved_gib": 7.88,
+  "max_peak_allocated_gib": 7.27,
+  "ok": true
+}

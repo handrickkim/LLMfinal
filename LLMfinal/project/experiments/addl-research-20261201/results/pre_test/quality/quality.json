@@ -1,0 +1,1082 @@
+{
+ "frames_D_train": {
+  "n": 21236,
+  "by_N": {
+   "8": {
+    "clips": 6841,
+    "T_range_s": [
+     2.96,
+     5.0
+    ],
+    "mean_gap_s": 0.534,
+    "max_gap_median_s": 0.56,
+    "max_gap_max_s": 0.73
+   },
+   "12": {
+    "clips": 8681,
+    "T_range_s": [
+     5.0,
+     10.0
+    ],
+    "mean_gap_s": 0.65,
+    "max_gap_median_s": 1.068,
+    "max_gap_max_s": 1.56
+   },
+   "16": {
+    "clips": 5714,
+    "T_range_s": [
+     10.01,
+     72.87
+    ],
+    "mean_gap_s": 1.018,
+    "max_gap_median_s": 1.6,
+    "max_gap_max_s": 8.18
+   }
+  },
+  "by_duration": {
+   "<6s": {
+    "clips": 9015,
+    "mean_gap_s": 0.524,
+    "max_gap_median_s": 0.567,
+    "hit_nearest_median_s": 0.12,
+    "hit_visible_pct": 80.2,
+    "clips_with_empty_interval_pct": 4.4
+   },
+   "6–10s": {
+    "clips": 6488,
+    "mean_gap_s": 0.702,
+    "max_gap_median_s": 1.168,
+    "hit_nearest_median_s": 0.2,
+    "hit_visible_pct": 48.7,
+    "clips_with_empty_interval_pct": 13.4
+   },
+   "10–15s": {
+    "clips": 3484,
+    "mean_gap_s": 0.805,
+    "max_gap_median_s": 1.4,
+    "hit_nearest_median_s": 0.171,
+    "hit_visible_pct": 54.6,
+    "clips_with_empty_interval_pct": 43.5
+   },
+   "≥15s": {
+    "clips": 2249,
+    "mean_gap_s": 1.346,
+    "max_gap_median_s": 2.135,
+    "hit_nearest_median_s": 0.368,
+    "hit_visible_pct": 28.4,
+    "clips_with_empty_interval_pct": 91.7
+   }
+  },
+  "hit_nearest_frame_s": {
+   "median": 0.2,
+   "p90": 0.566,
+   "visible_pct(±0.2s)": 50.6
+  },
+  "last_hit": {
+   "nearest_median_s": 0.16,
+   "within_0.2s_pct": 66.4,
+   "frame_before(−0.5s..0)_pct": 64.8,
+   "frame_after(0..+0.5s)_pct": 73.3,
+   "both_sides_pct": 46.3
+  },
+  "end_scene": {
+   "last_frame_is_clip_end": "항상(규칙상 마지막 프레임 = 클립 끝 e−1)",
+   "tail_after_last_hit_median_s": 2.0,
+   "tail_after_last_hit_lt1s_pct": 4.5,
+   "frames_after_last_hit_median": 4.0,
+   "no_frame_after_last_hit_pct": 0.0,
+   "hits_outside_clip": 62
+  },
+  "long_rally(9+)": {
+   "clips": 2584,
+   "hit_visible_pct": 32.8,
+   "clips_with_empty_interval_pct": 89.4,
+   "empty_intervals_mean": 2.97,
+   "frames_per_hit_mean": 1.38
+  },
+  "short(1–4)": {
+   "clips": 13183,
+   "hit_visible_pct": 72.5,
+   "clips_with_empty_interval_pct": 8.1
+  }
+ },
+ "frames_val-B": {
+  "n": 680,
+  "by_N": {
+   "8": {
+    "clips": 218,
+    "T_range_s": [
+     2.97,
+     5.0
+    ],
+    "mean_gap_s": 0.541,
+    "max_gap_median_s": 0.56,
+    "max_gap_max_s": 0.73
+   },
+   "12": {
+    "clips": 256,
+    "T_range_s": [
+     5.0,
+     9.98
+    ],
+    "mean_gap_s": 0.657,
+    "max_gap_median_s": 1.085,
+    "max_gap_max_s": 1.56
+   },
+   "16": {
+    "clips": 206,
+    "T_range_s": [
+     10.08,
+     38.56
+    ],
+    "mean_gap_s": 1.029,
+    "max_gap_median_s": 1.654,
+    "max_gap_max_s": 4.36
+   }
+  },
+  "by_duration": {
+   "<6s": {
+    "clips": 270,
+    "mean_gap_s": 0.532,
+    "max_gap_median_s": 0.564,
+    "hit_nearest_median_s": 0.128,
+    "hit_visible_pct": 76.3,
+    "clips_with_empty_interval_pct": 4.8
+   },
+   "6–10s": {
+    "clips": 204,
+    "mean_gap_s": 0.7,
+    "max_gap_median_s": 1.168,
+    "hit_nearest_median_s": 0.2,
+    "hit_visible_pct": 51.0,
+    "clips_with_empty_interval_pct": 11.8
+   },
+   "10–15s": {
+    "clips": 119,
+    "mean_gap_s": 0.826,
+    "max_gap_median_s": 1.435,
+    "hit_nearest_median_s": 0.2,
+    "hit_visible_pct": 52.9,
+    "clips_with_empty_interval_pct": 50.4
+   },
+   "≥15s": {
+    "clips": 87,
+    "mean_gap_s": 1.307,
+    "max_gap_median_s": 2.08,
+    "hit_nearest_median_s": 0.4,
+    "hit_visible_pct": 27.3,
+    "clips_with_empty_interval_pct": 89.7
+   }
+  },
+  "hit_nearest_frame_s": {
+   "median": 0.2,
+   "p90": 0.569,
+   "visible_pct(±0.2s)": 48.4
+  },
+  "last_hit": {
+   "nearest_median_s": 0.16,
+   "within_0.2s_pct": 64.6,
+   "frame_before(−0.5s..0)_pct": 63.1,
+   "frame_after(0..+0.5s)_pct": 71.3,
+   "both_sides_pct": 43.1
+  },
+  "end_scene": {
+   "last_frame_is_clip_end": "항상(규칙상 마지막 프레임 = 클립 끝 e−1)",
+   "tail_after_last_hit_median_s": 2.0,
+   "tail_after_last_hit_lt1s_pct": 4.3,
+   "frames_after_last_hit_median": 4.0,
+   "no_frame_after_last_hit_pct": 0.0,
+   "hits_outside_clip": 4
+  },
+  "long_rally(9+)": {
+   "clips": 107,
+   "hit_visible_pct": 34.0,
+   "clips_with_empty_interval_pct": 87.9,
+   "empty_intervals_mean": 2.62,
+   "frames_per_hit_mean": 1.43
+  },
+  "short(1–4)": {
+   "clips": 405,
+   "hit_visible_pct": 69.5,
+   "clips_with_empty_interval_pct": 7.7
+  }
+ },
+ "conversion_loss_D": {
+  "technique_to_wing": {
+   "ground→포핸드": 8707,
+   "ground→백핸드": 6061,
+   "slice→백핸드": 1172,
+   "slice→포핸드": 748,
+   "volley→포핸드": 731,
+   "volley→백핸드": 381,
+   "smash→포핸드": 259,
+   "lob→백핸드": 175,
+   "drop→백핸드": 173,
+   "drop→포핸드": 137,
+   "lob→포핸드": 111,
+   "smash→백핸드": 2
+  },
+  "serve_end_composition": {
+   "return/forced-error": 3593,
+   "first serve/winner": 1969,
+   "second serve/unforced-error": 534,
+   "return/unforced-error": 452,
+   "second serve/winner": 76,
+   "stroke/unforced-error": 6,
+   "stroke/forced-error": 1
+  },
+  "outcome_by_last_shot_label": {
+   "포핸드/winner": 3786,
+   "포핸드/unforced-error": 3678,
+   "포핸드/forced-error": 3229,
+   "백핸드/unforced-error": 3041,
+   "백핸드/forced-error": 2749,
+   "백핸드/winner": 2174,
+   "서브/winner": 2045,
+   "서브/unforced-error": 534
+  },
+  "last_hitter_is_winner_pct": 37.7,
+  "rally_len_raw_ge12": {
+   "12": 283,
+   "13": 245,
+   "14": 157,
+   "15": 129,
+   "16": 102,
+   "17": 60,
+   "18": 58,
+   "19": 44,
+   "20": 25,
+   "22": 22,
+   "23": 20,
+   "21": 20,
+   "25": 10,
+   "24": 8,
+   "26": 8,
+   "30": 8,
+   "27": 6,
+   "28": 5,
+   "29": 3
+  },
+  "rally_len_raw_gt12_clips": 930,
+  "rally_len_raw_max": 53,
+  "label_shot_count_vs_raw_mismatch": 0
+ },
+ "valB_error_by": {
+  "mean_gap": {
+   "<0.5s": {
+    "n": 92,
+    "A_e2_win_err%": 20.7,
+    "A_e2_last_err%": 39.1,
+    "A_e2_shot_err%": 27.2,
+    "A_e2_all5_err%": 55.4,
+    "B_e2_win_err%": 21.7,
+    "B_e2_last_err%": 23.9,
+    "B_e2_shot_err%": 12.0,
+    "B_e2_all5_err%": 43.5,
+    "D_e1_win_err%": 21.7,
+    "D_e1_last_err%": 29.3,
+    "D_e1_shot_err%": 15.2,
+    "D_e1_all5_err%": 45.7
+   },
+   "0.5–0.8s": {
+    "n": 384,
+    "A_e2_win_err%": 28.1,
+    "A_e2_last_err%": 51.0,
+    "A_e2_shot_err%": 33.3,
+    "A_e2_all5_err%": 73.7,
+    "B_e2_win_err%": 23.4,
+    "B_e2_last_err%": 47.7,
+    "B_e2_shot_err%": 27.9,
+    "B_e2_all5_err%": 67.2,
+    "D_e1_win_err%": 29.9,
+    "D_e1_last_err%": 34.9,
+    "D_e1_shot_err%": 27.1,
+    "D_e1_all5_err%": 63.0
+   },
+   "0.8–1.2s": {
+    "n": 158,
+    "A_e2_win_err%": 33.5,
+    "A_e2_last_err%": 42.4,
+    "A_e2_shot_err%": 60.1,
+    "A_e2_all5_err%": 86.1,
+    "B_e2_win_err%": 36.1,
+    "B_e2_last_err%": 49.4,
+    "B_e2_shot_err%": 46.8,
+    "B_e2_all5_err%": 81.6,
+    "D_e1_win_err%": 33.5,
+    "D_e1_last_err%": 29.7,
+    "D_e1_shot_err%": 45.6,
+    "D_e1_all5_err%": 72.2
+   },
+   "≥1.2s": {
+    "n": 46,
+    "A_e2_win_err%": 47.8,
+    "A_e2_last_err%": 43.5,
+    "A_e2_shot_err%": 26.1,
+    "A_e2_all5_err%": 76.1,
+    "B_e2_win_err%": 28.3,
+    "B_e2_last_err%": 58.7,
+    "B_e2_shot_err%": 26.1,
+    "B_e2_all5_err%": 80.4,
+    "D_e1_win_err%": 43.5,
+    "D_e1_last_err%": 26.1,
+    "D_e1_shot_err%": 26.1,
+    "D_e1_all5_err%": 65.2
+   }
+  },
+  "duration": {
+   "<6s": {
+    "n": 270,
+    "A_e2_win_err%": 20.7,
+    "A_e2_last_err%": 47.8,
+    "A_e2_shot_err%": 25.2,
+    "A_e2_all5_err%": 63.3,
+    "B_e2_win_err%": 20.4,
+    "B_e2_last_err%": 39.3,
+    "B_e2_shot_err%": 17.4,
+    "B_e2_all5_err%": 54.1,
+    "D_e1_win_err%": 23.3,
+    "D_e1_last_err%": 34.1,
+    "D_e1_shot_err%": 20.7,
+    "D_e1_all5_err%": 53.3
+   },
+   "6–10s": {
+    "n": 204,
+    "A_e2_win_err%": 31.9,
+    "A_e2_last_err%": 52.5,
+    "A_e2_shot_err%": 40.2,
+    "A_e2_all5_err%": 80.4,
+    "B_e2_win_err%": 27.9,
+    "B_e2_last_err%": 43.1,
+    "B_e2_shot_err%": 36.8,
+    "B_e2_all5_err%": 71.6,
+    "D_e1_win_err%": 31.9,
+    "D_e1_last_err%": 35.3,
+    "D_e1_shot_err%": 30.4,
+    "D_e1_all5_err%": 68.1
+   },
+   "10–15s": {
+    "n": 119,
+    "A_e2_win_err%": 37.0,
+    "A_e2_last_err%": 37.0,
+    "A_e2_shot_err%": 58.0,
+    "A_e2_all5_err%": 82.4,
+    "B_e2_win_err%": 33.6,
+    "B_e2_last_err%": 58.0,
+    "B_e2_shot_err%": 43.7,
+    "B_e2_all5_err%": 84.9,
+    "D_e1_win_err%": 38.7,
+    "D_e1_last_err%": 27.7,
+    "D_e1_shot_err%": 42.9,
+    "D_e1_all5_err%": 73.1
+   },
+   "≥15s": {
+    "n": 87,
+    "A_e2_win_err%": 42.5,
+    "A_e2_last_err%": 44.8,
+    "A_e2_shot_err%": 47.1,
+    "A_e2_all5_err%": 82.8,
+    "B_e2_win_err%": 32.2,
+    "B_e2_last_err%": 54.0,
+    "B_e2_shot_err%": 34.5,
+    "B_e2_all5_err%": 81.6,
+    "D_e1_win_err%": 39.1,
+    "D_e1_last_err%": 26.4,
+    "D_e1_shot_err%": 37.9,
+    "D_e1_all5_err%": 66.7
+   }
+  },
+  "shot_count": {
+   "1–2": {
+    "n": 233,
+    "A_e2_win_err%": 18.0,
+    "A_e2_last_err%": 50.6,
+    "A_e2_shot_err%": 30.9,
+    "A_e2_all5_err%": 64.4,
+    "B_e2_win_err%": 17.6,
+    "B_e2_last_err%": 39.9,
+    "B_e2_shot_err%": 17.2,
+    "B_e2_all5_err%": 51.1,
+    "D_e1_win_err%": 21.9,
+    "D_e1_last_err%": 35.6,
+    "D_e1_shot_err%": 24.0,
+    "D_e1_all5_err%": 52.4
+   },
+   "3–4": {
+    "n": 172,
+    "A_e2_win_err%": 33.1,
+    "A_e2_last_err%": 50.0,
+    "A_e2_shot_err%": 40.1,
+    "A_e2_all5_err%": 80.2,
+    "B_e2_win_err%": 30.2,
+    "B_e2_last_err%": 43.0,
+    "B_e2_shot_err%": 34.3,
+    "B_e2_all5_err%": 72.1,
+    "D_e1_win_err%": 34.3,
+    "D_e1_last_err%": 33.1,
+    "D_e1_shot_err%": 31.4,
+    "D_e1_all5_err%": 68.6
+   },
+   "5–8": {
+    "n": 168,
+    "A_e2_win_err%": 33.3,
+    "A_e2_last_err%": 41.7,
+    "A_e2_shot_err%": 42.9,
+    "A_e2_all5_err%": 77.4,
+    "B_e2_win_err%": 31.0,
+    "B_e2_last_err%": 48.2,
+    "B_e2_shot_err%": 44.0,
+    "B_e2_all5_err%": 79.8,
+    "D_e1_win_err%": 32.1,
+    "D_e1_last_err%": 35.1,
+    "D_e1_shot_err%": 33.9,
+    "D_e1_all5_err%": 72.0
+   },
+   "9+": {
+    "n": 107,
+    "A_e2_win_err%": 43.9,
+    "A_e2_last_err%": 42.1,
+    "A_e2_shot_err%": 43.9,
+    "A_e2_all5_err%": 81.3,
+    "B_e2_win_err%": 32.7,
+    "B_e2_last_err%": 57.9,
+    "B_e2_shot_err%": 29.0,
+    "B_e2_all5_err%": 81.3,
+    "D_e1_win_err%": 41.1,
+    "D_e1_last_err%": 19.6,
+    "D_e1_shot_err%": 32.7,
+    "D_e1_all5_err%": 62.6
+   }
+  },
+  "last_hit_frame_dist": {
+   "≤0.05s": {
+    "n": 78,
+    "A_e2_win_err%": 25.6,
+    "A_e2_last_err%": 52.6,
+    "A_e2_shot_err%": 44.9,
+    "A_e2_all5_err%": 76.9,
+    "B_e2_win_err%": 24.4,
+    "B_e2_last_err%": 51.3,
+    "B_e2_shot_err%": 50.0,
+    "B_e2_all5_err%": 73.1,
+    "D_e1_win_err%": 26.9,
+    "D_e1_last_err%": 35.9,
+    "D_e1_shot_err%": 32.1,
+    "D_e1_all5_err%": 64.1
+   },
+   "0.05–0.2s": {
+    "n": 338,
+    "A_e2_win_err%": 30.5,
+    "A_e2_last_err%": 47.0,
+    "A_e2_shot_err%": 35.2,
+    "A_e2_all5_err%": 73.4,
+    "B_e2_win_err%": 27.2,
+    "B_e2_last_err%": 45.3,
+    "B_e2_shot_err%": 24.3,
+    "B_e2_all5_err%": 67.8,
+    "D_e1_win_err%": 31.1,
+    "D_e1_last_err%": 29.3,
+    "D_e1_shot_err%": 25.4,
+    "D_e1_all5_err%": 60.1
+   },
+   "0.2–0.5s": {
+    "n": 205,
+    "A_e2_win_err%": 26.3,
+    "A_e2_last_err%": 45.4,
+    "A_e2_shot_err%": 37.6,
+    "A_e2_all5_err%": 71.2,
+    "B_e2_win_err%": 25.9,
+    "B_e2_last_err%": 42.4,
+    "B_e2_shot_err%": 31.2,
+    "B_e2_all5_err%": 65.9,
+    "D_e1_win_err%": 29.8,
+    "D_e1_last_err%": 33.2,
+    "D_e1_shot_err%": 34.1,
+    "D_e1_all5_err%": 64.9
+   },
+   ">0.5s": {
+    "n": 59,
+    "A_e2_win_err%": 42.4,
+    "A_e2_last_err%": 44.1,
+    "A_e2_shot_err%": 49.2,
+    "A_e2_all5_err%": 86.4,
+    "B_e2_win_err%": 27.1,
+    "B_e2_last_err%": 50.8,
+    "B_e2_shot_err%": 32.2,
+    "B_e2_all5_err%": 72.9,
+    "D_e1_win_err%": 35.6,
+    "D_e1_last_err%": 42.4,
+    "D_e1_shot_err%": 35.6,
+    "D_e1_all5_err%": 71.2
+   }
+  },
+  "hit_visibility": {
+   "<50%": {
+    "n": 242,
+    "A_e2_win_err%": 38.0,
+    "A_e2_last_err%": 42.6,
+    "A_e2_shot_err%": 47.1,
+    "A_e2_all5_err%": 78.5,
+    "B_e2_win_err%": 28.9,
+    "B_e2_last_err%": 52.5,
+    "B_e2_shot_err%": 37.6,
+    "B_e2_all5_err%": 76.0,
+    "D_e1_win_err%": 37.2,
+    "D_e1_last_err%": 30.2,
+    "D_e1_shot_err%": 39.3,
+    "D_e1_all5_err%": 69.0
+   },
+   "50–80%": {
+    "n": 212,
+    "A_e2_win_err%": 26.9,
+    "A_e2_last_err%": 50.9,
+    "A_e2_shot_err%": 40.1,
+    "A_e2_all5_err%": 78.3,
+    "B_e2_win_err%": 25.9,
+    "B_e2_last_err%": 43.9,
+    "B_e2_shot_err%": 30.2,
+    "B_e2_all5_err%": 69.3,
+    "D_e1_win_err%": 26.9,
+    "D_e1_last_err%": 34.9,
+    "D_e1_shot_err%": 31.1,
+    "D_e1_all5_err%": 66.0
+   },
+   "≥80%": {
+    "n": 226,
+    "A_e2_win_err%": 23.5,
+    "A_e2_last_err%": 47.8,
+    "A_e2_shot_err%": 27.0,
+    "A_e2_all5_err%": 65.9,
+    "B_e2_win_err%": 24.3,
+    "B_e2_last_err%": 39.8,
+    "B_e2_shot_err%": 21.7,
+    "B_e2_all5_err%": 58.8,
+    "D_e1_win_err%": 27.0,
+    "D_e1_last_err%": 32.3,
+    "D_e1_shot_err%": 18.1,
+    "D_e1_all5_err%": 53.5
+   }
+  },
+  "frames_N": {
+   "8": {
+    "n": 218,
+    "A_e2_win_err%": 20.6,
+    "A_e2_last_err%": 48.2,
+    "A_e2_shot_err%": 25.2,
+    "A_e2_all5_err%": 62.4,
+    "B_e2_win_err%": 19.3,
+    "B_e2_last_err%": 39.0,
+    "B_e2_shot_err%": 17.4,
+    "B_e2_all5_err%": 51.4,
+    "D_e1_win_err%": 22.0,
+    "D_e1_last_err%": 32.6,
+    "D_e1_shot_err%": 19.7,
+    "D_e1_all5_err%": 50.5
+   },
+   "12": {
+    "n": 256,
+    "A_e2_win_err%": 29.7,
+    "A_e2_last_err%": 51.2,
+    "A_e2_shot_err%": 37.1,
+    "A_e2_all5_err%": 77.7,
+    "B_e2_win_err%": 27.3,
+    "B_e2_last_err%": 42.6,
+    "B_e2_shot_err%": 32.8,
+    "B_e2_all5_err%": 70.3,
+    "D_e1_win_err%": 31.2,
+    "D_e1_last_err%": 36.3,
+    "D_e1_shot_err%": 29.3,
+    "D_e1_all5_err%": 67.6
+   },
+   "16": {
+    "n": 206,
+    "A_e2_win_err%": 39.3,
+    "A_e2_last_err%": 40.3,
+    "A_e2_shot_err%": 53.4,
+    "A_e2_all5_err%": 82.5,
+    "B_e2_win_err%": 33.0,
+    "B_e2_last_err%": 56.3,
+    "B_e2_shot_err%": 39.8,
+    "B_e2_all5_err%": 83.5,
+    "D_e1_win_err%": 38.8,
+    "D_e1_last_err%": 27.2,
+    "D_e1_shot_err%": 40.8,
+    "D_e1_all5_err%": 70.4
+   }
+  }
+ },
+ "valB_backhand": {
+  "A_e2": {
+   "pred_backhand_n": 0,
+   "recall_all": 0.0,
+   "last_pos": {
+    "아래쪽": {
+     "gold_bh": 134,
+     "recall%": 0.0,
+     "clips": 336
+    },
+    "위쪽": {
+     "gold_bh": 145,
+     "recall%": 0.0,
+     "clips": 344
+    }
+   },
+   "last_tech": {
+    "-": {
+     "gold_bh": 0,
+     "recall%": null,
+     "clips": 84
+    },
+    "ground": {
+     "gold_bh": 205,
+     "recall%": 0.0,
+     "clips": 468
+    },
+    "slice": {
+     "gold_bh": 46,
+     "recall%": 0.0,
+     "clips": 65
+    },
+    "volley": {
+     "gold_bh": 14,
+     "recall%": 0.0,
+     "clips": 39
+    },
+    "기타": {
+     "gold_bh": 14,
+     "recall%": 0.0,
+     "clips": 24
+    }
+   },
+   "last_is_winner_shot": {
+    "False": {
+     "gold_bh": 210,
+     "recall%": 0.0,
+     "clips": 430
+    },
+    "True": {
+     "gold_bh": 69,
+     "recall%": 0.0,
+     "clips": 250
+    }
+   },
+   "last_hit_frame": {
+    "0.05–0.2s": {
+     "gold_bh": 140,
+     "recall%": 0.0,
+     "clips": 338
+    },
+    "0.2–0.5s": {
+     "gold_bh": 80,
+     "recall%": 0.0,
+     "clips": 205
+    },
+    ">0.5s": {
+     "gold_bh": 25,
+     "recall%": 0.0,
+     "clips": 59
+    },
+    "≤0.05s": {
+     "gold_bh": 34,
+     "recall%": 0.0,
+     "clips": 78
+    }
+   }
+  },
+  "B_e1": {
+   "pred_backhand_n": 0,
+   "recall_all": 0.0,
+   "last_pos": {
+    "아래쪽": {
+     "gold_bh": 134,
+     "recall%": 0.0,
+     "clips": 336
+    },
+    "위쪽": {
+     "gold_bh": 145,
+     "recall%": 0.0,
+     "clips": 344
+    }
+   },
+   "last_tech": {
+    "-": {
+     "gold_bh": 0,
+     "recall%": null,
+     "clips": 84
+    },
+    "ground": {
+     "gold_bh": 205,
+     "recall%": 0.0,
+     "clips": 468
+    },
+    "slice": {
+     "gold_bh": 46,
+     "recall%": 0.0,
+     "clips": 65
+    },
+    "volley": {
+     "gold_bh": 14,
+     "recall%": 0.0,
+     "clips": 39
+    },
+    "기타": {
+     "gold_bh": 14,
+     "recall%": 0.0,
+     "clips": 24
+    }
+   },
+   "last_is_winner_shot": {
+    "False": {
+     "gold_bh": 210,
+     "recall%": 0.0,
+     "clips": 430
+    },
+    "True": {
+     "gold_bh": 69,
+     "recall%": 0.0,
+     "clips": 250
+    }
+   },
+   "last_hit_frame": {
+    "0.05–0.2s": {
+     "gold_bh": 140,
+     "recall%": 0.0,
+     "clips": 338
+    },
+    "0.2–0.5s": {
+     "gold_bh": 80,
+     "recall%": 0.0,
+     "clips": 205
+    },
+    ">0.5s": {
+     "gold_bh": 25,
+     "recall%": 0.0,
+     "clips": 59
+    },
+    "≤0.05s": {
+     "gold_bh": 34,
+     "recall%": 0.0,
+     "clips": 78
+    }
+   }
+  },
+  "B_e2": {
+   "pred_backhand_n": 429,
+   "recall_all": 73.1,
+   "last_pos": {
+    "아래쪽": {
+     "gold_bh": 134,
+     "recall%": 74.6,
+     "clips": 336
+    },
+    "위쪽": {
+     "gold_bh": 145,
+     "recall%": 71.7,
+     "clips": 344
+    }
+   },
+   "last_tech": {
+    "-": {
+     "gold_bh": 0,
+     "recall%": null,
+     "clips": 84
+    },
+    "ground": {
+     "gold_bh": 205,
+     "recall%": 71.7,
+     "clips": 468
+    },
+    "slice": {
+     "gold_bh": 46,
+     "recall%": 73.9,
+     "clips": 65
+    },
+    "volley": {
+     "gold_bh": 14,
+     "recall%": 78.6,
+     "clips": 39
+    },
+    "기타": {
+     "gold_bh": 14,
+     "recall%": 85.7,
+     "clips": 24
+    }
+   },
+   "last_is_winner_shot": {
+    "False": {
+     "gold_bh": 210,
+     "recall%": 76.2,
+     "clips": 430
+    },
+    "True": {
+     "gold_bh": 69,
+     "recall%": 63.8,
+     "clips": 250
+    }
+   },
+   "last_hit_frame": {
+    "0.05–0.2s": {
+     "gold_bh": 140,
+     "recall%": 76.4,
+     "clips": 338
+    },
+    "0.2–0.5s": {
+     "gold_bh": 80,
+     "recall%": 72.5,
+     "clips": 205
+    },
+    ">0.5s": {
+     "gold_bh": 25,
+     "recall%": 72.0,
+     "clips": 59
+    },
+    "≤0.05s": {
+     "gold_bh": 34,
+     "recall%": 61.8,
+     "clips": 78
+    }
+   }
+  },
+  "D_1611": {
+   "pred_backhand_n": 169,
+   "recall_all": 29.0,
+   "last_pos": {
+    "아래쪽": {
+     "gold_bh": 134,
+     "recall%": 26.9,
+     "clips": 336
+    },
+    "위쪽": {
+     "gold_bh": 145,
+     "recall%": 31.0,
+     "clips": 344
+    }
+   },
+   "last_tech": {
+    "-": {
+     "gold_bh": 0,
+     "recall%": null,
+     "clips": 84
+    },
+    "ground": {
+     "gold_bh": 205,
+     "recall%": 30.2,
+     "clips": 468
+    },
+    "slice": {
+     "gold_bh": 46,
+     "recall%": 34.8,
+     "clips": 65
+    },
+    "volley": {
+     "gold_bh": 14,
+     "recall%": 0.0,
+     "clips": 39
+    },
+    "기타": {
+     "gold_bh": 14,
+     "recall%": 21.4,
+     "clips": 24
+    }
+   },
+   "last_is_winner_shot": {
+    "False": {
+     "gold_bh": 210,
+     "recall%": 32.9,
+     "clips": 430
+    },
+    "True": {
+     "gold_bh": 69,
+     "recall%": 17.4,
+     "clips": 250
+    }
+   },
+   "last_hit_frame": {
+    "0.05–0.2s": {
+     "gold_bh": 140,
+     "recall%": 29.3,
+     "clips": 338
+    },
+    "0.2–0.5s": {
+     "gold_bh": 80,
+     "recall%": 35.0,
+     "clips": 205
+    },
+    ">0.5s": {
+     "gold_bh": 25,
+     "recall%": 16.0,
+     "clips": 59
+    },
+    "≤0.05s": {
+     "gold_bh": 34,
+     "recall%": 23.5,
+     "clips": 78
+    }
+   }
+  },
+  "D_3222": {
+   "pred_backhand_n": 453,
+   "recall_all": 77.1,
+   "last_pos": {
+    "아래쪽": {
+     "gold_bh": 134,
+     "recall%": 79.1,
+     "clips": 336
+    },
+    "위쪽": {
+     "gold_bh": 145,
+     "recall%": 75.2,
+     "clips": 344
+    }
+   },
+   "last_tech": {
+    "-": {
+     "gold_bh": 0,
+     "recall%": null,
+     "clips": 84
+    },
+    "ground": {
+     "gold_bh": 205,
+     "recall%": 73.7,
+     "clips": 468
+    },
+    "slice": {
+     "gold_bh": 46,
+     "recall%": 84.8,
+     "clips": 65
+    },
+    "volley": {
+     "gold_bh": 14,
+     "recall%": 85.7,
+     "clips": 39
+    },
+    "기타": {
+     "gold_bh": 14,
+     "recall%": 92.9,
+     "clips": 24
+    }
+   },
+   "last_is_winner_shot": {
+    "False": {
+     "gold_bh": 210,
+     "recall%": 81.0,
+     "clips": 430
+    },
+    "True": {
+     "gold_bh": 69,
+     "recall%": 65.2,
+     "clips": 250
+    }
+   },
+   "last_hit_frame": {
+    "0.05–0.2s": {
+     "gold_bh": 140,
+     "recall%": 75.7,
+     "clips": 338
+    },
+    "0.2–0.5s": {
+     "gold_bh": 80,
+     "recall%": 77.5,
+     "clips": 205
+    },
+    ">0.5s": {
+     "gold_bh": 25,
+     "recall%": 84.0,
+     "clips": 59
+    },
+    "≤0.05s": {
+     "gold_bh": 34,
+     "recall%": 76.5,
+     "clips": 78
+    }
+   }
+  },
+  "D_e1": {
+   "pred_backhand_n": 255,
+   "recall_all": 59.9,
+   "last_pos": {
+    "아래쪽": {
+     "gold_bh": 134,
+     "recall%": 64.9,
+     "clips": 336
+    },
+    "위쪽": {
+     "gold_bh": 145,
+     "recall%": 55.2,
+     "clips": 344
+    }
+   },
+   "last_tech": {
+    "-": {
+     "gold_bh": 0,
+     "recall%": null,
+     "clips": 84
+    },
+    "ground": {
+     "gold_bh": 205,
+     "recall%": 61.0,
+     "clips": 468
+    },
+    "slice": {
+     "gold_bh": 46,
+     "recall%": 65.2,
+     "clips": 65
+    },
+    "volley": {
+     "gold_bh": 14,
+     "recall%": 35.7,
+     "clips": 39
+    },
+    "기타": {
+     "gold_bh": 14,
+     "recall%": 50.0,
+     "clips": 24
+    }
+   },
+   "last_is_winner_shot": {
+    "False": {
+     "gold_bh": 210,
+     "recall%": 61.4,
+     "clips": 430
+    },
+    "True": {
+     "gold_bh": 69,
+     "recall%": 55.1,
+     "clips": 250
+    }
+   },
+   "last_hit_frame": {
+    "0.05–0.2s": {
+     "gold_bh": 140,
+     "recall%": 65.0,
+     "clips": 338
+    },
+    "0.2–0.5s": {
+     "gold_bh": 80,
+     "recall%": 58.8,
+     "clips": 205
+    },
+    ">0.5s": {
+     "gold_bh": 25,
+     "recall%": 44.0,
+     "clips": 59
+    },
+    "≤0.05s": {
+     "gold_bh": 34,
+     "recall%": 52.9,
+     "clips": 78
+    }
+   }
+  }
+ },
+ "train_backhand_by_last_pos": {
+  "아래쪽": {
+   "clips": 10677,
+   "backhand%": 36.8
+  },
+  "위쪽": {
+   "clips": 10559,
+   "backhand%": 38.2
+  }
+ }
+}

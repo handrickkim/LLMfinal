@@ -1,0 +1,128 @@
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.33it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 111.48it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 187.08it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 238.29it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 268.84it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 285.83it/s]
+Loading weights:  26%|██▌       | 184/713 [00:00<00:01, 308.41it/s]
+Loading weights:  30%|███       | 215/713 [00:00<00:01, 307.48it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 306.14it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 308.84it/s]
+Loading weights:  44%|████▎     | 311/713 [00:01<00:01, 304.46it/s]
+Loading weights:  48%|████▊     | 342/713 [00:01<00:01, 298.72it/s]
+Loading weights:  52%|█████▏    | 372/713 [00:01<00:01, 289.51it/s]
+Loading weights:  63%|██████▎   | 452/713 [00:01<00:00, 435.04it/s]
+Loading weights:  96%|█████████▋| 688/713 [00:01<00:00, 987.99it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 447.31it/s]
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+0 680 20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep_19258_19495 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "래리 종료", "point_winne'} 3s
+25 680 20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep_70282_70378 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "래리 종료", "point_winne'} 72s
+50 680 20190124-M-Australian_Open-SF-Stefanos_Tsitsipas-Rafael_Nadal_43106_43303 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 142s
+75 680 20190124-M-Australian_Open-SF-Stefanos_Tsitsipas-Rafael_Nadal_125172_125351 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 211s
+100 680 20200130-M-Australian_Open-SF-Roger_Federer-Novak_Djokovic_141927_142049 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 278s
+125 680 20200131-M-Australian_Open-SF-Dominic_Thiem-Alexander_Zverev_29842_30372 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 348s
+150 680 20200131-M-Australian_Open-SF-Dominic_Thiem-Alexander_Zverev_151073_151184 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 417s
+175 680 20200201-W-Australian_Open-F-Sofia_Kenin-Garbine_Muguruza_95416_95711 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 488s
+200 680 20200907-W-US_Open-R16-Serena_Williams-Maria_Sakkari_75656_75959 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 558s
+225 680 20200907-W-US_Open-R16-Serena_Williams-Maria_Sakkari_106001_106239 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 627s
+250 680 20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_215663_215955 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 697s
+275 680 20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_102379_103081 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 767s
+300 680 20210830-M-US_Open-R128-Stefanos_Tsitsipas-Andy_Murray_30750_30933 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "래리 종료", "point_winne'} 837s
+325 680 20210909-W-US_Open-SF-Emma_Raducanu-Maria_Sakkari_80839_81364 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "래리 종료", "point_winne'} 907s
+350 680 20210909-W-US_Open-SF-Emma_Raducanu-Maria_Sakkari_24740_24966 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "래리 종료", "point_winne'} 975s
+375 680 20220909-M-US_Open-SF-Casper_Ruud-Karen_Khachanov_236469_236648 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "래리 종료", "point_winne'} 1045s
+400 680 20230123-M-Australian_Open-R16-Novak_Djokovic-Alex_De_Minaur_77056_77492 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "래리 종료", "point_winne'} 1114s
+425 680 20230123-M-Australian_Open-R16-Novak_Djokovic-Alex_De_Minaur_48232_48514 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 1184s
+450 680 20230124-W-Australian_Open-QF-Victoria_Azarenka-Jessica_Pegula_17974_18215 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "래리 종료", "point_winne'} 1254s
+475 680 20230124-W-Australian_Open-QF-Victoria_Azarenka-Jessica_Pegula_33266_33426 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 1325s
+500 680 20230905-M-US_Open-QF-Frances_Tiafoe-Ben_Shelton_40386_40602 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 1394s
+525 680 20240607-M-Roland_Garros-SF-Carlos_Alcaraz-Jannik_Sinner_372049_372431 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "래리 종료", "point_winne'} 1464s
+550 680 20240607-M-Roland_Garros-SF-Carlos_Alcaraz-Jannik_Sinner_254120_254376 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 1533s
+575 680 20240831-W-US_Open-R32-Jasmine_Paolini-Yulia_Putintseva_51629_51998 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "래리 종료", "point_winne'} 1604s
+600 680 20250603-W-Roland_Garros-QF-Iga_Swiatek-Elina_Svitolina_155478_155835 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "래리 종료", "point_winne'} 1674s
+625 680 20250603-W-Roland_Garros-QF-Iga_Swiatek-Elina_Svitolina_48922_49354 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 1743s
+650 680 20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova_5565_5680 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 1813s
+675 680 20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova_118301_118415 {'base': '{"server": "아래쪽", "shot_count": 12, "last_shot": "백핸드", "end_phase": "라리 종료", "point_winne'} 1881s
+{
+ "meta": {
+  "data": "tvl_val",
+  "n": 680,
+  "systems": [
+   "base"
+  ],
+  "adapters": {},
+  "seconds": 1891.8,
+  "peak_reserved_gib": 3.89,
+  "final_run": false,
+  "at": "2026-12-03 23:43:38"
+ },
+ "metrics": {
+  "base": {
+   "gold": {
+    "n": 680,
+    "json_parsed": 680,
+    "server": {
+     "acc": 0.6103,
+     "correct": 415,
+     "n": 680
+    },
+    "point_winner": {
+     "acc": 0.5029,
+     "correct": 342,
+     "n": 680,
+     "macro_f1_server_vs_receiver": 0.4775,
+     "macro_f1_position": 0.3546,
+     "pred_server_win_rate": 0.5647,
+     "gold_server_win_rate": 0.6559,
+     "confusion_gold_x_pred": {
+      "리시버 득점→리시버 득점": 96,
+      "리시버 득점→서버 득점": 138,
+      "서버 득점→리시버 득점": 200,
+      "서버 득점→서버 득점": 246
+     }
+    },
+    "end_phase": {
+     "acc": 0.0074,
+     "correct": 5,
+     "n": 680,
+     "macro_f1": 0.0229,
+     "confusion_gold_x_pred": {
+      "랠리 종료→라리 종료": 310,
+      "랠리 종료→랄리 종료": 1,
+      "랠리 종료→래리 종료": 156,
+      "서브 종료→라리 종료": 193,
+      "서브 종료→래리 종료": 15,
+      "서브 종료→서브 종료": 5
+     }
+    },
+    "last_shot": {
+     "acc": 0.4132,
+     "correct": 281,
+     "n": 680,
+     "macro_f1": 0.2237,
+     "confusion_gold_x_pred": {
+      "백핸드→백핸드": 277,
+      "백핸드→서브": 1,
+      "백핸드→포핸드": 1,
+      "서브→백핸드": 80,
+      "서브→서브": 4,
+      "포핸드→백핸드": 317
+     }
+    },
+    "shot_count": {
+     "mae": 7.325,
+     "exact": 0.0632,
+     "within1": 0.0897,
+     "n": 680,
+     "invalid_pred": 0,
+     "pred_dist": {
+      "12": 680
+     }
+    },
+    "server+winner+end_phase": 0.0044
+   }
+  }
+ }
+}

@@ -1,0 +1,23 @@
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.32it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 110.96it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 186.18it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 237.92it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 269.02it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 286.37it/s]
+Loading weights:  25%|██▌       | 181/713 [00:00<00:01, 299.67it/s]
+Loading weights:  30%|███       | 214/713 [00:00<00:01, 306.30it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 308.71it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 311.01it/s]
+Loading weights:  44%|████▎     | 311/713 [00:01<00:01, 306.44it/s]
+Loading weights:  48%|████▊     | 342/713 [00:01<00:01, 300.51it/s]
+Loading weights:  52%|█████▏    | 373/713 [00:01<00:01, 294.02it/s]
+Loading weights:  63%|██████▎   | 452/713 [00:01<00:00, 436.57it/s]
+Loading weights:  96%|█████████▋| 688/713 [00:01<00:00, 993.08it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 448.13it/s]
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+_Tsitsipas-Karen_Khachanov_207340_207507 raw True pred True commentary True
+-Novak_Djokovic-Taylor_Fritz_83902_84021 raw True pred True commentary True
+ga_Swiatek-Aryna_Sabalenka_131687_131834 raw True pred True commentary True
+PARITY_OK $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/service_1204/results/parity_result.json

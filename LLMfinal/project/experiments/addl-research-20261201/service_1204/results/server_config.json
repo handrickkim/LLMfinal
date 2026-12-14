@@ -1,0 +1,1 @@
+{"backend": "qwen", "mock": false, "adapter": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/B/runs/B_s42/adapters/epoch2", "max_upload_mb": 200, "min_seconds": 1.0, "max_seconds": 90.0, "binding": "127.0.0.1"}

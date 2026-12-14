@@ -1,0 +1,11 @@
+2026-12-04 08:32:55 SVC_START pid=508383
+selection 17 / 17 | base 13 / 13 | config True
+HASH_OK
+2026-12-04 08:34:00 SVC GPU 반환 확인(52 MiB) — 8783 서버 시작
+2026-12-04 08:34:00 SVC server pid=508677
+2026-12-04 08:34:02 SVC server_config {"backend": "qwen", "mock": false, "adapter": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/B/runs/B_s42/adapters/epoch2", "max_upload_mb": 200, "min_seconds": 1.0, "max_seconds": 90.0, "binding": "127.0.0.1"}
+2026-12-04 08:34:28 SVC INTEGRATION rc=0 INTEGRATION_OK
+2026-12-04 08:34:33 SVC server pid=508677 종료
+2026-12-04 08:35:34 SVC GPU 반환 확인(52 MiB) — 평가 코드 경로 일관성 시작
+2026-12-04 08:35:54 SVC PARITY rc=0 PARITY_OK $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/service_1204/results/parity_result.json
+2026-12-04 08:36:24 SVC_DONE GPU 반환 확인(52 MiB)

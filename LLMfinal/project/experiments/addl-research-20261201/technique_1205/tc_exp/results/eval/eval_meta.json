@@ -1,0 +1,34 @@
+{
+  "n": 240,
+  "runs": [
+    "M0|A8",
+    "MB|A8",
+    "TC|A8",
+    "M0|C1",
+    "MB|C1",
+    "TC|C1",
+    "TS|C1",
+    "TC|B8"
+  ],
+  "adapters": {
+    "MB": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/B/runs/B_s42/adapters/epoch2",
+    "TC": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/technique_1205/tc_exp/TC/runs/TC/adapters/epoch2",
+    "TS": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/technique_1205/tc_exp/TS/runs/TS/adapters/epoch2"
+  },
+  "seconds_total": 2050.5,
+  "gen_seconds_per_clip": {
+    "M0|A8": 0.833,
+    "MB|A8": 1.148,
+    "TC|A8": 1.106,
+    "M0|C1": 0.831,
+    "MB|C1": 1.15,
+    "TC|C1": 1.11,
+    "TS|C1": 1.047,
+    "TC|B8": 1.106
+  },
+  "peak_reserved_gib": 4.14,
+  "watchdog_max_reserved_gib": 4.143,
+  "prompt": "이 테니스 포인트를 끝낸 마지막 타구의 기술은 무엇인가요? 서브, 그라운드, 발리, 스매시, 드롭샷, 로브 중 하나를 JSON {\"technique\": \"기술 이름\"} 한 줄로만 답하세요.",
+  "max_new_tokens": 32,
+  "at": "2026-12-05 09:32:38"
+}

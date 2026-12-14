@@ -1,0 +1,100 @@
+{
+  "runs": [
+    {
+      "round": 1,
+      "clip": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_101646_102044",
+      "task": "J",
+      "video_tokens": 1760,
+      "prompt_tokens": 2042,
+      "supervised_tokens": 35,
+      "peak_reserved_gib": 10.406,
+      "peak_allocated_gib": 9.106
+    },
+    {
+      "round": 1,
+      "clip": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_128129_128514",
+      "task": "J",
+      "video_tokens": 1760,
+      "prompt_tokens": 2042,
+      "supervised_tokens": 36,
+      "peak_reserved_gib": 10.484,
+      "peak_allocated_gib": 9.239
+    },
+    {
+      "round": 1,
+      "clip": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_14525_15041",
+      "task": "C",
+      "video_tokens": 1760,
+      "prompt_tokens": 1925,
+      "supervised_tokens": 63,
+      "peak_reserved_gib": 10.484,
+      "peak_allocated_gib": 9.239
+    },
+    {
+      "round": 1,
+      "clip": "20200128-M-Australian_Open-QF-Roger_Federer-Tennys_Sandgren_12090_12353",
+      "task": "C",
+      "video_tokens": 1760,
+      "prompt_tokens": 1922,
+      "supervised_tokens": 63,
+      "peak_reserved_gib": 10.484,
+      "peak_allocated_gib": 9.239
+    },
+    {
+      "round": 1,
+      "phase": "optimizer.step",
+      "peak_reserved_gib": 10.484,
+      "peak_allocated_gib": 9.239
+    },
+    {
+      "round": 2,
+      "clip": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_101646_102044",
+      "task": "J",
+      "video_tokens": 1760,
+      "prompt_tokens": 2042,
+      "supervised_tokens": 35,
+      "peak_reserved_gib": 10.795,
+      "peak_allocated_gib": 9.36
+    },
+    {
+      "round": 2,
+      "clip": "20190115-M-Australian_Open-R128-Andy_Murray-Roberto_Bautista_Agut_128129_128514",
+      "task": "J",
+      "video_tokens": 1760,
+      "prompt_tokens": 2042,
+      "supervised_tokens": 36,
+      "peak_reserved_gib": 10.795,
+      "peak_allocated_gib": 9.486
+    },
+    {
+      "round": 2,
+      "clip": "20190906-M-US_Open-SF-Rafael_Nadal-Matteo_Berrettini_14525_15041",
+      "task": "C",
+      "video_tokens": 1760,
+      "prompt_tokens": 1925,
+      "supervised_tokens": 63,
+      "peak_reserved_gib": 10.795,
+      "peak_allocated_gib": 9.486
+    },
+    {
+      "round": 2,
+      "clip": "20200128-M-Australian_Open-QF-Roger_Federer-Tennys_Sandgren_12090_12353",
+      "task": "C",
+      "video_tokens": 1760,
+      "prompt_tokens": 1922,
+      "supervised_tokens": 63,
+      "peak_reserved_gib": 10.795,
+      "peak_allocated_gib": 9.486
+    },
+    {
+      "round": 2,
+      "phase": "optimizer.step",
+      "peak_reserved_gib": 10.795,
+      "peak_allocated_gib": 9.486
+    }
+  ],
+  "note": "M1: 최장 영상 J 2 + 최장 영상·최장 해설 C 2 = 1묶음(4), 2회",
+  "max_peak_reserved_gib": 10.795,
+  "max_peak_allocated_gib": 9.486,
+  "ok": true
+}

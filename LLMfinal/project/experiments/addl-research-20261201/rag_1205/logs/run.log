@@ -1,0 +1,31 @@
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.26it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 110.55it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 184.73it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 236.12it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 266.76it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 283.81it/s]
+Loading weights:  25%|██▌       | 181/713 [00:00<00:01, 298.19it/s]
+Loading weights:  30%|███       | 214/713 [00:00<00:01, 304.81it/s]
+Loading weights:  35%|███▍      | 246/713 [00:00<00:01, 308.78it/s]
+Loading weights:  39%|███▉      | 278/713 [00:01<00:01, 311.70it/s]
+Loading weights:  43%|████▎     | 310/713 [00:01<00:01, 305.53it/s]
+Loading weights:  48%|████▊     | 341/713 [00:01<00:01, 293.09it/s]
+Loading weights:  52%|█████▏    | 371/713 [00:01<00:01, 288.00it/s]
+Loading weights:  62%|██████▏   | 440/713 [00:01<00:00, 402.98it/s]
+Loading weights:  95%|█████████▌| 680/713 [00:01<00:00, 980.49it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 444.32it/s]
+text done 592s
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+ZA_S1_P03 626s
+ZA_S1_P04 659s
+ZA_S1_P06 693s
+ZA_S1_P10 729s
+ZA_S1_P14 764s
+ZA_S1_P27 798s
+ZA_S1_P29 842s
+ZA_S1_P31 879s
+ZA_S1_P32 913s
+ZA_S1_P33 947s
+DONE 170

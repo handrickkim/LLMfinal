@@ -1,0 +1,11 @@
+{
+ "note": "12-03 사전 고정. 질문에는 정답·전문가 해설·득점자·타구 정보를 넣지 않는다. Q0은 학습·평가와 같은 PROMPT5(구조화 JSON), Q1–Q5는 자유형. 생성 길이는 질문별로 고정, greedy(common.GENERATION, do_sample=False, repetition_penalty 1.0).",
+ "questions": [
+  {"id": "Q0_json", "kind": "structured", "prompt": "@PROMPT5", "max_new_tokens": 64},
+  {"id": "Q1_server", "kind": "free", "prompt": "이 테니스 포인트 영상에서 서브한 선수는 화면 기준 위쪽 선수와 아래쪽 선수 중 누구인가요? 답과 판단 근거를 짧게 쓰세요.", "max_new_tokens": 96},
+  {"id": "Q2_winner", "kind": "free", "prompt": "이 포인트를 딴 선수는 화면 기준 위쪽 선수와 아래쪽 선수 중 누구인가요? 답과 판단 근거를 짧게 쓰세요.", "max_new_tokens": 96},
+  {"id": "Q3_last_shot", "kind": "free", "prompt": "이 포인트의 마지막 타구는 어떤 종류인가요? 답과 판단 근거를 짧게 쓰세요.", "max_new_tokens": 96},
+  {"id": "Q4_flow", "kind": "free", "prompt": "이 포인트의 경기 흐름을 서브부터 포인트가 끝날 때까지 시간 순서대로 설명하세요.", "max_new_tokens": 192},
+  {"id": "Q5_expert", "kind": "free", "prompt": "테니스 전문 해설자처럼 이 포인트를 한국어로 해설하세요.", "max_new_tokens": 256}
+ ]
+}

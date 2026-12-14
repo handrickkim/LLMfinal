@@ -1,0 +1,570 @@
+{
+ "note": "CPU 검색 진단. diag_* 는 정답 종료 유형을 검색어에 넣은 진단용 상한(서비스에서는 불가, 모델 입력에 쓰지 않음).",
+ "rows": [
+  {
+   "point": "ZA_S1_P03",
+   "gold_finish": "아웃",
+   "gold_kb": [
+    "K09",
+    "K21"
+   ],
+   "pred_terms": [
+    "백핸드",
+    "랠리 종료"
+   ],
+   "top3": [
+    [
+     "K27",
+     0.1973
+    ],
+    [
+     "K11",
+     0.1841
+    ],
+    [
+     "K19",
+     0.1721
+    ]
+   ],
+   "hit": false,
+   "gold_rank_score": {
+    "K09": [
+     29,
+     0.0375
+    ],
+    "K21": [
+     8,
+     0.1342
+    ]
+   },
+   "question_only_top3": [
+    "K11",
+    "K28",
+    "K17"
+   ],
+   "pred_terms_only_top3": [
+    "K27",
+    "K19",
+    "K26"
+   ],
+   "diag_question_plus_gold_finish_top3": [
+    "K11",
+    "K28",
+    "K21"
+   ],
+   "diag_hit_q_plus_gold": true,
+   "diag_gold_finish_only_top3": [
+    "K09",
+    "K21",
+    "K01"
+   ],
+   "diag_hit_gold_only": true
+  },
+  {
+   "point": "ZA_S1_P04",
+   "gold_finish": "위너",
+   "gold_kb": [
+    "K20"
+   ],
+   "pred_terms": [
+    "백핸드",
+    "서브 종료"
+   ],
+   "top3": [
+    [
+     "K27",
+     0.2022
+    ],
+    [
+     "K11",
+     0.1902
+    ],
+    [
+     "K17",
+     0.1769
+    ]
+   ],
+   "hit": false,
+   "gold_rank_score": {
+    "K20": [
+     8,
+     0.134
+    ]
+   },
+   "question_only_top3": [
+    "K11",
+    "K28",
+    "K17"
+   ],
+   "pred_terms_only_top3": [
+    "K27",
+    "K05",
+    "K07"
+   ],
+   "diag_question_plus_gold_finish_top3": [
+    "K11",
+    "K20",
+    "K28"
+   ],
+   "diag_hit_q_plus_gold": true,
+   "diag_gold_finish_only_top3": [
+    "K20",
+    "K18",
+    "K01"
+   ],
+   "diag_hit_gold_only": true
+  },
+  {
+   "point": "ZA_S1_P06",
+   "gold_finish": "서브 에이스",
+   "gold_kb": [
+    "K17"
+   ],
+   "pred_terms": [
+    "서브",
+    "서브 종료"
+   ],
+   "top3": [
+    [
+     "K17",
+     0.2026
+    ],
+    [
+     "K11",
+     0.1986
+    ],
+    [
+     "K12",
+     0.1833
+    ]
+   ],
+   "hit": true,
+   "gold_rank_score": {
+    "K17": [
+     1,
+     0.2026
+    ]
+   },
+   "question_only_top3": [
+    "K11",
+    "K28",
+    "K17"
+   ],
+   "pred_terms_only_top3": [
+    "K05",
+    "K07",
+    "K30"
+   ],
+   "diag_question_plus_gold_finish_top3": [
+    "K17",
+    "K11",
+    "K20"
+   ],
+   "diag_hit_q_plus_gold": true,
+   "diag_gold_finish_only_top3": [
+    "K17",
+    "K20",
+    "K18"
+   ],
+   "diag_hit_gold_only": true
+  },
+  {
+   "point": "ZA_S1_P10",
+   "gold_finish": "서비스 위너",
+   "gold_kb": [
+    "K18"
+   ],
+   "pred_terms": [
+    "백핸드",
+    "서브 종료"
+   ],
+   "top3": [
+    [
+     "K27",
+     0.2022
+    ],
+    [
+     "K11",
+     0.1902
+    ],
+    [
+     "K17",
+     0.1769
+    ]
+   ],
+   "hit": false,
+   "gold_rank_score": {
+    "K18": [
+     14,
+     0.1018
+    ]
+   },
+   "question_only_top3": [
+    "K11",
+    "K28",
+    "K17"
+   ],
+   "pred_terms_only_top3": [
+    "K27",
+    "K05",
+    "K07"
+   ],
+   "diag_question_plus_gold_finish_top3": [
+    "K28",
+    "K11",
+    "K18"
+   ],
+   "diag_hit_q_plus_gold": true,
+   "diag_gold_finish_only_top3": [
+    "K18",
+    "K20",
+    "K29"
+   ],
+   "diag_hit_gold_only": true
+  },
+  {
+   "point": "ZA_S1_P14",
+   "gold_finish": "네트 실수",
+   "gold_kb": [
+    "K09",
+    "K21"
+   ],
+   "pred_terms": [
+    "포핸드",
+    "랠리 종료"
+   ],
+   "top3": [
+    [
+     "K11",
+     0.1865
+    ],
+    [
+     "K19",
+     0.1744
+    ],
+    [
+     "K27",
+     0.1633
+    ]
+   ],
+   "hit": false,
+   "gold_rank_score": {
+    "K09": [
+     29,
+     0.0379
+    ],
+    "K21": [
+     8,
+     0.1358
+    ]
+   },
+   "question_only_top3": [
+    "K11",
+    "K28",
+    "K17"
+   ],
+   "pred_terms_only_top3": [
+    "K27",
+    "K19",
+    "K26"
+   ],
+   "diag_question_plus_gold_finish_top3": [
+    "K21",
+    "K11",
+    "K28"
+   ],
+   "diag_hit_q_plus_gold": true,
+   "diag_gold_finish_only_top3": [
+    "K21",
+    "K25",
+    "K24"
+   ],
+   "diag_hit_gold_only": true
+  },
+  {
+   "point": "ZA_S1_P27",
+   "gold_finish": "더블폴트",
+   "gold_kb": [
+    "K04",
+    "K06"
+   ],
+   "pred_terms": [
+    "포핸드",
+    "랠리 종료"
+   ],
+   "top3": [
+    [
+     "K11",
+     0.1865
+    ],
+    [
+     "K19",
+     0.1744
+    ],
+    [
+     "K27",
+     0.1633
+    ]
+   ],
+   "hit": false,
+   "gold_rank_score": {
+    "K04": [
+     18,
+     0.0737
+    ],
+    "K06": [
+     6,
+     0.1444
+    ]
+   },
+   "question_only_top3": [
+    "K11",
+    "K28",
+    "K17"
+   ],
+   "pred_terms_only_top3": [
+    "K27",
+    "K19",
+    "K26"
+   ],
+   "diag_question_plus_gold_finish_top3": [
+    "K06",
+    "K11",
+    "K28"
+   ],
+   "diag_hit_q_plus_gold": true,
+   "diag_gold_finish_only_top3": [
+    "K06",
+    "K03",
+    "K04"
+   ],
+   "diag_hit_gold_only": true
+  },
+  {
+   "point": "ZA_S1_P29",
+   "gold_finish": "네트 실수",
+   "gold_kb": [
+    "K09",
+    "K21"
+   ],
+   "pred_terms": [
+    "백핸드",
+    "랠리 종료"
+   ],
+   "top3": [
+    [
+     "K27",
+     0.1973
+    ],
+    [
+     "K11",
+     0.1841
+    ],
+    [
+     "K19",
+     0.1721
+    ]
+   ],
+   "hit": false,
+   "gold_rank_score": {
+    "K09": [
+     29,
+     0.0375
+    ],
+    "K21": [
+     8,
+     0.1342
+    ]
+   },
+   "question_only_top3": [
+    "K11",
+    "K28",
+    "K17"
+   ],
+   "pred_terms_only_top3": [
+    "K27",
+    "K19",
+    "K26"
+   ],
+   "diag_question_plus_gold_finish_top3": [
+    "K21",
+    "K11",
+    "K28"
+   ],
+   "diag_hit_q_plus_gold": true,
+   "diag_gold_finish_only_top3": [
+    "K21",
+    "K25",
+    "K24"
+   ],
+   "diag_hit_gold_only": true
+  },
+  {
+   "point": "ZA_S1_P31",
+   "gold_finish": "아웃",
+   "gold_kb": [
+    "K09",
+    "K21"
+   ],
+   "pred_terms": [
+    "백핸드",
+    "랠리 종료"
+   ],
+   "top3": [
+    [
+     "K27",
+     0.1973
+    ],
+    [
+     "K11",
+     0.1841
+    ],
+    [
+     "K19",
+     0.1721
+    ]
+   ],
+   "hit": false,
+   "gold_rank_score": {
+    "K09": [
+     29,
+     0.0375
+    ],
+    "K21": [
+     8,
+     0.1342
+    ]
+   },
+   "question_only_top3": [
+    "K11",
+    "K28",
+    "K17"
+   ],
+   "pred_terms_only_top3": [
+    "K27",
+    "K19",
+    "K26"
+   ],
+   "diag_question_plus_gold_finish_top3": [
+    "K11",
+    "K28",
+    "K21"
+   ],
+   "diag_hit_q_plus_gold": true,
+   "diag_gold_finish_only_top3": [
+    "K09",
+    "K21",
+    "K01"
+   ],
+   "diag_hit_gold_only": true
+  },
+  {
+   "point": "ZA_S1_P32",
+   "gold_finish": "위너",
+   "gold_kb": [
+    "K20"
+   ],
+   "pred_terms": [
+    "포핸드",
+    "랠리 종료"
+   ],
+   "top3": [
+    [
+     "K11",
+     0.1865
+    ],
+    [
+     "K19",
+     0.1744
+    ],
+    [
+     "K27",
+     0.1633
+    ]
+   ],
+   "hit": false,
+   "gold_rank_score": {
+    "K20": [
+     10,
+     0.1237
+    ]
+   },
+   "question_only_top3": [
+    "K11",
+    "K28",
+    "K17"
+   ],
+   "pred_terms_only_top3": [
+    "K27",
+    "K19",
+    "K26"
+   ],
+   "diag_question_plus_gold_finish_top3": [
+    "K11",
+    "K20",
+    "K28"
+   ],
+   "diag_hit_q_plus_gold": true,
+   "diag_gold_finish_only_top3": [
+    "K20",
+    "K18",
+    "K01"
+   ],
+   "diag_hit_gold_only": true
+  },
+  {
+   "point": "ZA_S1_P33",
+   "gold_finish": "서브 에이스",
+   "gold_kb": [
+    "K17"
+   ],
+   "pred_terms": [
+    "포핸드",
+    "랠리 종료"
+   ],
+   "top3": [
+    [
+     "K11",
+     0.1865
+    ],
+    [
+     "K19",
+     0.1744
+    ],
+    [
+     "K27",
+     0.1633
+    ]
+   ],
+   "hit": false,
+   "gold_rank_score": {
+    "K17": [
+     5,
+     0.1493
+    ]
+   },
+   "question_only_top3": [
+    "K11",
+    "K28",
+    "K17"
+   ],
+   "pred_terms_only_top3": [
+    "K27",
+    "K19",
+    "K26"
+   ],
+   "diag_question_plus_gold_finish_top3": [
+    "K17",
+    "K11",
+    "K20"
+   ],
+   "diag_hit_q_plus_gold": true,
+   "diag_gold_finish_only_top3": [
+    "K17",
+    "K20",
+    "K18"
+   ],
+   "diag_hit_gold_only": true
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "adapter": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/M1/runs/M1_s42/adapters/epoch1",
+ "adapter_sha256": "58ec19075a30eced9a894b3dd1f7b4ec059137ec09360b0793ac442c36a06b27",
+ "c_valB_seconds": 3626.8,
+ "qa_seconds": 413.7,
+ "c_max_new_tokens": 128,
+ "decoding": "greedy (common.GENERATION, repetition_penalty 1.0) — G2 와 같은 생성 조건",
+ "peak_reserved_gib": 4.27,
+ "at": "2026-12-04 07:57:31"
+}

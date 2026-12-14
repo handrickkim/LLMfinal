@@ -1,0 +1,64 @@
+{
+  "status": "success",
+  "epochs": [
+    {
+      "epoch": 1,
+      "examples": 898,
+      "server_wins_in_order": 898,
+      "train_loss": 0.22207601485421993,
+      "adapter": {
+        "dir": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/technique_1205/tc_exp/TS/runs/TS/adapters/epoch1",
+        "bytes": 132195448,
+        "sha256": "31f1d8c5b739c01da7f9625f7910d90cdb440c1a8ac4388a1454bd308e65f131"
+      }
+    },
+    {
+      "epoch": 2,
+      "examples": 898,
+      "server_wins_in_order": 898,
+      "train_loss": 0.19922349418466268,
+      "adapter": {
+        "dir": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/technique_1205/tc_exp/TS/runs/TS/adapters/epoch2",
+        "bytes": 132195448,
+        "sha256": "f57dc7fbeeea6ef3e67b081d54a3aadcccebe1bdc151d918101d1fa125e700ce"
+      }
+    }
+  ],
+  "log": [
+    "[12-05 08:28:18] TS epoch 1 step 50 loss 0.2522 elapsed 226s peak 7.82GiB",
+    "[12-05 08:32:03] TS epoch 1 step 100 loss 0.1641 elapsed 451s peak 7.82GiB",
+    "[12-05 08:35:48] TS epoch 1 step 150 loss 0.1976 elapsed 676s peak 7.82GiB",
+    "[12-05 08:39:33] TS epoch 1 step 200 loss 0.1719 elapsed 901s peak 7.82GiB",
+    "[12-05 08:41:24] TS epoch 1 done loss 0.2221 saved $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/technique_1205/tc_exp/TS/runs/TS/adapters/epoch1",
+    "[12-05 08:43:17] TS epoch 2 step 250 loss 0.1763 elapsed 1125s peak 7.82GiB",
+    "[12-05 08:47:02] TS epoch 2 step 300 loss 0.1896 elapsed 1350s peak 7.82GiB",
+    "[12-05 08:50:47] TS epoch 2 step 350 loss 0.1349 elapsed 1575s peak 7.82GiB",
+    "[12-05 08:54:32] TS epoch 2 step 400 loss 0.1905 elapsed 1800s peak 7.82GiB",
+    "[12-05 08:58:15] TS epoch 2 step 450 loss 0.1418 elapsed 2023s peak 7.82GiB",
+    "[12-05 08:58:15] TS epoch 2 done loss 0.1992 saved $TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/technique_1205/tc_exp/TS/runs/TS/adapters/epoch2",
+    "[12-05 08:58:18] TS done 450 steps 2022.9s reload 504/504"
+  ],
+  "lora_checks": {
+    "targeted_modules": 252,
+    "all_in_language_model": true,
+    "only_lora_trainable": true,
+    "visual_frozen": true
+  },
+  "optimizer_steps": 450,
+  "training_seconds": 2022.9,
+  "training_peak_gpu": {
+    "allocated_bytes": 4807696384,
+    "reserved_bytes": 5106565120,
+    "peak_allocated_bytes": 7810058240,
+    "peak_reserved_bytes": 8399093760,
+    "device_free_bytes": 7076249600,
+    "device_total_bytes": 12457410560
+  },
+  "visual_unchanged": true,
+  "reload": {
+    "saved": 504,
+    "bitwise_equal": 504,
+    "all_equal": true
+  },
+  "watchdog_max_reserved_gib": 7.822
+}

@@ -1,0 +1,27 @@
+
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/713 [00:00<01:16,  9.37it/s]
+Loading weights:   3%|▎         | 20/713 [00:00<00:06, 111.38it/s]
+Loading weights:   7%|▋         | 49/713 [00:00<00:03, 187.31it/s]
+Loading weights:  12%|█▏        | 82/713 [00:00<00:02, 238.84it/s]
+Loading weights:  16%|█▌        | 115/713 [00:00<00:02, 269.62it/s]
+Loading weights:  21%|██        | 148/713 [00:00<00:01, 286.61it/s]
+Loading weights:  26%|██▌       | 184/713 [00:00<00:01, 309.18it/s]
+Loading weights:  30%|███       | 215/713 [00:00<00:01, 308.37it/s]
+Loading weights:  35%|███▍      | 247/713 [00:00<00:01, 307.12it/s]
+Loading weights:  39%|███▉      | 279/713 [00:01<00:01, 309.79it/s]
+Loading weights:  44%|████▎     | 311/713 [00:01<00:01, 305.43it/s]
+Loading weights:  48%|████▊     | 342/713 [00:01<00:01, 299.85it/s]
+Loading weights:  52%|█████▏    | 373/713 [00:01<00:01, 293.33it/s]
+Loading weights:  63%|██████▎   | 452/713 [00:01<00:00, 435.91it/s]
+Loading weights:  96%|█████████▋| 688/713 [00:01<00:00, 991.64it/s]
+Loading weights: 100%|██████████| 713/713 [00:01<00:00, 448.74it/s]
+[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova_111267_111380 108s
+20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev_244399_244663 222s
+20200131-M-Australian_Open-SF-Dominic_Thiem-Alexander_Zverev_41372_41487 340s
+20210909-W-US_Open-SF-Emma_Raducanu-Maria_Sakkari_24740_24966 459s
+20200201-W-Australian_Open-F-Sofia_Kenin-Garbine_Muguruza_54959_55121 574s
+20210830-M-US_Open-R128-Stefanos_Tsitsipas-Andy_Murray_199713_200106 689s
+20190124-M-Australian_Open-SF-Stefanos_Tsitsipas-Rafael_Nadal_81577_81704 801s
+20220909-M-US_Open-SF-Casper_Ruud-Karen_Khachanov_199600_199823 920s

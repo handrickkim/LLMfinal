@@ -1,0 +1,40 @@
+{
+ "id": "b97104a94cc7",
+ "type": "match",
+ "step": "error",
+ "original_name": "match-videos/조코비치.mp4",
+ "source": "server_library",
+ "video_abs": "$TENNIS_WORKSPACE/tennis-commentary/match-videos/조코비치.mp4",
+ "history": [
+  {
+   "step": "created",
+   "at": "09:42:28"
+  },
+  {
+   "step": "queued",
+   "at": "09:42:28"
+  },
+  {
+   "step": "validating",
+   "at": "09:42:28"
+  },
+  {
+   "step": "segmenting",
+   "at": "09:42:28"
+  },
+  {
+   "step": "error",
+   "at": "09:42:28"
+  }
+ ],
+ "video": {
+  "frames": 4556,
+  "fps": 30.0,
+  "duration": 151.87,
+  "width": 1314,
+  "height": 740,
+  "fourcc": "h264",
+  "browser_playable": true
+ },
+ "error": "처리 중 오류: ImportError"
+}

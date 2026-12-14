@@ -1,0 +1,1437 @@
+{
+ "source": "$TENNIS_WORKSPACE/tennis-commentary/match-videos/alcaraz-fritz/알카프리츠3SET.mp4",
+ "frames": 8947,
+ "duration": 298.2,
+ "method": "auto",
+ "chosen": "af",
+ "auto_choice": "af",
+ "rule_summary": {
+  "za": {
+   "segments": 0,
+   "plausible_len": 0,
+   "median_len_s": null,
+   "coverage": 0.0,
+   "overlaps": 0
+  },
+  "af": {
+   "segments": 28,
+   "plausible_len": 27,
+   "median_len_s": 5.8,
+   "coverage": 0.675,
+   "overlaps": 0
+  }
+ },
+ "rules": {
+  "za": "fullmatch segment_points 규칙(court_score)",
+  "af": "af-independent-eval segment_af_v2(점수판 신호 끔)"
+ },
+ "points": [
+  {
+   "point_id": "P001",
+   "set_key": "M",
+   "frame_window": [
+    70,
+    240
+   ],
+   "start_seconds": 2.333,
+   "end_seconds": 8.0,
+   "play_seconds": 5.67,
+   "shot_seconds": [
+    0.0,
+    8.0
+   ],
+   "start_moved_from": null,
+   "court_median": 0.439,
+   "nonwide_frac_before_trim": 0.29,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 8.567,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P002",
+   "set_key": "M",
+   "frame_window": [
+    257,
+    470
+   ],
+   "start_seconds": 8.567,
+   "end_seconds": 15.667,
+   "play_seconds": 7.1,
+   "shot_seconds": [
+    8.567,
+    15.667
+   ],
+   "start_moved_from": null,
+   "court_median": 0.532,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 19.533,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P003",
+   "set_key": "M",
+   "frame_window": [
+    586,
+    765
+   ],
+   "start_seconds": 19.533,
+   "end_seconds": 25.5,
+   "play_seconds": 5.97,
+   "shot_seconds": [
+    19.533,
+    25.5
+   ],
+   "start_moved_from": null,
+   "court_median": 0.53,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 26.967,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P004",
+   "set_key": "M",
+   "frame_window": [
+    809,
+    1253
+   ],
+   "start_seconds": 26.967,
+   "end_seconds": 41.767,
+   "play_seconds": 14.8,
+   "shot_seconds": [
+    26.967,
+    41.767
+   ],
+   "start_moved_from": null,
+   "court_median": 0.531,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 42.2,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P005",
+   "set_key": "M",
+   "frame_window": [
+    1266,
+    1428
+   ],
+   "start_seconds": 42.2,
+   "end_seconds": 47.6,
+   "play_seconds": 5.4,
+   "shot_seconds": [
+    42.2,
+    47.6
+   ],
+   "start_moved_from": null,
+   "court_median": 0.439,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 49.2,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P006",
+   "set_key": "M",
+   "frame_window": [
+    1476,
+    1764
+   ],
+   "start_seconds": 49.2,
+   "end_seconds": 58.8,
+   "play_seconds": 9.6,
+   "shot_seconds": [
+    49.2,
+    58.8
+   ],
+   "start_moved_from": null,
+   "court_median": 0.431,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 59.633,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P007",
+   "set_key": "M",
+   "frame_window": [
+    1789,
+    1910
+   ],
+   "start_seconds": 59.633,
+   "end_seconds": 63.667,
+   "play_seconds": 4.03,
+   "shot_seconds": [
+    59.633,
+    63.667
+   ],
+   "start_moved_from": null,
+   "court_median": 0.532,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 65.4,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P008",
+   "set_key": "M",
+   "frame_window": [
+    1962,
+    2090
+   ],
+   "start_seconds": 65.4,
+   "end_seconds": 69.667,
+   "play_seconds": 4.27,
+   "shot_seconds": [
+    65.4,
+    69.667
+   ],
+   "start_moved_from": null,
+   "court_median": 0.53,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 70.5,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P009",
+   "set_key": "M",
+   "frame_window": [
+    2115,
+    2561
+   ],
+   "start_seconds": 70.5,
+   "end_seconds": 85.367,
+   "play_seconds": 14.87,
+   "shot_seconds": [
+    70.5,
+    85.367
+   ],
+   "start_moved_from": null,
+   "court_median": 0.528,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 89.333,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P010",
+   "set_key": "M",
+   "frame_window": [
+    2680,
+    2793
+   ],
+   "start_seconds": 89.333,
+   "end_seconds": 93.1,
+   "play_seconds": 3.77,
+   "shot_seconds": [
+    89.333,
+    93.1
+   ],
+   "start_moved_from": null,
+   "court_median": 0.528,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 94.733,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P011",
+   "set_key": "M",
+   "frame_window": [
+    2842,
+    3038
+   ],
+   "start_seconds": 94.733,
+   "end_seconds": 101.267,
+   "play_seconds": 6.53,
+   "shot_seconds": [
+    94.733,
+    101.267
+   ],
+   "start_moved_from": null,
+   "court_median": 0.524,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 103.0,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P012",
+   "set_key": "M",
+   "frame_window": [
+    3090,
+    3219
+   ],
+   "start_seconds": 103.0,
+   "end_seconds": 107.3,
+   "play_seconds": 4.3,
+   "shot_seconds": [
+    103.0,
+    107.3
+   ],
+   "start_moved_from": null,
+   "court_median": 0.563,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 109.333,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P013",
+   "set_key": "M",
+   "frame_window": [
+    3280,
+    3399
+   ],
+   "start_seconds": 109.333,
+   "end_seconds": 113.3,
+   "play_seconds": 3.97,
+   "shot_seconds": [
+    109.333,
+    113.3
+   ],
+   "start_moved_from": null,
+   "court_median": 0.563,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 113.967,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P014",
+   "set_key": "M",
+   "frame_window": [
+    3419,
+    3545
+   ],
+   "start_seconds": 113.967,
+   "end_seconds": 118.167,
+   "play_seconds": 4.2,
+   "shot_seconds": [
+    113.967,
+    118.167
+   ],
+   "start_moved_from": null,
+   "court_median": 0.559,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 119.233,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P015",
+   "set_key": "M",
+   "frame_window": [
+    3577,
+    3686
+   ],
+   "start_seconds": 119.233,
+   "end_seconds": 122.867,
+   "play_seconds": 3.63,
+   "shot_seconds": [
+    119.233,
+    122.867
+   ],
+   "start_moved_from": null,
+   "court_median": 0.408,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 125.433,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P016",
+   "set_key": "M",
+   "frame_window": [
+    3763,
+    4182
+   ],
+   "start_seconds": 125.433,
+   "end_seconds": 139.4,
+   "play_seconds": 13.97,
+   "shot_seconds": [
+    125.433,
+    139.4
+   ],
+   "start_moved_from": null,
+   "court_median": 0.415,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 140.067,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P017",
+   "set_key": "M",
+   "frame_window": [
+    4202,
+    4757
+   ],
+   "start_seconds": 140.067,
+   "end_seconds": 158.567,
+   "play_seconds": 18.5,
+   "shot_seconds": [
+    140.067,
+    158.567
+   ],
+   "start_moved_from": null,
+   "court_median": 0.406,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 160.767,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P018",
+   "set_key": "M",
+   "frame_window": [
+    4823,
+    5020
+   ],
+   "start_seconds": 160.767,
+   "end_seconds": 167.333,
+   "play_seconds": 6.57,
+   "shot_seconds": [
+    160.767,
+    167.733
+   ],
+   "start_moved_from": null,
+   "court_median": 0.408,
+   "nonwide_frac_before_trim": 0.07,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 170.833,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P019",
+   "set_key": "M",
+   "frame_window": [
+    5125,
+    5413
+   ],
+   "start_seconds": 170.833,
+   "end_seconds": 180.433,
+   "play_seconds": 9.6,
+   "shot_seconds": [
+    170.833,
+    180.433
+   ],
+   "start_moved_from": null,
+   "court_median": 0.557,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 182.667,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P020",
+   "set_key": "M",
+   "frame_window": [
+    5480,
+    5612
+   ],
+   "start_seconds": 182.667,
+   "end_seconds": 187.067,
+   "play_seconds": 4.4,
+   "shot_seconds": [
+    182.667,
+    187.067
+   ],
+   "start_moved_from": null,
+   "court_median": 0.555,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 187.767,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P021",
+   "set_key": "M",
+   "frame_window": [
+    5633,
+    5800
+   ],
+   "start_seconds": 187.767,
+   "end_seconds": 193.333,
+   "play_seconds": 5.57,
+   "shot_seconds": [
+    187.767,
+    193.333
+   ],
+   "start_moved_from": null,
+   "court_median": 0.558,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 195.767,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P022",
+   "set_key": "M",
+   "frame_window": [
+    5873,
+    5958
+   ],
+   "start_seconds": 195.767,
+   "end_seconds": 198.6,
+   "play_seconds": 2.83,
+   "shot_seconds": [
+    195.767,
+    198.6
+   ],
+   "start_moved_from": null,
+   "court_median": 0.558,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "review",
+   "reasons": [
+    "R1 짧은 구간 2.83초"
+   ],
+   "post_end_seconds": 199.967,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P023",
+   "set_key": "M",
+   "frame_window": [
+    5999,
+    6364
+   ],
+   "start_seconds": 199.967,
+   "end_seconds": 212.133,
+   "play_seconds": 12.17,
+   "shot_seconds": [
+    199.967,
+    212.133
+   ],
+   "start_moved_from": null,
+   "court_median": 0.559,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 214.967,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P024",
+   "set_key": "M",
+   "frame_window": [
+    6449,
+    6694
+   ],
+   "start_seconds": 214.967,
+   "end_seconds": 223.133,
+   "play_seconds": 8.17,
+   "shot_seconds": [
+    214.967,
+    223.133
+   ],
+   "start_moved_from": null,
+   "court_median": 0.549,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 226.767,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P025",
+   "set_key": "M",
+   "frame_window": [
+    6803,
+    7070
+   ],
+   "start_seconds": 226.767,
+   "end_seconds": 235.667,
+   "play_seconds": 8.9,
+   "shot_seconds": [
+    226.767,
+    235.667
+   ],
+   "start_moved_from": null,
+   "court_median": 0.554,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 240.667,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P026",
+   "set_key": "M",
+   "frame_window": [
+    7220,
+    7311
+   ],
+   "start_seconds": 240.667,
+   "end_seconds": 243.7,
+   "play_seconds": 3.03,
+   "shot_seconds": [
+    240.667,
+    243.7
+   ],
+   "start_moved_from": null,
+   "court_median": 0.546,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 247.5,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P027",
+   "set_key": "M",
+   "frame_window": [
+    7425,
+    7533
+   ],
+   "start_seconds": 247.5,
+   "end_seconds": 251.1,
+   "play_seconds": 3.6,
+   "shot_seconds": [
+    247.5,
+    251.1
+   ],
+   "start_moved_from": null,
+   "court_median": 0.532,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 256.1,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P028",
+   "set_key": "M",
+   "frame_window": [
+    7703,
+    7884
+   ],
+   "start_seconds": 256.767,
+   "end_seconds": 262.8,
+   "play_seconds": 6.03,
+   "shot_seconds": [
+    256.767,
+    262.8
+   ],
+   "start_moved_from": null,
+   "court_median": 0.532,
+   "nonwide_frac_before_trim": 0.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "high",
+   "reasons": [],
+   "post_end_seconds": 267.8,
+   "origin": "auto"
+  },
+  {
+   "point_id": "P029",
+   "set_key": "M",
+   "frame_window": [
+    8862,
+    8947
+   ],
+   "start_seconds": 295.4,
+   "end_seconds": 298.233,
+   "play_seconds": 2.83,
+   "shot_seconds": [
+    295.4,
+    298.233
+   ],
+   "start_moved_from": null,
+   "court_median": 0.689,
+   "nonwide_frac_before_trim": 1.0,
+   "scoreboard_absent_frac": 0.0,
+   "split_suggestions": [],
+   "confidence": "excluded",
+   "reasons": [
+    "M1 와이드 화면 아님(클로즈업·리플레이 각도 100%) — v1 은 코트색만으로 후보였음",
+    "R1 짧은 구간 2.83초"
+   ],
+   "post_end_seconds": 298.233,
+   "origin": "auto"
+  }
+ ],
+ "all_rules": {
+  "za": [],
+  "af": [
+   {
+    "point_id": "P001",
+    "set_key": "M",
+    "frame_window": [
+     70,
+     240
+    ],
+    "start_seconds": 2.333,
+    "end_seconds": 8.0,
+    "play_seconds": 5.67,
+    "shot_seconds": [
+     0.0,
+     8.0
+    ],
+    "start_moved_from": null,
+    "court_median": 0.439,
+    "nonwide_frac_before_trim": 0.29,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 8.567,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P002",
+    "set_key": "M",
+    "frame_window": [
+     257,
+     470
+    ],
+    "start_seconds": 8.567,
+    "end_seconds": 15.667,
+    "play_seconds": 7.1,
+    "shot_seconds": [
+     8.567,
+     15.667
+    ],
+    "start_moved_from": null,
+    "court_median": 0.532,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 19.533,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P003",
+    "set_key": "M",
+    "frame_window": [
+     586,
+     765
+    ],
+    "start_seconds": 19.533,
+    "end_seconds": 25.5,
+    "play_seconds": 5.97,
+    "shot_seconds": [
+     19.533,
+     25.5
+    ],
+    "start_moved_from": null,
+    "court_median": 0.53,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 26.967,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P004",
+    "set_key": "M",
+    "frame_window": [
+     809,
+     1253
+    ],
+    "start_seconds": 26.967,
+    "end_seconds": 41.767,
+    "play_seconds": 14.8,
+    "shot_seconds": [
+     26.967,
+     41.767
+    ],
+    "start_moved_from": null,
+    "court_median": 0.531,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 42.2,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P005",
+    "set_key": "M",
+    "frame_window": [
+     1266,
+     1428
+    ],
+    "start_seconds": 42.2,
+    "end_seconds": 47.6,
+    "play_seconds": 5.4,
+    "shot_seconds": [
+     42.2,
+     47.6
+    ],
+    "start_moved_from": null,
+    "court_median": 0.439,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 49.2,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P006",
+    "set_key": "M",
+    "frame_window": [
+     1476,
+     1764
+    ],
+    "start_seconds": 49.2,
+    "end_seconds": 58.8,
+    "play_seconds": 9.6,
+    "shot_seconds": [
+     49.2,
+     58.8
+    ],
+    "start_moved_from": null,
+    "court_median": 0.431,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 59.633,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P007",
+    "set_key": "M",
+    "frame_window": [
+     1789,
+     1910
+    ],
+    "start_seconds": 59.633,
+    "end_seconds": 63.667,
+    "play_seconds": 4.03,
+    "shot_seconds": [
+     59.633,
+     63.667
+    ],
+    "start_moved_from": null,
+    "court_median": 0.532,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 65.4,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P008",
+    "set_key": "M",
+    "frame_window": [
+     1962,
+     2090
+    ],
+    "start_seconds": 65.4,
+    "end_seconds": 69.667,
+    "play_seconds": 4.27,
+    "shot_seconds": [
+     65.4,
+     69.667
+    ],
+    "start_moved_from": null,
+    "court_median": 0.53,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 70.5,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P009",
+    "set_key": "M",
+    "frame_window": [
+     2115,
+     2561
+    ],
+    "start_seconds": 70.5,
+    "end_seconds": 85.367,
+    "play_seconds": 14.87,
+    "shot_seconds": [
+     70.5,
+     85.367
+    ],
+    "start_moved_from": null,
+    "court_median": 0.528,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 89.333,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P010",
+    "set_key": "M",
+    "frame_window": [
+     2680,
+     2793
+    ],
+    "start_seconds": 89.333,
+    "end_seconds": 93.1,
+    "play_seconds": 3.77,
+    "shot_seconds": [
+     89.333,
+     93.1
+    ],
+    "start_moved_from": null,
+    "court_median": 0.528,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 94.733,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P011",
+    "set_key": "M",
+    "frame_window": [
+     2842,
+     3038
+    ],
+    "start_seconds": 94.733,
+    "end_seconds": 101.267,
+    "play_seconds": 6.53,
+    "shot_seconds": [
+     94.733,
+     101.267
+    ],
+    "start_moved_from": null,
+    "court_median": 0.524,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 103.0,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P012",
+    "set_key": "M",
+    "frame_window": [
+     3090,
+     3219
+    ],
+    "start_seconds": 103.0,
+    "end_seconds": 107.3,
+    "play_seconds": 4.3,
+    "shot_seconds": [
+     103.0,
+     107.3
+    ],
+    "start_moved_from": null,
+    "court_median": 0.563,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 109.333,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P013",
+    "set_key": "M",
+    "frame_window": [
+     3280,
+     3399
+    ],
+    "start_seconds": 109.333,
+    "end_seconds": 113.3,
+    "play_seconds": 3.97,
+    "shot_seconds": [
+     109.333,
+     113.3
+    ],
+    "start_moved_from": null,
+    "court_median": 0.563,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 113.967,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P014",
+    "set_key": "M",
+    "frame_window": [
+     3419,
+     3545
+    ],
+    "start_seconds": 113.967,
+    "end_seconds": 118.167,
+    "play_seconds": 4.2,
+    "shot_seconds": [
+     113.967,
+     118.167
+    ],
+    "start_moved_from": null,
+    "court_median": 0.559,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 119.233,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P015",
+    "set_key": "M",
+    "frame_window": [
+     3577,
+     3686
+    ],
+    "start_seconds": 119.233,
+    "end_seconds": 122.867,
+    "play_seconds": 3.63,
+    "shot_seconds": [
+     119.233,
+     122.867
+    ],
+    "start_moved_from": null,
+    "court_median": 0.408,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 125.433,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P016",
+    "set_key": "M",
+    "frame_window": [
+     3763,
+     4182
+    ],
+    "start_seconds": 125.433,
+    "end_seconds": 139.4,
+    "play_seconds": 13.97,
+    "shot_seconds": [
+     125.433,
+     139.4
+    ],
+    "start_moved_from": null,
+    "court_median": 0.415,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 140.067,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P017",
+    "set_key": "M",
+    "frame_window": [
+     4202,
+     4757
+    ],
+    "start_seconds": 140.067,
+    "end_seconds": 158.567,
+    "play_seconds": 18.5,
+    "shot_seconds": [
+     140.067,
+     158.567
+    ],
+    "start_moved_from": null,
+    "court_median": 0.406,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 160.767,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P018",
+    "set_key": "M",
+    "frame_window": [
+     4823,
+     5020
+    ],
+    "start_seconds": 160.767,
+    "end_seconds": 167.333,
+    "play_seconds": 6.57,
+    "shot_seconds": [
+     160.767,
+     167.733
+    ],
+    "start_moved_from": null,
+    "court_median": 0.408,
+    "nonwide_frac_before_trim": 0.07,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 170.833,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P019",
+    "set_key": "M",
+    "frame_window": [
+     5125,
+     5413
+    ],
+    "start_seconds": 170.833,
+    "end_seconds": 180.433,
+    "play_seconds": 9.6,
+    "shot_seconds": [
+     170.833,
+     180.433
+    ],
+    "start_moved_from": null,
+    "court_median": 0.557,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 182.667,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P020",
+    "set_key": "M",
+    "frame_window": [
+     5480,
+     5612
+    ],
+    "start_seconds": 182.667,
+    "end_seconds": 187.067,
+    "play_seconds": 4.4,
+    "shot_seconds": [
+     182.667,
+     187.067
+    ],
+    "start_moved_from": null,
+    "court_median": 0.555,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 187.767,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P021",
+    "set_key": "M",
+    "frame_window": [
+     5633,
+     5800
+    ],
+    "start_seconds": 187.767,
+    "end_seconds": 193.333,
+    "play_seconds": 5.57,
+    "shot_seconds": [
+     187.767,
+     193.333
+    ],
+    "start_moved_from": null,
+    "court_median": 0.558,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 195.767,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P022",
+    "set_key": "M",
+    "frame_window": [
+     5873,
+     5958
+    ],
+    "start_seconds": 195.767,
+    "end_seconds": 198.6,
+    "play_seconds": 2.83,
+    "shot_seconds": [
+     195.767,
+     198.6
+    ],
+    "start_moved_from": null,
+    "court_median": 0.558,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "review",
+    "reasons": [
+     "R1 짧은 구간 2.83초"
+    ],
+    "post_end_seconds": 199.967,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P023",
+    "set_key": "M",
+    "frame_window": [
+     5999,
+     6364
+    ],
+    "start_seconds": 199.967,
+    "end_seconds": 212.133,
+    "play_seconds": 12.17,
+    "shot_seconds": [
+     199.967,
+     212.133
+    ],
+    "start_moved_from": null,
+    "court_median": 0.559,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 214.967,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P024",
+    "set_key": "M",
+    "frame_window": [
+     6449,
+     6694
+    ],
+    "start_seconds": 214.967,
+    "end_seconds": 223.133,
+    "play_seconds": 8.17,
+    "shot_seconds": [
+     214.967,
+     223.133
+    ],
+    "start_moved_from": null,
+    "court_median": 0.549,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 226.767,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P025",
+    "set_key": "M",
+    "frame_window": [
+     6803,
+     7070
+    ],
+    "start_seconds": 226.767,
+    "end_seconds": 235.667,
+    "play_seconds": 8.9,
+    "shot_seconds": [
+     226.767,
+     235.667
+    ],
+    "start_moved_from": null,
+    "court_median": 0.554,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 240.667,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P026",
+    "set_key": "M",
+    "frame_window": [
+     7220,
+     7311
+    ],
+    "start_seconds": 240.667,
+    "end_seconds": 243.7,
+    "play_seconds": 3.03,
+    "shot_seconds": [
+     240.667,
+     243.7
+    ],
+    "start_moved_from": null,
+    "court_median": 0.546,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 247.5,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P027",
+    "set_key": "M",
+    "frame_window": [
+     7425,
+     7533
+    ],
+    "start_seconds": 247.5,
+    "end_seconds": 251.1,
+    "play_seconds": 3.6,
+    "shot_seconds": [
+     247.5,
+     251.1
+    ],
+    "start_moved_from": null,
+    "court_median": 0.532,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 256.1,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P028",
+    "set_key": "M",
+    "frame_window": [
+     7703,
+     7884
+    ],
+    "start_seconds": 256.767,
+    "end_seconds": 262.8,
+    "play_seconds": 6.03,
+    "shot_seconds": [
+     256.767,
+     262.8
+    ],
+    "start_moved_from": null,
+    "court_median": 0.532,
+    "nonwide_frac_before_trim": 0.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "high",
+    "reasons": [],
+    "post_end_seconds": 267.8,
+    "origin": "auto"
+   },
+   {
+    "point_id": "P029",
+    "set_key": "M",
+    "frame_window": [
+     8862,
+     8947
+    ],
+    "start_seconds": 295.4,
+    "end_seconds": 298.233,
+    "play_seconds": 2.83,
+    "shot_seconds": [
+     295.4,
+     298.233
+    ],
+    "start_moved_from": null,
+    "court_median": 0.689,
+    "nonwide_frac_before_trim": 1.0,
+    "scoreboard_absent_frac": 0.0,
+    "split_suggestions": [],
+    "confidence": "excluded",
+    "reasons": [
+     "M1 와이드 화면 아님(클로즈업·리플레이 각도 100%) — v1 은 코트색만으로 후보였음",
+     "R1 짧은 구간 2.83초"
+    ],
+    "post_end_seconds": 298.233,
+    "origin": "auto"
+   }
+  ]
+ }
+}

@@ -1,0 +1,343 @@
+{
+ "source": "$TENNIS_WORKSPACE/tennis-commentary/match-videos/조코비치.mp4",
+ "frames": 4556,
+ "duration": 151.83333333333334,
+ "method": "auto",
+ "chosen": "za",
+ "auto_choice": "za",
+ "rule_summary": {
+  "za": {
+   "segments": 11,
+   "plausible_len": 10,
+   "median_len_s": 7.9,
+   "coverage": 0.783,
+   "overlaps": 0
+  },
+  "af": {
+   "segments": 0,
+   "plausible_len": 0,
+   "median_len_s": null,
+   "coverage": 0.0,
+   "overlaps": 0
+  }
+ },
+ "rules": {
+  "za": "fullmatch segment_points 규칙(court_score)",
+  "af": "af-independent-eval segment_af_v2(점수판 신호 끔)"
+ },
+ "points": [
+  {
+   "frame_window": [
+    50,
+    183
+   ],
+   "start_seconds": 1.667,
+   "end_seconds": 6.1,
+   "play_seconds": 4.43,
+   "post_end_seconds": 7.9,
+   "confidence": "high",
+   "reasons": [],
+   "point_id": "P001",
+   "origin": "auto"
+  },
+  {
+   "frame_window": [
+    237,
+    326
+   ],
+   "start_seconds": 7.9,
+   "end_seconds": 10.867,
+   "play_seconds": 2.97,
+   "post_end_seconds": 14.6,
+   "confidence": "high",
+   "reasons": [],
+   "point_id": "P002",
+   "origin": "auto"
+  },
+  {
+   "frame_window": [
+    438,
+    1419
+   ],
+   "start_seconds": 14.6,
+   "end_seconds": 47.3,
+   "play_seconds": 32.7,
+   "post_end_seconds": 51.233,
+   "confidence": "high",
+   "reasons": [],
+   "point_id": "P003",
+   "origin": "auto"
+  },
+  {
+   "frame_window": [
+    1537,
+    1756
+   ],
+   "start_seconds": 51.233,
+   "end_seconds": 58.533,
+   "play_seconds": 7.3,
+   "post_end_seconds": 60.5,
+   "confidence": "high",
+   "reasons": [],
+   "point_id": "P004",
+   "origin": "auto"
+  },
+  {
+   "frame_window": [
+    1815,
+    2345
+   ],
+   "start_seconds": 60.5,
+   "end_seconds": 78.167,
+   "play_seconds": 17.67,
+   "post_end_seconds": 79.267,
+   "confidence": "high",
+   "reasons": [],
+   "point_id": "P005",
+   "origin": "auto"
+  },
+  {
+   "frame_window": [
+    2378,
+    2615
+   ],
+   "start_seconds": 79.267,
+   "end_seconds": 87.167,
+   "play_seconds": 7.9,
+   "post_end_seconds": 92.167,
+   "confidence": "high",
+   "reasons": [],
+   "point_id": "P006",
+   "origin": "auto"
+  },
+  {
+   "frame_window": [
+    2806,
+    3042
+   ],
+   "start_seconds": 93.533,
+   "end_seconds": 101.4,
+   "play_seconds": 7.87,
+   "post_end_seconds": 101.4,
+   "confidence": "high",
+   "reasons": [],
+   "point_id": "P007",
+   "origin": "auto"
+  },
+  {
+   "frame_window": [
+    3042,
+    3296
+   ],
+   "start_seconds": 101.4,
+   "end_seconds": 109.867,
+   "play_seconds": 8.47,
+   "post_end_seconds": 114.867,
+   "confidence": "high",
+   "reasons": [],
+   "point_id": "P008",
+   "origin": "auto"
+  },
+  {
+   "frame_window": [
+    3477,
+    3727
+   ],
+   "start_seconds": 115.9,
+   "end_seconds": 124.233,
+   "play_seconds": 8.33,
+   "post_end_seconds": 126.167,
+   "confidence": "high",
+   "reasons": [],
+   "point_id": "P009",
+   "origin": "auto"
+  },
+  {
+   "frame_window": [
+    3785,
+    4292
+   ],
+   "start_seconds": 126.167,
+   "end_seconds": 143.067,
+   "play_seconds": 16.9,
+   "post_end_seconds": 147.467,
+   "confidence": "high",
+   "reasons": [],
+   "point_id": "P010",
+   "origin": "auto"
+  },
+  {
+   "frame_window": [
+    4424,
+    4556
+   ],
+   "start_seconds": 147.467,
+   "end_seconds": 151.867,
+   "play_seconds": 4.4,
+   "post_end_seconds": 151.867,
+   "confidence": "high",
+   "reasons": [],
+   "point_id": "P011",
+   "origin": "auto"
+  }
+ ],
+ "all_rules": {
+  "za": [
+   {
+    "frame_window": [
+     50,
+     183
+    ],
+    "start_seconds": 1.667,
+    "end_seconds": 6.1,
+    "play_seconds": 4.43,
+    "post_end_seconds": 7.9,
+    "confidence": "high",
+    "reasons": [],
+    "point_id": "P001",
+    "origin": "auto"
+   },
+   {
+    "frame_window": [
+     237,
+     326
+    ],
+    "start_seconds": 7.9,
+    "end_seconds": 10.867,
+    "play_seconds": 2.97,
+    "post_end_seconds": 14.6,
+    "confidence": "high",
+    "reasons": [],
+    "point_id": "P002",
+    "origin": "auto"
+   },
+   {
+    "frame_window": [
+     438,
+     1419
+    ],
+    "start_seconds": 14.6,
+    "end_seconds": 47.3,
+    "play_seconds": 32.7,
+    "post_end_seconds": 51.233,
+    "confidence": "high",
+    "reasons": [],
+    "point_id": "P003",
+    "origin": "auto"
+   },
+   {
+    "frame_window": [
+     1537,
+     1756
+    ],
+    "start_seconds": 51.233,
+    "end_seconds": 58.533,
+    "play_seconds": 7.3,
+    "post_end_seconds": 60.5,
+    "confidence": "high",
+    "reasons": [],
+    "point_id": "P004",
+    "origin": "auto"
+   },
+   {
+    "frame_window": [
+     1815,
+     2345
+    ],
+    "start_seconds": 60.5,
+    "end_seconds": 78.167,
+    "play_seconds": 17.67,
+    "post_end_seconds": 79.267,
+    "confidence": "high",
+    "reasons": [],
+    "point_id": "P005",
+    "origin": "auto"
+   },
+   {
+    "frame_window": [
+     2378,
+     2615
+    ],
+    "start_seconds": 79.267,
+    "end_seconds": 87.167,
+    "play_seconds": 7.9,
+    "post_end_seconds": 92.167,
+    "confidence": "high",
+    "reasons": [],
+    "point_id": "P006",
+    "origin": "auto"
+   },
+   {
+    "frame_window": [
+     2806,
+     3042
+    ],
+    "start_seconds": 93.533,
+    "end_seconds": 101.4,
+    "play_seconds": 7.87,
+    "post_end_seconds": 101.4,
+    "confidence": "high",
+    "reasons": [],
+    "point_id": "P007",
+    "origin": "auto"
+   },
+   {
+    "frame_window": [
+     3042,
+     3296
+    ],
+    "start_seconds": 101.4,
+    "end_seconds": 109.867,
+    "play_seconds": 8.47,
+    "post_end_seconds": 114.867,
+    "confidence": "high",
+    "reasons": [],
+    "point_id": "P008",
+    "origin": "auto"
+   },
+   {
+    "frame_window": [
+     3477,
+     3727
+    ],
+    "start_seconds": 115.9,
+    "end_seconds": 124.233,
+    "play_seconds": 8.33,
+    "post_end_seconds": 126.167,
+    "confidence": "high",
+    "reasons": [],
+    "point_id": "P009",
+    "origin": "auto"
+   },
+   {
+    "frame_window": [
+     3785,
+     4292
+    ],
+    "start_seconds": 126.167,
+    "end_seconds": 143.067,
+    "play_seconds": 16.9,
+    "post_end_seconds": 147.467,
+    "confidence": "high",
+    "reasons": [],
+    "point_id": "P010",
+    "origin": "auto"
+   },
+   {
+    "frame_window": [
+     4424,
+     4556
+    ],
+    "start_seconds": 147.467,
+    "end_seconds": 151.867,
+    "play_seconds": 4.4,
+    "post_end_seconds": 151.867,
+    "confidence": "high",
+    "reasons": [],
+    "point_id": "P011",
+    "origin": "auto"
+   }
+  ],
+  "af": []
+ }
+}
