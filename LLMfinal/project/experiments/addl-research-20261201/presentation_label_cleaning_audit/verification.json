@@ -1,0 +1,140 @@
+{
+ "inputs_sha256": {
+  "r1_train": "29e13f1213864f1f82c64a201a501bb3970cdc077b22c9f8d92af8ef0836eb18",
+  "s2_train": "2b1a383fc184f8444b02b02e8bc09149bb4700960810ea115f671d61b9590a94",
+  "s2_changes": "9750eece59b16dc7727a097d028df2afe6893de0c0aa2f260264f154f00cd271",
+  "s2_precheck": "0b33d366f2b6645c7985bcb57648f447fc72c8b0e4869e9ad68b06ffa85a6791",
+  "refine_csv": "97cfab8eb7dfafe057d775f2ce13368418bd91c08e3e8f6c5f0a40d28f3722c4",
+  "human24": "5d9c72bcb0095cd328f3a6d0140dc70a4c26ab360545673e6d7bfd31d8cddccb",
+  "mismatch_csv": "444b63613ee436462d60c8187e90b15d919aec3cb2e8ef816b2100f6b67e9304",
+  "B_train": "77a1e9466385c159a2de4be163a3c811c822238c0bc4720fa009c0744d5ce5b2",
+  "r1/e1": "21a8e233476fbb0c3425d289aaf1bbf3049f3e9884246aa9dd2682c9063c4e03",
+  "r1/e2": "b46343a77b08832490f2f7852ed2f2d131aa4764ecbdaced82bd70814d9af1b7",
+  "s2/e1": "3e084c4ff3de6b4bf0f6b679001aba05ff7b190b3b332a84d744cc988ea275f8",
+  "s2/e2": "77c788bb8ea4bfc8e23824a696d444cae338d8edf9039ffe46b9aaecf82021a0"
+ },
+ "counts": {
+  "r1_train": 3113,
+  "s2_train": 2997,
+  "excluded": 116,
+  "relabeled": 9,
+  "r1_minus_s2_equals_excluded": true,
+  "s2_minus_r1": 0,
+  "s2_target_changed": 9,
+  "excluded_by_action": {
+   "mismatch_exclude_pending": 75,
+   "pattern_relabel_pending": 39,
+   "H_excluded": 2
+  },
+  "excluded_orig_role": {
+   "returner": 51,
+   "server": 65
+  },
+  "excluded_matches": 74,
+  "candidate_actions_all": {
+   "H_confirmed_keep": 13,
+   "pattern_relabel_pending": 39,
+   "mismatch_exclude_pending": 75,
+   "H_confirmed_relabel": 9,
+   "H_excluded": 2
+  },
+  "r1_A_ne_C": 126
+ },
+ "excluded_subtype_by_action": {
+  "mismatch_exclude_pending": {
+   "rally_error_no_bounce": 14,
+   "double_fault": 3,
+   "rally_winner": 27,
+   "return_error": 12,
+   "return_winner": 5,
+   "rally_error_out": 3,
+   "ace_or_service_winner": 2,
+   "rally_error_bounce_in": 8,
+   "rally_error_net": 1
+  },
+  "pattern_relabel_pending": {
+   "rally_winner": 29,
+   "rally_error_bounce_in": 10
+  },
+  "H_excluded": {
+   "rally_error_no_bounce": 1,
+   "double_fault": 1
+  }
+ },
+ "excluded_evidence": {
+  "no_annotation_evidence": 69,
+  "winner_but_bounce_out": 17,
+  "": 2,
+  "neighbor_score_jump": 6,
+  "error_but_bounce_in_court": 18,
+  "clip_ends_<0.6s_after_last_hit": 3,
+  "winner_but_bounce_own_side": 1
+ },
+ "B": {
+  "n": 6442,
+  "r1_all_in_B": true,
+  "r1_target_same_in_B": 3113,
+  "excluded_116_in_B": 116,
+  "relabel9_B_has_original": 9,
+  "relabel9_B_has_corrected": 0
+ },
+ "val340": {
+  "r1/e1": {
+   "n": 340,
+   "winner_acc": 0.6941,
+   "winner_macro_f1": 0.6126,
+   "receiver_recall": 0.3571,
+   "server_acc": 0.9853,
+   "shot_count_acc": 0.6647,
+   "last_shot_acc": 0.5706,
+   "end_phase_acc": 0.9324,
+   "point_winner_acc": 0.6941,
+   "all5_exact": 0.3088,
+   "all5_exact_n": 105
+  },
+  "r1/e2": {
+   "n": 340,
+   "winner_acc": 0.7118,
+   "winner_macro_f1": 0.6324,
+   "receiver_recall": 0.375,
+   "server_acc": 0.9971,
+   "shot_count_acc": 0.6382,
+   "last_shot_acc": 0.5794,
+   "end_phase_acc": 0.9647,
+   "point_winner_acc": 0.7118,
+   "all5_exact": 0.2971,
+   "all5_exact_n": 101
+  },
+  "s2/e1": {
+   "n": 340,
+   "winner_acc": 0.6441,
+   "winner_macro_f1": 0.5944,
+   "receiver_recall": 0.4464,
+   "server_acc": 0.9882,
+   "shot_count_acc": 0.6824,
+   "last_shot_acc": 0.6,
+   "end_phase_acc": 0.95,
+   "point_winner_acc": 0.6441,
+   "all5_exact": 0.3176,
+   "all5_exact_n": 108
+  },
+  "s2/e2": {
+   "n": 340,
+   "winner_acc": 0.7118,
+   "winner_macro_f1": 0.6692,
+   "receiver_recall": 0.5357,
+   "server_acc": 0.9941,
+   "shot_count_acc": 0.6941,
+   "last_shot_acc": 0.5941,
+   "end_phase_acc": 0.95,
+   "point_winner_acc": 0.7118,
+   "all5_exact": 0.3147,
+   "all5_exact_n": 107
+  }
+ },
+ "mcnemar_winner_r1e2_vs_s2e2": {
+  "r1_only": 32,
+  "s2_only": 32,
+  "exact_p": 1
+ }
+}

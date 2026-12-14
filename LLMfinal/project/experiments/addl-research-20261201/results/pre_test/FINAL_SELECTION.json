@@ -1,0 +1,216 @@
+{
+ "system": "B_s42/epoch2",
+ "model_name": "B_s42_e2",
+ "approved_by_user": true,
+ "approved_at": "2026-12-04T02:05:56+09:00",
+ "test_B_opened": false,
+ "selected_at": "2026-12-03 17:17:48",
+ "rule": "PROTOCOL.md §4 (val-B 득점자 Macro-F1, 허용 범위, 개선 조건, 동점 규칙)",
+ "reason": "개선 조건 충족 1개 중 Macro-F1 최고",
+ "threshold": 0.05920000000000003,
+ "reference": "A_s42_e2",
+ "base_model": {
+  "id": "Qwen/Qwen3-VL-4B-Instruct",
+  "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "quantization": "NF4 double quant, bf16 compute (QLoRA r16 α32)"
+ },
+ "inference": {
+  "prompt": "PROMPT5 (train.PROMPT5)",
+  "frames": "variable16 (frame_manifest)",
+  "decoding": "greedy, max_new_tokens=64",
+  "commentary": "bridge_v2 배포 설정(포/백 uncertain)"
+ },
+ "candidates": [
+  {
+   "model": "A_s42_e1",
+   "winner_macro_f1": 0.6081,
+   "diff_vs_ref": -0.0169,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    -0.056,
+    0.0288
+   ],
+   "mcnemar_p": 0.1797,
+   "tolerance_pass": false,
+   "tolerance_fail": [
+    "득점자 Acc ≥ 기준−1.5%p"
+   ],
+   "official_improvement": false
+  },
+  {
+   "model": "A_s42_e2",
+   "winner_macro_f1": 0.625,
+   "diff_vs_ref": 0.0,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": null,
+   "mcnemar_p": null,
+   "tolerance_pass": true,
+   "tolerance_fail": [],
+   "official_improvement": false
+  },
+  {
+   "model": "A_s43_e1",
+   "winner_macro_f1": 0.5796,
+   "diff_vs_ref": -0.0454,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    -0.1129,
+    0.0178
+   ],
+   "mcnemar_p": 0.0002,
+   "tolerance_pass": false,
+   "tolerance_fail": [
+    "득점자 Acc ≥ 기준−1.5%p"
+   ],
+   "official_improvement": false
+  },
+  {
+   "model": "A_s43_e2",
+   "winner_macro_f1": 0.5658,
+   "diff_vs_ref": -0.0592,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    -0.0992,
+    -0.0187
+   ],
+   "mcnemar_p": 0.0,
+   "tolerance_pass": false,
+   "tolerance_fail": [
+    "득점자 Acc ≥ 기준−1.5%p",
+    "해설 사실 ≥ 기준−2.0%p"
+   ],
+   "official_improvement": false
+  },
+  {
+   "model": "B_s42_e1",
+   "winner_macro_f1": 0.5546,
+   "diff_vs_ref": -0.0704,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    -0.1144,
+    -0.0288
+   ],
+   "mcnemar_p": 0.0157,
+   "tolerance_pass": false,
+   "tolerance_fail": [
+    "득점자 Acc ≥ 기준−1.5%p",
+    "서버 식별 ≥ 0.98"
+   ],
+   "official_improvement": false
+  },
+  {
+   "model": "B_s42_e2",
+   "winner_macro_f1": 0.7044,
+   "diff_vs_ref": 0.0794,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    0.0372,
+    0.1194
+   ],
+   "mcnemar_p": 0.0568,
+   "tolerance_pass": true,
+   "tolerance_fail": [],
+   "official_improvement": true
+  },
+  {
+   "model": "D_s42_e1",
+   "winner_macro_f1": 0.6418,
+   "diff_vs_ref": 0.0168,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    -0.0163,
+    0.0483
+   ],
+   "mcnemar_p": 0.6173,
+   "tolerance_pass": true,
+   "tolerance_fail": [],
+   "official_improvement": false
+  },
+  {
+   "model": "B_s43_e1",
+   "winner_macro_f1": 0.5659,
+   "diff_vs_ref": -0.0591,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    -0.095,
+    -0.0207
+   ],
+   "mcnemar_p": 0.0001,
+   "tolerance_pass": false,
+   "tolerance_fail": [
+    "득점자 Acc ≥ 기준−1.5%p"
+   ],
+   "official_improvement": false
+  },
+  {
+   "model": "B_s43_e2",
+   "winner_macro_f1": 0.6801,
+   "diff_vs_ref": 0.0551,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    0.0207,
+    0.0953
+   ],
+   "mcnemar_p": 0.7611,
+   "tolerance_pass": true,
+   "tolerance_fail": [],
+   "official_improvement": false
+  },
+  {
+   "model": "D_s43_e1",
+   "winner_macro_f1": 0.6678,
+   "diff_vs_ref": 0.0428,
+   "threshold": 0.05920000000000003,
+   "ci95(compare_models)": [
+    -0.0042,
+    0.0895
+   ],
+   "mcnemar_p": 0.4321,
+   "tolerance_pass": false,
+   "tolerance_fail": [
+    "득점자 Acc ≥ 기준−1.5%p"
+   ],
+   "official_improvement": false
+  }
+ ],
+ "service_score_rank(탐색, 선정 근거 아님)": {
+  "D_s42_e1": 1,
+  "B_s42_e2": 2,
+  "D_s43_e1": 3,
+  "B_s43_e2": 4,
+  "A_s42_e1": 5,
+  "B_s43_e1": 6,
+  "A_s42_e2": 7,
+  "A_s43_e1": 8,
+  "B_s42_e1": 9,
+  "A_s43_e2": 10
+ },
+ "service_top(탐색)": "D_s42_e1",
+ "exploratory_excluded": [
+  "L1(학습률 일정)",
+  "G0(영상 의존성)",
+  "B·D 결합",
+  "해설 생략 정책 분석",
+  "분석 전용 중간 체크포인트(@step)",
+  "C(건너뜀)"
+ ],
+ "no_reselection_on_test_B": true,
+ "sha256": {
+  "addl-research-20261201/B/runs/B_s42/adapters/epoch2/adapter_model.safetensors": "1a6fd43cc800714b8d8d44c8d2fd7713edb24bb5dc5dc622b7997d6671049d00",
+  "addl-research-20261201/B/runs/B_s42/adapters/epoch2/adapter_config.json": "0a8f7bc81c1dc46fffe8b187d56c937ac488babc0602b5b45fa7fc97cdbc8273",
+  "tennisvl-qlora-20261128/scripts/evaluate.py": "3f05f499cbf625c2fed4d0628f105a50dd51c373ef11b95cc37e03abc702e5bd",
+  "tennisvl-qlora-20261128/scripts/train.py": "cd55fec9581f40b172777deb490d3cd9ab0ad252e8bccd85033bbdc3ef2b927a",
+  "multimodal-core3-20261122/core3_fold.py": "752d08bc94d2ac4c9b04bc9a95860a4e8e0e2c63eb9daa52fcd7d98297c9ede6",
+  "finetune-20261121-d9de859ba5/common.py": "9715d95b558c3a2fe0f78d8f9248c6248f4be5299ee82799f0bcabc4cfa5c1f8",
+  "commentary-bridge-tvl-20261128/bridge.py": "c805993a44cd818a20e3f31b0c12e6f1297f355941aee04f7c2ce0739cb18b82",
+  "tennisvl-commentary-bridge-v2-20261128/bridge_v2.py": "e26c3aaaab9af6c27284e423423e06b99a9c43d4fd659ac094e6c4e27b6a1e2d",
+  "addl-research-20261201/scripts/pre_test/commentary_policy_eval.py": "a7c8524954375f1de62bdf9a1218f17067693eaef144037f64fd465e3f6107a9",
+  "addl-research-20261201/results/pre_test/COMMENTARY_POLICY_FREEZE.md": "ee2ae8db2fe7db7640d79602cf1f244e5a6dc5c0f44172407c9bad5493ea00f9",
+  "addl-research-20261201/scripts/pre_test/run_testB_final.py": "7a1fc14a34ccc23047ddf508e49cccf56bc757d61f5f680a76329ed7c306447d",
+  "addl-research-20261201/scripts/compare_models.py": "c80e78b2ff67483de2f3a6cbbf845884657f7720340c3529593c7f80965e16c0",
+  "addl-research-20261201/protocol/PROTOCOL.md": "7da9b32fcd75402ca491ce6fe7e12f0604a0f05582ecf130ca68e05fdd48e9ed",
+  "addl-research-20261201/protocol/test_B_ids.jsonl": "c97aba245fd48d3899622a6453cfd76fe3ce0973fe3e96c569702b20f5ba6a46",
+  "addl-research-20261201/pool/data/frame_manifest.json": "c8a322d02385fccd93fc3139d37b8d89505d368f59a9d3870fdd4517c1309896"
+ },
+ "approval_note": "사용자 승인(12-04 메시지): B_s42_e2 공식 최종 모델 승인, test-B 1회 실행 승인(B_s42/epoch2,r1/epoch2). test-B 결과로 재선정·추가 학습·프롬프트 수정 금지. 원본: FINAL_SELECTION.pre_approval.json"
+}

@@ -1,0 +1,117 @@
+﻿clip_id,action,orig_point_winner,orig_role,A_rule,C_score,C_status,subtype,evidence,in_B
+20190122-M-Australian_Open-QF-Rafael_Nadal-Francis_Tiafoe_72851_73248,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_error_no_bounce,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210907-W-US_Open-QF-Leylah_Fernandez-Elina_Svitolina_150502_151223,mismatch_exclude_pending,아래쪽,server,server,returner,decided,rally_error_no_bounce,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner_107447_107692,mismatch_exclude_pending,위쪽,returner,returner,server,decided,double_fault,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20200910-W-US_Open-SF-Naomi_Osaka-Jennifer_Brady_55627_55893,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_winner,winner_but_bounce_out,True
+20210906-W-US_Open-R16-Emma_Raducanu-Shelby_Rogers_100546_100695,pattern_relabel_pending,아래쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20200901-M-US_Open-R128-Andy_Murray-Yoshihito_Nishioka_158175_158405,H_excluded,아래쪽,returner,returner,undecided,not_one_point,rally_error_no_bounce,,True
+20220910-W-US_Open-F-Iga_Swiatek-Ons_Jabeur_77954_78177,pattern_relabel_pending,아래쪽,server,server,returner,decided,rally_winner,winner_but_bounce_out|neighbor_score_jump(-1),True
+20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_23841_23933,mismatch_exclude_pending,위쪽,server,server,returner,decided,return_error,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_43377_43471,mismatch_exclude_pending,위쪽,server,server,returner,decided,return_error,neighbor_score_jump(+1),True
+20250825-W-US_Open-R128-Venus_Williams-Karolina_Muchova_20343_20505,pattern_relabel_pending,아래쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20220907-W-US_Open-QF-Iga_Swiatek-Jessica_Pegula_106444_106632,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20240124-M-Australian_Open-QF-Alexander_Zverev-Carlos_Alcaraz_173335_173448,mismatch_exclude_pending,위쪽,returner,returner,server,decided,return_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210210-M-Australian_Open-R64-Ugo_Humbert-Nick_Kyrgios_110280_110372,mismatch_exclude_pending,위쪽,server,server,returner,decided,return_error,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210208-M-Australian_Open-R128-Jannik_Sinner-Denis_Shapovalov_107649_107964,mismatch_exclude_pending,아래쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_88529_88814,pattern_relabel_pending,아래쪽,returner,returner,server,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20230609-M-Roland_Garros-SF-Novak_Djokovic-Carlos_Alcaraz_70435_70568,H_excluded,위쪽,returner,returner,undecided,score_unchanged,double_fault,,True
+20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_154113_154188,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,return_winner,winner_but_bounce_out|neighbor_score_jump(-1),True
+20220908-W-US_Open-SF-Caroline_Garcia-Ons_Jabeur_71753_72124,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,winner_but_bounce_out,True
+20250121-W-Australian_Open-QF-Coco_Gauff-Paula_Badosa_15758_15878,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_30364_30636,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_error_out,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210208-M-Australian_Open-R128-Jannik_Sinner-Denis_Shapovalov_163962_164284,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_winner,winner_but_bounce_out,True
+20210219-M-Australian_Open-SF-Stefanos_Tsitsipas-Daniil_Medvedev_70327_70879,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_error_bounce_in,error_but_bounce_in_court|neighbor_score_jump(+1),True
+20240126-M-Australian_Open-SF-Jannik_Sinner-Novak_Djokovic_50034_50307,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210906-W-US_Open-R16-Emma_Raducanu-Shelby_Rogers_98502_98770,pattern_relabel_pending,위쪽,returner,returner,server,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20210907-W-US_Open-QF-Leylah_Fernandez-Elina_Svitolina_111048_111160,mismatch_exclude_pending,아래쪽,server,server,returner,decided,return_error,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230125-W-Australian_Open-QF-Magda_Linette-Karolina_Pliskova_67754_67924,pattern_relabel_pending,아래쪽,returner,returner,server,decided,rally_winner,winner_but_bounce_out,True
+20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_78134_78256,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_error_no_bounce,clip_ends_<0.6s_after_last_hit,True
+20240830-M-US_Open-R32-Ben_Shelton-Frances_Tiafoe_76988_77076,mismatch_exclude_pending,아래쪽,server,server,returner,decided,ace_or_service_winner,neighbor_score_jump(-1),True
+20190122-M-Australian_Open-QF-Rafael_Nadal-Francis_Tiafoe_29198_29412,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_251031_251282,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_242636_242766,mismatch_exclude_pending,아래쪽,server,server,returner,decided,rally_error_no_bounce,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20220604-W-Roland_Garros-F-Coco_Gauff-Iga_Swiatek_72276_72677,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_180025_180182,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_winner,winner_but_bounce_out,True
+20210909-W-US_Open-SF-Aryna_Sabalenka-Leylah_Fernandez_141218_141452,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_193477_193749,pattern_relabel_pending,아래쪽,returner,returner,server,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20230906-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev_79263_79931,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_239915_240123,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20200129-M-Australian_Open-QF-Rafael_Nadal-Dominic_Thiem_73667_73806,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_winner,winner_but_bounce_out,True
+20190904-M-US_Open-QF-Rafael_Nadal-Diego_Schwartzman_75677_75859,pattern_relabel_pending,아래쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_2530_2625,mismatch_exclude_pending,위쪽,server,server,returner,decided,return_error,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20200909-W-US_Open-QF-Serena_Williams-Tsvetana_Pironkova_53007_53206,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_winner,neighbor_score_jump(+1),True
+20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_42959_43053,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_error_no_bounce,clip_ends_<0.6s_after_last_hit,True
+20201006-M-Roland_Garros-QF-Dominic_Thiem-Diego_Schwartzman_445769_445986,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_error_no_bounce,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230125-W-Australian_Open-QF-Aryna_Sabalenka-Donna_Vekic_47200_47448,pattern_relabel_pending,아래쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210904-M-US_Open-R32-Novak_Djokovic-Kei_Nishikori_276212_276560,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210210-M-Australian_Open-R64-Ugo_Humbert-Nick_Kyrgios_213013_213133,mismatch_exclude_pending,위쪽,server,server,returner,decided,return_error,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka_142755_142902,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,return_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230905-W-US_Open-QF-Jelena_Ostapenko-Coco_Gauff_54369_54527,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_21580_21851,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230125-W-Australian_Open-QF-Aryna_Sabalenka-Donna_Vekic_29964_30084,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,winner_but_bounce_out,True
+20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_322778_323247,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_winner,winner_but_bounce_out,True
+20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_53316_53430,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,return_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_13047_13232,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,clip_ends_<0.6s_after_last_hit,True
+20210912-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev_96237_96448,pattern_relabel_pending,아래쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20240830-M-US_Open-R32-Ben_Shelton-Frances_Tiafoe_345705_345887,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_error_net,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20250605-W-Roland_Garros-SF-Lois_Boisson-Coco_Gauff_48506_48764,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20201011-M-Roland_Garros-F-Novak_Djokovic-Rafael_Nadal_97720_98068,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20200128-M-Australian_Open-QF-Roger_Federer-Tennys_Sandgren_170150_170308,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210208-M-Australian_Open-R128-Jannik_Sinner-Denis_Shapovalov_143108_143281,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_winner,winner_but_bounce_out,True
+20190904-M-US_Open-QF-Rafael_Nadal-Diego_Schwartzman_86413_86663,mismatch_exclude_pending,아래쪽,server,server,returner,decided,return_error,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner_214500_214622,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_error_no_bounce,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20250604-M-Roland_Garros-QF-Jannik_Sinner-Alexander_Bublik_57889_58129,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka_47011_47121,mismatch_exclude_pending,아래쪽,server,server,returner,decided,return_error,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20190125-M-Australian_Open-SF-Novak_Djokovic-Lucas_Pouille_41377_42009,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20250606-M-Roland_Garros-SF-Lorenzo_Musetti-Carlos_Alcaraz_148829_148937,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_error_out,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230125-M-Australian_Open-QF-Novak_Djokovic-Andrey_Rublev_144236_144483,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,double_fault,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_27585_27677,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,return_winner,neighbor_score_jump(+1),True
+20220125-M-Australian_Open-QF-Rafael_Nadal-Denis_Shapovalov_287599_287690,mismatch_exclude_pending,아래쪽,server,server,returner,decided,return_error,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_210203_210466,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_error_no_bounce,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230118-W-Australian_Open-R64-Coco_Gauff-Emma_Raducanu_51731_52013,pattern_relabel_pending,아래쪽,returner,returner,server,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20200129-M-Australian_Open-QF-Rafael_Nadal-Dominic_Thiem_136736_136964,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20250608-M-Roland_Garros-F-Jannik_Sinner-Carlos_Alcaraz_25416_25668,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20250607-W-Roland_Garros-F-Coco_Gauff-Aryna_Sabalenka_84818_85258,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210218-W-Australian_Open-SF-Jennifer_Brady-Karolina_Muchova_11531_11886,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210910-M-US_Open-SF-Felix_Auger_Aliassime-Daniil_Medvedev_96414_96881,pattern_relabel_pending,아래쪽,returner,returner,server,decided,rally_error_bounce_in,error_but_bounce_in_court|neighbor_score_jump(+1),True
+20250902-M-US_Open-QF-Jiri_Lehecka-Carlos_Alcaraz_106955_107166,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_error_bounce_in,error_but_bounce_in_court|neighbor_score_jump(-1),True
+20210218-M-Australian_Open-SF-Novak_Djokovic-Aslan_Karatsev_35435_35650,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_error_no_bounce,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20200130-W-Australian_Open-SF-Ashleigh_Barty-Sofia_Kenin_26821_27080,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20190120-M-Australian_Open-R16-Stefanos_Tsitsipas-Roger_Federer_132512_132701,pattern_relabel_pending,위쪽,returner,returner,server,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20210218-W-Australian_Open-SF-Naomi_Osaka-Serena_Williams_4864_5073,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem_67929_68410,mismatch_exclude_pending,위쪽,server,server,returner,decided,return_error,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230906-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev_153711_154131,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_321102_321215,mismatch_exclude_pending,위쪽,server,server,returner,decided,ace_or_service_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20250607-W-Roland_Garros-F-Coco_Gauff-Aryna_Sabalenka_156717_156968,mismatch_exclude_pending,아래쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20250605-W-Roland_Garros-SF-Iga_Swiatek-Aryna_Sabalenka_210906_211123,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_winner,winner_but_bounce_out,True
+20220906-M-US_Open-QF-Casper_Ruud-Matteo_Berrettini_178732_179277,pattern_relabel_pending,아래쪽,server,server,returner,decided,rally_winner,winner_but_bounce_out|neighbor_score_jump(+1),True
+20210908-M-US_Open-QF-Novak_Djokovic-Matteo_Berrettini_160385_160640,pattern_relabel_pending,아래쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230122-M-Australian_Open-R16-Jannik_Sinner-Stefanos_Tsitsipas_131722_131927,pattern_relabel_pending,아래쪽,server,server,returner,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_233788_234028,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_error_no_bounce,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20220127-W-Australian_Open-SF-Madison_Keys-Ashleigh_Barty_4600_4809,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,winner_but_bounce_out,True
+20200128-W-Australian_Open-QF-Ashleigh_Barty-Petra_Kvitova_32403_32751,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_error_out,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230908-M-US_Open-SF-Novak_Djokovic-Ben_Shelton_161008_161117,mismatch_exclude_pending,아래쪽,server,server,returner,decided,return_error,neighbor_score_jump(+1),True
+20220908-W-US_Open-SF-Caroline_Garcia-Ons_Jabeur_70368_70579,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,winner_but_bounce_out,True
+20200911-M-US_Open-SF-Dominic_Thiem-Daniil_Medvedev_165158_165602,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230905-M-US_Open-QF-Novak_Djokovic-Taylor_Fritz_37941_38364,pattern_relabel_pending,아래쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek_169516_169831,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_error_bounce_in,error_but_bounce_in_court|neighbor_score_jump(-1),True
+20210904-M-US_Open-R32-Novak_Djokovic-Kei_Nishikori_332860_333151,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20220908-W-US_Open-SF-Caroline_Garcia-Ons_Jabeur_84970_85058,mismatch_exclude_pending,위쪽,returner,returner,server,decided,double_fault,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20200909-W-US_Open-QF-Serena_Williams-Tsvetana_Pironkova_131593_131912,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_error_no_bounce,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20220127-W-Australian_Open-SF-Madison_Keys-Ashleigh_Barty_62714_62872,pattern_relabel_pending,위쪽,server,server,returner,decided,rally_winner,winner_but_bounce_own_side,True
+20210909-W-US_Open-SF-Aryna_Sabalenka-Leylah_Fernandez_188166_188354,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230905-W-US_Open-QF-Jelena_Ostapenko-Coco_Gauff_64275_64522,pattern_relabel_pending,아래쪽,returner,returner,server,decided,rally_winner,winner_but_bounce_out,True
+20250603-M-Roland_Garros-QF-Carlos_Alcaraz-Tommy_Paul_30274_30431,pattern_relabel_pending,아래쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20190124-W-Australian_Open-SF-Karolina_Pliskova-Naomi_Osaka_138410_138689,mismatch_exclude_pending,아래쪽,server,server,returner,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20250904-W-US_Open-SF-Aryna_Sabalenka-Jessica_Pegula_150408_150748,pattern_relabel_pending,위쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20250603-M-Roland_Garros-QF-Carlos_Alcaraz-Tommy_Paul_26232_26650,mismatch_exclude_pending,위쪽,server,server,returner,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20190908-M-US_Open-F-Rafael_Nadal-Daniil_Medvedev_135603_135846,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_error_no_bounce,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210905-W-US_Open-R16-Leylah_Fernandez-Angelique_Kerber_22062_22286,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_error_no_bounce,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20220531-M-Roland_Garros-QF-Carlos_Alcaraz-Alexander_Zverev_105316_105845,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20250603-W-Roland_Garros-QF-Aryna_Sabalenka-Qinwen_Zheng_158428_158618,mismatch_exclude_pending,아래쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20190907-W-US_Open-F-Serena_Williams-Bianca_Andreescu_54382_54579,pattern_relabel_pending,아래쪽,returner,returner,server,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20230128-W-Australian_Open-F-Aryna_Sabalenka-Elena_Rybakina_107532_107776,pattern_relabel_pending,아래쪽,server,server,returner,decided,rally_winner,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True
+20210208-M-Australian_Open-R128-Jannik_Sinner-Denis_Shapovalov_201357_201574,mismatch_exclude_pending,위쪽,returner,returner,server,decided,rally_winner,winner_but_bounce_out,True
+20200127-M-Australian_Open-R16-Rafael_Nadal-Nick_Kyrgios_70886_71144,mismatch_exclude_pending,아래쪽,returner,returner,server,decided,rally_error_bounce_in,error_but_bounce_in_court,True
+20201011-M-Roland_Garros-F-Novak_Djokovic-Rafael_Nadal_233120_233270,mismatch_exclude_pending,위쪽,server,server,returner,decided,return_error,neighbor_score_jump(-1)|neighbor_score_jump(+1),True
+20190712-M-Wimbledon-SF-Roger_Federer-Rafael_Nadal_56374_56604,mismatch_exclude_pending,아래쪽,server,server,returner,decided,rally_error_no_bounce,no_annotation_evidence(점수 또는 랠리 주석 중 어느 쪽 오류인지 불명),True

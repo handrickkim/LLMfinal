@@ -1,0 +1,25 @@
+name: LLMfinal CPU checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: LLMfinal
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: python -m pip install numpy matplotlib
+      - name: Existing research CPU checks
+        run: bash tests/run_cpu_checks.sh
+      - name: Submission checks (labels, recomputed metrics, path scan)
+        run: python tests/verify_submission.py

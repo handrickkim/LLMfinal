@@ -1,0 +1,32 @@
+﻿dataset,presented,actual_clips,unique_clips,actual_matches,purpose,status,ppt_slides,source,note
+TennisVL 공식 Train,35480클립 / 182경기,35480,35480,182,원천(학습 후보),PASS,"5, 6",experiments/tennisvl-integration-20261127/meta/rallies_train.jsonl,
+TennisVL 공식 Test,4827클립 / 20경기,4827,4827,20,원천(평가 후보),PASS,"5, 6",experiments/tennisvl-integration-20261127/meta/rallies_test.jsonl,
+r1(A) 학습,3113클립 / -경기,3113,3113,165,11월 모델 r1,PASS,"5, 8, 9",experiments/tennisvl-qlora-20261128/data/train.jsonl,
+최종 B 학습,6442클립 / 165경기,6442,6442,165,B_s42_e2 학습,PASS,"5, 7, 8, 9, 26",experiments/addl-research-20261201/B/data/train.jsonl,
+Val-B,680클립 / 17경기,680,680,17,모델 선정,PASS,"5, 9, 12, 14",experiments/addl-research-20261201/protocol/val_B.jsonl,
+Test-B,380클립 / 19경기,380,380,19,최종 1회 평가,PASS,"5, 6",experiments/addl-research-20261201/testB/data/test.jsonl,
+D 학습,21236클립 / -경기,21236,21236,165,규모 실험 D,PASS,"9, 12, 27",experiments/addl-research-20261201/D/data/train.jsonl,
+TC 학습,898클립 / -경기,898,898,116,기술 어댑터,PASS,"5, 20, 29",experiments/addl-research-20261201/technique_1205/tc_exp/TC/data/train.jsonl,
+TS 학습,898클립 / -경기,898,898,116,라벨 섞음 대조군,PASS,"20, 29",experiments/addl-research-20261201/technique_1205/tc_exp/TS/data/train.jsonl,
+TC/TS 평가,240클립 / -경기,240,240,39,기술 평가,PASS,"5, 20, 29",experiments/addl-research-20261201/technique_1205/tc_exp/results/eval/TC__C1.jsonl,
+11월 공식 테스트(r1),380클립 / 19경기,380,380,19,r1 1회 평가(11-29),PASS,"5, 8, 9",experiments/official-test-r1-epoch2-20261129/results/eval/tvl_test__r1-epoch2.jsonl,
+M1 학습,"6,226개",6226,3113,165,"JSON 3,113 + 해설 3,113 (같은 r1 클립 2회)",PASS,17,experiments/addl-research-20261201/M1/data/train.jsonl,
+"[3 관계] r1 3,113 ⊂ B",r1 전부 포함,"r1∩B=3113, r1−B=0",,,,PASS,,experiments/addl-research-20261201/B/data/train.jsonl,
+"[3 관계] B 추가분 3,329",3329,3329,,,,PASS,,experiments/addl-research-20261201/B/data/train.jsonl,
+[3 관계] B+Val-B+Test-B 합계,"7,502클립 / 201경기",7502클립 / 합집합 201경기 (단순합 201),,,,PASS,,experiments/addl-research-20261201/B/data/train.jsonl,공식 Train 182 + Test 20 = 202경기 중 1경기(Ruud–Alcaraz)는 시간 정렬 불일치로 테스트 제외 → 201
+[3 관계] B_train|valB 클립·경기 중복 0,0/0,0/0,,,,PASS,,experiments/addl-research-20261201/protocol/PROTOCOL.md,선수 중복 27명
+[3 관계] B_train|testB 클립·경기 중복 0,0/0,0/0,,,,PASS,,experiments/addl-research-20261201/protocol/PROTOCOL.md,선수 중복 21명
+[3 관계] valB|testB 클립·경기 중복 0,0/0,0/0,,,,PASS,,experiments/addl-research-20261201/protocol/PROTOCOL.md,선수 중복 13명
+[3 관계] Test-B 선수가 모두 학습에 등장(선수 미분리),모든 테스트 선수가 학습에도 나옴,"21/21 명, 전부 포함=True",,,,PASS,,experiments/addl-research-20261201/testB/data/test.jsonl,새 경기·새 포인트 평가이지 새 선수 평가가 아님
+[3 관계] 11월 테스트 380 vs Test-B 380,"같은 19경기, 다른 클립","클립 겹침 0, 경기 겹침 19",,,,PASS,,experiments/official-test-r1-epoch2-20261129/results/eval/tvl_test__r1-epoch2.jsonl,
+[3 관계] TC 학습 vs 평가 중복,0,"클립 0, 경기 0",,,,PASS,,experiments/addl-research-20261201/technique_1205/tc_exp/TC/data/train.jsonl,
+[3 관계] B 학습 vs TC 평가,평가에 B 학습 클립 없음,"클립 0, 경기 39/39",,,,PASS,,experiments/addl-research-20261201/technique_1205/experiment_split.json,"클립은 겹치지 않지만 TC 평가 경기는 모두 B 학습 경기(165) 안에서 뽑았다 → ""B가 본 경기의 다른 포인트"""
+[3 해시] B_train sha256 = config,일치,OK,,,,PASS,,experiments/addl-research-20261201/B/runs/B_s42/config.json,
+[3 해시] B_frame_manifest sha256 = config,일치,OK,,,,PASS,,experiments/addl-research-20261201/B/runs/B_s42/config.json,
+[3 해시] r1_train sha256 = config,일치,OK,,,,PASS,,experiments/addl-research-20261201/B/runs/B_s42/config.json,
+[3 해시] D_s42_train sha256 = config,일치,OK,,,,PASS,,experiments/addl-research-20261201/B/runs/B_s42/config.json,
+[3 해시] B_s43_train sha256 = config,일치,OK,,,,PASS,,experiments/addl-research-20261201/B/runs/B_s42/config.json,
+[3 해시] TC_train sha256 = config,일치,OK,,,,PASS,,experiments/addl-research-20261201/B/runs/B_s42/config.json,
+[3 해시] TS_train sha256 = config,일치,OK,,,,PASS,,experiments/addl-research-20261201/B/runs/B_s42/config.json,
+[3 해시] M1_train sha256 = config,일치,OK,,,,PASS,,experiments/addl-research-20261201/B/runs/B_s42/config.json,
+[3 노출] Test-B 최대 1클립 노출 가능성,기록·처리됨,"12-03 test 분할 파일 문자열 주변 출력, clip_id 미출력, 판정 미확인, 학습·선정·정책에 미사용, 표본 유지",,,,PASS,,experiments/addl-research-20261201/results/pre_test/TESTB_EXPOSURE_NOTE_1203.md,기록 대조(재계산 대상 아님)

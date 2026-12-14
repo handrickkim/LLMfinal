@@ -62,3 +62,8 @@ hf_cache/
 # --- PNG only for the README figures ---
 *.png
 !results/figures/*.png
+
+# --- LLMfinal submission: public 5-field label files (user-approved, 2026-12-15) ---
+!/dataset/*.jsonl
+!/project/experiments/addl-research-20261201/valB/results/eval/*.jsonl
+!/project/experiments/addl-research-20261201/testB/results/eval/*.jsonl

@@ -1,0 +1,298 @@
+{
+ "clips(train − test-B)": 35480,
+ "matches": 182,
+ "first_serve_fault_clips(포인트 아님 추정)": 11133,
+ "shots": 137324,
+ "excluded_test_B_clips": 380,
+ "point_outcome(종료 원인)": {
+  "n": 35480,
+  "missing": 0,
+  "missing_rate": 0.0,
+  "dist": {
+   "forced-error": 7360,
+   "winner": 9928,
+   "unforced-error": 17979,
+   "None": 213
+  }
+ },
+ "rally(전체 타구 순서)": {
+  "len_dist": {
+   "1": 11850,
+   "2": 5581,
+   "3": 4073,
+   "4": 3177,
+   "5": 2653,
+   "6": 1897,
+   "7": 1497,
+   "8": 1110,
+   "9": 804,
+   "10": 596,
+   "11": 517,
+   "12": 392,
+   "13": 322,
+   "14": 234,
+   "15": 178,
+   "16": 140,
+   "17": 99,
+   "18": 88,
+   "19": 61,
+   "20": 44,
+   "21": 32,
+   "22": 28,
+   "23": 27,
+   "24": 16,
+   "25": 19,
+   "26": 13,
+   "27": 8,
+   "28": 5,
+   "29": 5,
+   "30": 3,
+   "32": 3,
+   "33": 1,
+   "35": 2,
+   "36": 1,
+   "39": 1,
+   "41": 1,
+   "49": 1,
+   "53": 1
+  },
+  "empty": 0
+ },
+ "type(타구 종류)": {
+  "n": 137324,
+  "missing": 0,
+  "missing_rate": 0.0,
+  "dist": {
+   "first serve": 27867,
+   "return": 23312,
+   "stroke": 78169,
+   "second serve": 7976
+  }
+ },
+ "wing(포/백, 서브 제외)": {
+  "n": 101481,
+  "missing": 0,
+  "missing_rate": 0.0,
+  "dist": {
+   "backhand": 48405,
+   "forehand": 53076
+  }
+ },
+ "technique(서브 제외)": {
+  "n": 101481,
+  "missing": 0,
+  "missing_rate": 0.0,
+  "dist": {
+   "ground": 84892,
+   "slice": 11504,
+   "lob": 1310,
+   "drop": 761,
+   "volley": 2462,
+   "smash": 552
+  }
+ },
+ "direction_rough(스트로크 방향)": {
+  "n": 101481,
+  "missing": 0,
+  "missing_rate": 0.0,
+  "dist": {
+   "down the middle": 33648,
+   "inside-out": 12732,
+   "cross-court": 41350,
+   "down the line": 12117,
+   "inside-in": 1617,
+   "serve-wide": 12,
+   "serve-T": 2,
+   "serve-body": 3
+  }
+ },
+ "direction_rough(서브 방향)": {
+  "n": 35843,
+  "missing": 0,
+  "missing_rate": 0.0,
+  "dist": {
+   "serve-wide": 16614,
+   "serve-body": 5660,
+   "serve-T": 13538,
+   "cross-court": 13,
+   "down the middle": 16,
+   "inside-out": 1,
+   "down the line": 1
+  }
+ },
+ "shot_outcome(위너·실수 유형)": {
+  "n": 137324,
+  "missing": 0,
+  "missing_rate": 0.0,
+  "dist_last_shot": {
+   "forced-error": 7356,
+   "winner": 9925,
+   "unforced-error": 17971,
+   "in": 228
+  }
+ },
+ "hitter_pos_xy": {
+  "n": 137324,
+  "missing": 1722,
+  "missing_rate": 0.0125
+ },
+ "opponent_pos_xy": {
+  "n": 137324,
+  "missing": 1915,
+  "missing_rate": 0.0139
+ },
+ "bounce_pos_xy": {
+  "n": 137324,
+  "missing": 26158,
+  "missing_rate": 0.1905
+ },
+ "hitter_pos_rough": {
+  "n": 137324,
+  "missing": 0,
+  "missing_rate": 0.0
+ },
+ "approach_net": {
+  "n": 137324,
+  "true": 2829
+ },
+ "score_state(점수)": {
+  "complete": 35480
+ },
+ "commentary_en": {
+  "n": 35480,
+  "missing": 0,
+  "missing_rate": 0.0
+ },
+ "commentary_info_types(clip 비율, 규칙 근사)": {
+  "점수·경기 상황(메타/점수판)": 0.6199,
+  "선수 이름": 0.8873,
+  "통계·기록·순위(외부)": 0.0283,
+  "심리·흐름·의도(확인 불가)": 0.3274,
+  "타구 기술·방향(영상/메타)": 0.7911,
+  "결과(위너/실수/에이스)": 0.8168,
+  "외부·확인불가 정보 1개 이상": 0.9315,
+  "통계 또는 심리(점수·이름 제외)": 0.3435
+ },
+ "commentary_samples(seed 20261203, 12개)": [
+  {
+   "clip": "20240831-W-US_Open-R32-Jasmine_Paolini-Yulia_Putintseva_101261_101475",
+   "text": "Putintseva steps up to the line with new balls in hand and gets immediate dividends, drawing the forced error to start the game. She'll look to use that extra pop to consolidate the break quickly.",
+   "point_outcome": "Jasmine Paolini forced-error",
+   "score_points": {
+    "PAOLINI": "0",
+    "PUTINTSEVA": "0"
+   },
+   "rally_len": 2
+  },
+  {
+   "clip": "20250604-M-Roland_Garros-QF-Jannik_Sinner-Alexander_Bublik_19221_19595",
+   "text": "Bublik goes down the T, but Sinner neutralizes it with a heavy return. They lock into a baseline duel... Sinner is just moving him around, waiting for the opening... steps around for the inside-out, then hammers the crosscourt forehand winner! Clinical point construction to take a commanding 0-30 lead.",
+   "point_outcome": "Jannik Sinner winner",
+   "score_points": {
+    "SINNER": "15",
+    "BUBLIK": "0"
+   },
+   "rally_len": 10
+  },
+  {
+   "clip": "20230127-M-Australian_Open-SF-Stefanos_Tsitsipas-Karen_Khachanov_8573_9199",
+   "text": "A lengthy exchange to close the game... they lock into the backhand crosscourt pattern, probing for weakness. Tsitsipas tries to inject pace down the line, then runs around to dictate with the forehand inside-in... but misses long! Another unforced error on the attack cost him there. Khachanov holds for 1-all.",
+   "point_outcome": "Karen Khachanov winner",
+   "score_points": {
+    "TSITSIPAS": "15",
+    "KHACHANOV": "40"
+   },
+   "rally_len": 15
+  },
+  {
+   "clip": "20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic_332979_333215",
+   "text": "Clutch serving from Tomljanovic. She goes down the T, jamming Serena on the forehand side to force the error. That is a vital point to stop Williams' momentum—15-all.",
+   "point_outcome": "Serena Williams unforced-error",
+   "score_points": {
+    "WILLIAMS": "15",
+    "TOMLJANOVIC": "0"
+   },
+   "rally_len": 2
+  },
+  {
+   "clip": "20210221-M-Australian_Open-F-Novak_Djokovic-Daniil_Medvedev_73364_73561",
+   "text": "Djokovic pounces on the second serve! A bullet of a return deep into the corner puts Medvedev immediately on defense. Novak follows it in with a knifing slice approach, and Medvedev can't come up with the pass. Forced error. Suddenly it is 0-30, and the world number one is two points from the set.",
+   "point_outcome": "Daniil Medvedev forced-error",
+   "score_points": {
+    "DJOKOVIC": "15",
+    "MEDVEDEV": "0"
+   },
+   "rally_len": 5
+  },
+  {
+   "clip": "20220903-W-US_Open-R32-Serena_Williams-Ajla_Tomljanovic_135624_135802",
+   "text": "Tomljanovic serving for the set, but Serena strikes back immediately. The crowd is getting rowdy, trying to will Williams back into this set, forcing the umpire to intervene.",
+   "point_outcome": "Ajla Tomljanovic unforced-error",
+   "score_points": {
+    "WILLIAMS": "0",
+    "TOMLJANOVIC": "15"
+   },
+   "rally_len": 1
+  },
+  {
+   "clip": "20240126-M-Australian_Open-SF-Daniil_Medvedev-Alexander_Zverev_123257_123997",
+   "text": "Absolute genius from Medvedev! After a grueling twenty-two shot baseline war, he possesses the presence of mind to test Zverev's movement with that feather-light drop shot. He knows Zverev is battling blistered toes; asking him to sprint and stop like that is the perfect tactical adjustment to save break point.",
+   "point_outcome": "Daniil Medvedev unforced-error",
+   "score_points": {
+    "MEDVEDEV": "40",
+    "ZVEREV": "AD"
+   },
+   "rally_len": 21
+  },
+  {
+   "clip": "20230909-M-US_Open-SF-Carlos_Alcaraz-Daniil_Medvedev_27960_28074",
+   "text": "Medvedev responds with the necessary precision. He slides that serve out wide, keeping it away from the Alcaraz power zone, and draws the error. He needs those free points to settle down.",
+   "point_outcome": "Carlos Alcaraz forced-error",
+   "score_points": {
+    "ALCARAZ": "40",
+    "MEDVEDEV": "15"
+   },
+   "rally_len": 2
+  },
+  {
+   "clip": "20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula_23714_23887",
+   "text": "Pegula tries the slice to disrupt the rhythm, but Sabalenka is waiting. She steps up and blasts a forehand winner crosscourt that Pegula can only watch. Massive hitting to move ahead 30-15.",
+   "point_outcome": "Aryna Sabalenka winner",
+   "score_points": {
+    "SABALENKA": "15",
+    "PEGULA": "15"
+   },
+   "rally_len": 3
+  },
+  {
+   "clip": "20240127-W-Australian_Open-F-Aryna_Sabalenka-Qinwen_Zheng_88986_89061",
+   "text": "Sabalenka misses the mark on the first serve as she looks to consolidate.",
+   "point_outcome": "Aryna Sabalenka unforced-error",
+   "score_points": {
+    "SABALENKA": "0",
+    "ZHENG": "0"
+   },
+   "rally_len": 1
+  },
+  {
+   "clip": "20190609-M-Roland_Garros-F-Rafael_Nadal-Dominic_Thiem_243072_243535",
+   "text": "Thiem tries to act as the aggressor, but he overcooks that crosscourt forehand... And Nadal holds! The Spaniard remains steady while Thiem pulls the trigger a bit too early. We are leveled at 4-all in the second set.",
+   "point_outcome": "Rafael Nadal unforced-error",
+   "score_points": {
+    "NADAL": "40",
+    "THIEM": "15"
+   },
+   "rally_len": 5
+  },
+  {
+   "clip": "20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep_126208_126348",
+   "text": "That's the response she needed! A punishing serve out wide, and she cleans up the short chip return with a swinging forehand volley winner. Instant aggression to start the service game.",
+   "point_outcome": "Serena Williams winner",
+   "score_points": {
+    "WILLIAMS": "0",
+    "HALEP": "0"
+   },
+   "rally_len": 3
+  }
+ ]
+}

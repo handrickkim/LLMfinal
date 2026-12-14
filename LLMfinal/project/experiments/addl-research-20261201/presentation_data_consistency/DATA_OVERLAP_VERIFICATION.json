@@ -1,0 +1,213 @@
+{
+ "generated_from": "presentation_data_consistency/_work/verify_all.py (CPU·읽기 전용)",
+ "definition": {
+  "clip_overlap": "clip_id(영상 파일명) 교집합 수",
+  "match_overlap": "match_id 교집합 수",
+  "player_overlap": "match_id에서 추출한 선수 이름 교집합 수(경기 단위 분할이라 선수는 겹칠 수 있음)"
+ },
+ "pairs": {
+  "B_train|valB": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 27,
+   "players_valB": 29,
+   "players_valB_all_in_B_train": false
+  },
+  "B_train|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 21,
+   "players_testB": 21,
+   "players_testB_all_in_B_train": true
+  },
+  "valB|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 13,
+   "players_testB": 21,
+   "players_testB_all_in_valB": false
+  },
+  "r1_train|valB": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 27,
+   "players_valB": 29,
+   "players_valB_all_in_r1_train": false
+  },
+  "r1_train|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 21,
+   "players_testB": 21,
+   "players_testB_all_in_r1_train": true
+  },
+  "D_train|valB": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 27,
+   "players_valB": 29,
+   "players_valB_all_in_D_train": false
+  },
+  "D_train|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 21,
+   "players_testB": 21,
+   "players_testB_all_in_D_train": true
+  },
+  "B_train|nov_test380": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 21,
+   "players_nov_test380": 21,
+   "players_nov_test380_all_in_B_train": true
+  },
+  "valB|nov_test380": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 13,
+   "players_nov_test380": 21,
+   "players_nov_test380_all_in_valB": false
+  },
+  "testB|nov_test380": {
+   "clip_overlap": 0,
+   "match_overlap": 19,
+   "player_overlap": 21,
+   "players_nov_test380": 21,
+   "players_nov_test380_all_in_testB": true
+  },
+  "val340|valB": {
+   "clip_overlap": 0,
+   "match_overlap": 17,
+   "player_overlap": 29,
+   "players_valB": 29,
+   "players_valB_all_in_val340": true
+  },
+  "TC_train|TC_eval": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 35,
+   "players_TC_eval": 44,
+   "players_TC_eval_all_in_TC_train": false
+  },
+  "TS_train|TC_eval": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 35,
+   "players_TC_eval": 44,
+   "players_TC_eval_all_in_TS_train": false
+  },
+  "B_train|TC_eval": {
+   "clip_overlap": 0,
+   "match_overlap": 39,
+   "player_overlap": 44,
+   "players_TC_eval": 44,
+   "players_TC_eval_all_in_B_train": true
+  },
+  "B_train|TC_train": {
+   "clip_overlap": 181,
+   "match_overlap": 116,
+   "player_overlap": 80,
+   "players_TC_train": 80,
+   "players_TC_train_all_in_B_train": true
+  },
+  "TC_eval|valB": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 19,
+   "players_valB": 29,
+   "players_valB_all_in_TC_eval": false
+  },
+  "TC_eval|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 15,
+   "players_testB": 21,
+   "players_testB_all_in_TC_eval": false
+  },
+  "TC_train|valB": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 26,
+   "players_valB": 29,
+   "players_valB_all_in_TC_train": false
+  },
+  "TC_train|testB": {
+   "clip_overlap": 0,
+   "match_overlap": 0,
+   "player_overlap": 20,
+   "players_testB": 21,
+   "players_testB_all_in_TC_train": false
+  }
+ },
+ "B_train_vs_TC_train": {
+  "clip_overlap": 181,
+  "match_overlap": 116,
+  "player_overlap": 80,
+  "players_TC_train": 80,
+  "players_TC_train_all_in_B_train": true
+ },
+ "hashes_file_vs_config_train_sha256": {
+  "B_train": {
+   "file": "77a1e9466385c159a2de4be163a3c811c822238c0bc4720fa009c0744d5ce5b2",
+   "config": "77a1e9466385c159a2de4be163a3c811c822238c0bc4720fa009c0744d5ce5b2",
+   "match": true
+  },
+  "B_frame_manifest": {
+   "file": "39605886de6776b1a3e6a4064def482486cf3325bdb3d86c72591b59de61e201",
+   "config": "39605886de6776b1a3e6a4064def482486cf3325bdb3d86c72591b59de61e201",
+   "match": true
+  },
+  "r1_train": {
+   "file": "29e13f1213864f1f82c64a201a501bb3970cdc077b22c9f8d92af8ef0836eb18",
+   "config": "29e13f1213864f1f82c64a201a501bb3970cdc077b22c9f8d92af8ef0836eb18",
+   "match": true
+  },
+  "D_s42_train": {
+   "file": "52d14acb9e2b7996f91e803eba7281f354596e45700b55d59a54d277bb2a0d0e",
+   "config": "52d14acb9e2b7996f91e803eba7281f354596e45700b55d59a54d277bb2a0d0e",
+   "match": true
+  },
+  "B_s43_train": {
+   "file": "77a1e9466385c159a2de4be163a3c811c822238c0bc4720fa009c0744d5ce5b2",
+   "config": "77a1e9466385c159a2de4be163a3c811c822238c0bc4720fa009c0744d5ce5b2",
+   "match": true
+  },
+  "TC_train": {
+   "file": "a82286d1500634ea0e98a58ff8eba3a60eceb981a049a9e78119026a58e4cfa3",
+   "config": "a82286d1500634ea0e98a58ff8eba3a60eceb981a049a9e78119026a58e4cfa3",
+   "match": true
+  },
+  "TS_train": {
+   "file": "a839e803bd51c779d7f0c8c5e292c5e5a3a727053b4e65d45fe14f3714f24d61",
+   "config": "a839e803bd51c779d7f0c8c5e292c5e5a3a727053b4e65d45fe14f3714f24d61",
+   "match": true
+  },
+  "M1_train": {
+   "file": "31c1a8b084828d086d8e1a5408f94ec5d4b1fa2645b5ae2d6a304c0e5f2b0a6b",
+   "config": "31c1a8b084828d086d8e1a5408f94ec5d4b1fa2645b5ae2d6a304c0e5f2b0a6b",
+   "match": true
+  }
+ },
+ "testB_exposure_note": {
+  "section": "3 노출",
+  "name": "Test-B 최대 1클립 노출 가능성",
+  "system": "",
+  "dataset": "",
+  "metric": "Test-B 최대 1클립 노출 가능성",
+  "presented": "기록·처리됨",
+  "actual": "12-03 test 분할 파일 문자열 주변 출력, clip_id 미출력, 판정 미확인, 학습·선정·정책에 미사용, 표본 유지",
+  "numerator": null,
+  "denominator": null,
+  "status": "PASS",
+  "source": "experiments/addl-research-20261201/results/pre_test/TESTB_EXPOSURE_NOTE_1203.md",
+  "note": "기록 대조(재계산 대상 아님)"
+ },
+ "interpretation": [
+  "B 학습·Val-B·Test-B 사이 클립·경기 겹침 0 (선수 겹침 있음: Test-B 21명 전원이 B 학습 경기에 등장).",
+  "Test-B(380)와 11월 공식 test 평가(380)는 같은 19경기, 다른 클립(클립 겹침 0, 경기 겹침 19).",
+  "val340(11월 검증)과 Val-B(680)는 같은 17경기의 다른 클립 — 본문 16의 v1/v2 비교는 val340 기준.",
+  "TC 평가 240: B 학습과 클립 0, 그러나 39경기 모두 B 학습 경기. TC 학습↔TC 평가 클립·경기 0. TC 학습 898 중 181클립은 B 학습 클립과 같음(116경기).",
+  "r1 학습 3,113클립은 모두 B 6,442에 포함(추가 3,329)."
+ ]
+}

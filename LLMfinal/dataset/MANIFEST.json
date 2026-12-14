@@ -1,0 +1,17 @@
+{
+ "source_files_sha256": {
+  "train_B_6442": "77a1e9466385c159a2de4be163a3c811c822238c0bc4720fa009c0744d5ce5b2",
+  "val_B_680": "821a75d803d467b5eaf7d1974357cc9ab70fad2675c2d3def95dc8dc5cf3dffc",
+  "test_B_380": "7bc11ca64bebd9b71fa942c9a3d51df4c6e6a95208ad1e849136f1f1b510cce1"
+ },
+ "public_files_sha256": {
+  "train_B_6442": "be65ef5c6a842d716bc74e8e167545c16e720d4a145be4043081c30d7cca931a",
+  "val_B_680": "eaac6dc619a08e4a678f72bb34e972a939c687b30246b58534225dba4d78d80a",
+  "test_B_380": "e28c8b0ab25e5e6016cf3928aaa00294b918c8f8b7cf0f8b903c8665eb70f660"
+ },
+ "rows": {
+  "train_B_6442": 6442,
+  "val_B_680": 680,
+  "test_B_380": 380
+ }
+}

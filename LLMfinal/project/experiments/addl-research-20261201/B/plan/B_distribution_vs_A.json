@@ -1,0 +1,152 @@
+{
+ "A_r1": {
+  "n": 3113,
+  "matches": 165,
+  "per_match": {
+   "min": 2,
+   "median": 19,
+   "max": 19
+  },
+  "tournament_share": {
+   "Australian_Open": 0.4157,
+   "Roland_Garros": 0.1266,
+   "US_Open": 0.4272,
+   "Wimbledon": 0.0305
+  },
+  "gender_share": {
+   "M": 0.5239,
+   "W": 0.4761
+  },
+  "server_win_rate": 0.6415,
+  "last_shot_share": {
+   "백핸드": 0.371,
+   "서브": 0.1153,
+   "포핸드": 0.5137
+  },
+  "end_phase_share": {
+   "랠리 종료": 0.7,
+   "서브 종료": 0.3
+  },
+  "shot_count_share": {
+   "1": 0.1153,
+   "2": 0.2172,
+   "3-4": 0.2788,
+   "5-8": 0.2769,
+   "9-11": 0.063,
+   "12+": 0.0488
+  },
+  "duration_s": {
+   "median": 6.64,
+   "p90": 14.92
+  },
+  "frames_share(variable16 rule)": {
+   "8": 0.3209,
+   "12": 0.4115,
+   "16": 0.2676
+  }
+ },
+ "B": {
+  "n": 6442,
+  "matches": 165,
+  "per_match": {
+   "min": 2,
+   "median": 40,
+   "max": 40
+  },
+  "tournament_share": {
+   "Australian_Open": 0.4199,
+   "Roland_Garros": 0.1264,
+   "US_Open": 0.4227,
+   "Wimbledon": 0.031
+  },
+  "gender_share": {
+   "M": 0.5258,
+   "W": 0.4742
+  },
+  "server_win_rate": 0.6333,
+  "last_shot_share": {
+   "백핸드": 0.3758,
+   "서브": 0.1231,
+   "포핸드": 0.5011
+  },
+  "end_phase_share": {
+   "랠리 종료": 0.6937,
+   "서브 종료": 0.3063
+  },
+  "shot_count_share": {
+   "1": 0.1231,
+   "2": 0.2148,
+   "3-4": 0.2771,
+   "5-8": 0.2662,
+   "9-11": 0.065,
+   "12+": 0.0537
+  },
+  "duration_s": {
+   "median": 6.64,
+   "p90": 15.24
+  },
+  "frames_share(variable16 rule)": {
+   "8": 0.3255,
+   "12": 0.4036,
+   "16": 0.2709
+  }
+ },
+ "B_added_only": {
+  "n": 3329,
+  "matches": 163,
+  "per_match": {
+   "min": 2,
+   "median": 21,
+   "max": 21
+  },
+  "tournament_share": {
+   "Australian_Open": 0.4239,
+   "Roland_Garros": 0.1262,
+   "US_Open": 0.4184,
+   "Wimbledon": 0.0315
+  },
+  "gender_share": {
+   "M": 0.5275,
+   "W": 0.4725
+  },
+  "server_win_rate": 0.6257,
+  "last_shot_share": {
+   "백핸드": 0.3803,
+   "서브": 0.1304,
+   "포핸드": 0.4893
+  },
+  "end_phase_share": {
+   "랠리 종료": 0.6879,
+   "서브 종료": 0.3121
+  },
+  "shot_count_share": {
+   "1": 0.1304,
+   "2": 0.2127,
+   "3-4": 0.2755,
+   "5-8": 0.2562,
+   "9-11": 0.067,
+   "12+": 0.0583
+  },
+  "duration_s": {
+   "median": 6.67,
+   "p90": 15.44
+  },
+  "frames_share(variable16 rule)": {
+   "8": 0.3298,
+   "12": 0.3962,
+   "16": 0.274
+  }
+ },
+ "n_added": 3329,
+ "added_referenced_in_past_files(annotation-only)": 3329,
+ "matches_below_cap_40": 8,
+ "download": {
+  "clips": 3329,
+  "GB": 5.78
+ },
+ "optimizer_steps_2ep": {
+  "A": 1558,
+  "B": 3222
+ },
+ "est_train_hours_2ep(1.80s/clip/epoch, r1 measured)": 6.46
+}

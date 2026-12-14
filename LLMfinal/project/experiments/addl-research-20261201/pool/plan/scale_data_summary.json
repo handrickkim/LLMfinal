@@ -1,0 +1,50 @@
+{
+ "experiments": {
+  "C": {
+   "n": 9539,
+   "sha256": "2be6939eb524e4bf920dd83741129c4770727338e8826c6612378afb38831b6e",
+   "server_win_rate": 0.6364,
+   "backhand_share": 0.3759,
+   "contains_B": true
+  },
+  "D": {
+   "n": 21236,
+   "sha256": "52d14acb9e2b7996f91e803eba7281f354596e45700b55d59a54d277bb2a0d0e",
+   "server_win_rate": 0.6414,
+   "backhand_share": 0.375,
+   "contains_B": true
+  }
+ },
+ "B_unchanged_sha256": "77a1e9466385c159a2de4be163a3c811c822238c0bc4720fa009c0744d5ce5b2",
+ "download_GB": {
+  "S6k": [
+   3329,
+   5.78
+  ],
+  "S9k": [
+   6426,
+   11.06
+  ],
+  "S21k": [
+   18123,
+   31.6
+  ],
+  "valB": [
+   680,
+   1.3
+  ],
+  "testB": [
+   380,
+   0.74
+  ]
+ },
+ "download_union": [
+  19183,
+  33.64
+ ],
+ "download_valB_testB_S6k": [
+  4389,
+  7.82
+ ],
+ "nested_ok": true
+}

@@ -1,0 +1,92 @@
+{
+ "tokens_train_A3113": {
+  "prompt_text_tokens(영상 제외)": {
+   "J": 215,
+   "C": 97
+  },
+  "video_block_tokens": {
+   "fit": "114.3×frames+-3.3",
+   "sample_n": 24,
+   "max_abs_resid": 3.0,
+   "mean_est": 1348.4
+  },
+  "input_tokens_J": {
+   "mean": 1563.4,
+   "p50": 1584,
+   "p90": 2041,
+   "max": 2041
+  },
+  "input_tokens_C": {
+   "mean": 1445.4,
+   "p50": 1466,
+   "p90": 1923,
+   "max": 1923
+  },
+  "supervised_tokens_J": {
+   "mean": 34.9,
+   "p50": 35,
+   "p90": 36,
+   "max": 37
+  },
+  "supervised_tokens_C": {
+   "mean": 49.5,
+   "p50": 53,
+   "p90": 60,
+   "max": 63
+  }
+ },
+ "train_time_model": {
+  "fit": "step_s = -0.093×예제 + 1.1870e-3×(입력+정답 토큰)",
+  "r1_measured_s": 11232,
+  "r1_fit_s": 11232
+ },
+ "designs": {
+  "J_only_e1 (A_s42_e1)": {
+   "examples": 3113,
+   "optimizer_steps": 779,
+   "J_examples": 3113,
+   "supervised_tokens_total": 108794,
+   "J_supervised_tokens": 108794,
+   "train_h_est": 1.56
+  },
+  "J_only_e2 (A_s42_e2)": {
+   "examples": 6226,
+   "optimizer_steps": 1558,
+   "J_examples": 6226,
+   "supervised_tokens_total": 217588,
+   "J_supervised_tokens": 217588,
+   "train_h_est": 3.12,
+   "measured_h": 3.12
+  },
+  "MT_min (J+C, 1 epoch)": {
+   "examples": 6226,
+   "optimizer_steps": 1557,
+   "J_examples": 3113,
+   "C_examples": 3113,
+   "supervised_tokens_total": 263042,
+   "J_supervised_tokens": 108794,
+   "C_supervised_tokens": 154248,
+   "train_h_est": 3.01,
+   "J_gradient_share_expected": 0.414
+  }
+ },
+ "eval": {
+  "gen_fit(finetune-20261121, n=54)": "s = 0.72 + -0.173e-3×입력 + 0.0191×생성토큰",
+  "decode_s_per_token": 0.0191,
+  "valB_J_output_tokens(r1-e1 실측)": {
+   "mean": 34.1,
+   "p50": 34,
+   "p90": 35,
+   "max": 36
+  },
+  "valB_C_output_tokens(생성기 정답 기준 추정)": {
+   "mean": 49.4,
+   "p50": 52,
+   "p90": 60,
+   "max": 63
+  },
+  "valB_J_eval_min": 44,
+  "valB_C_eval_min(최대 128토큰 상한 내, 정답 길이만큼 생성 가정)": 47,
+  "valB_C_eval_min_worst(128토큰 모두 생성)": 64
+ }
+}

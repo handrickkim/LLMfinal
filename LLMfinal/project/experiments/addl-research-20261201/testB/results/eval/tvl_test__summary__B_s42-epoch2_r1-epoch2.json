@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "data": "tvl_test",
+    "n": 380,
+    "systems": [
+      "B_s42/epoch2",
+      "r1/epoch2"
+    ],
+    "adapters": {
+      "B_s42/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/testB/runs/B_s42/adapters/epoch2",
+      "r1/epoch2": "$TENNIS_WORKSPACE/tennis-commentary/experiments/addl-research-20261201/testB/runs/r1/adapters/epoch2"
+    },
+    "seconds": 2951.7,
+    "peak_reserved_gib": 4.39,
+    "final_run": true,
+    "at": "2026-12-04 02:56:40"
+  },
+  "metrics": {
+    "B_s42/epoch2": {
+      "gold": {
+        "n": 380,
+        "json_parsed": 380,
+        "server": {
+          "acc": 0.9974,
+          "correct": 379,
+          "n": 380
+        },
+        "point_winner": {
+          "acc": 0.7263,
+          "correct": 276,
+          "n": 380,
+          "macro_f1_server_vs_receiver": 0.7129,
+          "macro_f1_position": 0.7263,
+          "pred_server_win_rate": 0.6132,
+          "gold_server_win_rate": 0.6026,
+          "confusion_gold_x_pred": {
+            "리시버 득점→리시버 득점": 97,
+            "리시버 득점→서버 득점": 54,
+            "서버 득점→리시버 득점": 50,
+            "서버 득점→서버 득점": 179
+          }
+        },
+        "end_phase": {
+          "acc": 0.9184,
+          "correct": 349,
+          "n": 380,
+          "macro_f1": 0.9031,
+          "confusion_gold_x_pred": {
+            "랠리 종료→랠리 종료": 250,
+            "랠리 종료→서브 종료": 24,
+            "서브 종료→랠리 종료": 7,
+            "서브 종료→서브 종료": 99
+          }
+        },
+        "last_shot": {
+          "acc": 0.5132,
+          "correct": 195,
+          "n": 380,
+          "macro_f1": 0.5796,
+          "confusion_gold_x_pred": {
+            "백핸드→백핸드": 109,
+            "백핸드→서브": 9,
+            "백핸드→포핸드": 38,
+            "서브→백핸드": 2,
+            "서브→서브": 31,
+            "포핸드→백핸드": 132,
+            "포핸드→서브": 4,
+            "포핸드→포핸드": 55
+          }
+        },
+        "shot_count": {
+          "mae": 0.382,
+          "exact": 0.6658,
+          "within1": 0.9579,
+          "n": 380,
+          "invalid_pred": 0,
+          "pred_dist": {
+            "1": 44,
+            "10": 6,
+            "11": 4,
+            "12": 34,
+            "2": 79,
+            "3": 61,
+            "4": 41,
+            "5": 41,
+            "6": 22,
+            "7": 17,
+            "8": 11,
+            "9": 20
+          }
+        },
+        "server+winner+end_phase": 0.7026
+      },
+      "gold_desc(독립 기술형 주석)": {
+        "n": 0
+      }
+    },
+    "r1/epoch2": {
+      "gold": {
+        "n": 380,
+        "json_parsed": 380,
+        "server": {
+          "acc": 0.9921,
+          "correct": 377,
+          "n": 380
+        },
+        "point_winner": {
+          "acc": 0.6737,
+          "correct": 256,
+          "n": 380,
+          "macro_f1_server_vs_receiver": 0.6273,
+          "macro_f1_position": 0.6721,
+          "pred_server_win_rate": 0.75,
+          "gold_server_win_rate": 0.6026,
+          "confusion_gold_x_pred": {
+            "리시버 득점→리시버 득점": 61,
+            "리시버 득점→서버 득점": 90,
+            "서버 득점→리시버 득점": 34,
+            "서버 득점→서버 득점": 195
+          }
+        },
+        "end_phase": {
+          "acc": 0.9184,
+          "correct": 349,
+          "n": 380,
+          "macro_f1": 0.8989,
+          "confusion_gold_x_pred": {
+            "랠리 종료→랠리 종료": 258,
+            "랠리 종료→서브 종료": 16,
+            "서브 종료→랠리 종료": 15,
+            "서브 종료→서브 종료": 91
+          }
+        },
+        "last_shot": {
+          "acc": 0.5658,
+          "correct": 215,
+          "n": 380,
+          "macro_f1": 0.5025,
+          "confusion_gold_x_pred": {
+            "백핸드→서브": 3,
+            "백핸드→포핸드": 153,
+            "서브→서브": 25,
+            "서브→포핸드": 8,
+            "포핸드→서브": 1,
+            "포핸드→포핸드": 190
+          }
+        },
+        "shot_count": {
+          "mae": 0.511,
+          "exact": 0.6263,
+          "within1": 0.9079,
+          "n": 380,
+          "invalid_pred": 0,
+          "pred_dist": {
+            "1": 29,
+            "10": 6,
+            "11": 10,
+            "12": 39,
+            "2": 78,
+            "3": 57,
+            "4": 47,
+            "5": 35,
+            "6": 36,
+            "7": 21,
+            "8": 6,
+            "9": 16
+          }
+        },
+        "server+winner+end_phase": 0.6368
+      },
+      "gold_desc(독립 기술형 주석)": {
+        "n": 0
+      }
+    }
+  }
+}

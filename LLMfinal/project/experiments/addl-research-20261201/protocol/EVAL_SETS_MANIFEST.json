@@ -1,0 +1,205 @@
+{
+ "created_kst": "2026-12-01 09:28:24",
+ "seeds": {
+  "val_B": 20261201,
+  "test_B": 20261202
+ },
+ "caps": {
+  "val_B": 40,
+  "test_B": 20
+ },
+ "selection": "eligible = labels.target() passes; exclude referenced clips (see rule); per match sort by clip_id, shuffle with seed, take first cap",
+ "availability_per_match": {
+  "val_B": {
+   "20190121-W-Australian_Open-R16-Serena_Williams-Simona_Halep": [
+    107,
+    40
+   ],
+   "20190124-M-Australian_Open-SF-Stefanos_Tsitsipas-Rafael_Nadal": [
+    85,
+    40
+   ],
+   "20200130-M-Australian_Open-SF-Roger_Federer-Novak_Djokovic": [
+    137,
+    40
+   ],
+   "20200131-M-Australian_Open-SF-Dominic_Thiem-Alexander_Zverev": [
+    154,
+    40
+   ],
+   "20200201-W-Australian_Open-F-Sofia_Kenin-Garbine_Muguruza": [
+    101,
+    40
+   ],
+   "20200907-W-US_Open-R16-Serena_Williams-Maria_Sakkari": [
+    110,
+    40
+   ],
+   "20200908-M-US_Open-QF-Borna_Coric-Alexander_Zverev": [
+    112,
+    40
+   ],
+   "20210830-M-US_Open-R128-Stefanos_Tsitsipas-Andy_Murray": [
+    143,
+    40
+   ],
+   "20210909-W-US_Open-SF-Emma_Raducanu-Maria_Sakkari": [
+    74,
+    40
+   ],
+   "20220909-M-US_Open-SF-Casper_Ruud-Karen_Khachanov": [
+    109,
+    40
+   ],
+   "20230123-M-Australian_Open-R16-Novak_Djokovic-Alex_De_Minaur": [
+    101,
+    40
+   ],
+   "20230124-W-Australian_Open-QF-Victoria_Azarenka-Jessica_Pegula": [
+    76,
+    40
+   ],
+   "20230905-M-US_Open-QF-Frances_Tiafoe-Ben_Shelton": [
+    123,
+    40
+   ],
+   "20240607-M-Roland_Garros-SF-Carlos_Alcaraz-Jannik_Sinner": [
+    98,
+    40
+   ],
+   "20240831-W-US_Open-R32-Jasmine_Paolini-Yulia_Putintseva": [
+    69,
+    40
+   ],
+   "20250603-W-Roland_Garros-QF-Iga_Swiatek-Elina_Svitolina": [
+    79,
+    40
+   ],
+   "20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova": [
+    74,
+    40
+   ]
+  },
+  "test_B": {
+   "20190126-W-Australian_Open-F-Naomi_Osaka-Petra_Kvitova": [
+    155,
+    20
+   ],
+   "20190714-M-Wimbledon-F-Roger_Federer-Novak_Djokovic": [
+    306,
+    20
+   ],
+   "20200202-M-Australian_Open-F-Novak_Djokovic-Dominic_Thiem": [
+    184,
+    20
+   ],
+   "20201010-W-Roland_Garros-F-Iga_Swiatek-Sofia_Kenin": [
+    22,
+    20
+   ],
+   "20210220-W-Australian_Open-F-Naomi_Osaka-Jennifer_Brady": [
+    76,
+    20
+   ],
+   "20210613-M-Roland_Garros-F-Stefanos_Tsitsipas-Novak_Djokovic": [
+    179,
+    20
+   ],
+   "20210911-W-US_Open-F-Emma_Raducanu-Leylah_Fernandez": [
+    88,
+    20
+   ],
+   "20220130-M-Australian_Open-F-Rafael_Nadal-Daniil_Medvedev": [
+    253,
+    20
+   ],
+   "20220531-M-Roland_Garros-QF-Novak_Djokovic-Rafael_Nadal": [
+    162,
+    20
+   ],
+   "20230610-W-Roland_Garros-F-Iga_Swiatek-Karolina_Muchova": [
+    134,
+    20
+   ],
+   "20230716-M-Wimbledon-F-Novak_Djokovic-Carlos_Alcaraz": [
+    235,
+    20
+   ],
+   "20230910-M-US_Open-F-Novak_Djokovic-Daniil_Medvedev": [
+    108,
+    20
+   ],
+   "20240128-M-Australian_Open-F-Jannik_Sinner-Daniil_Medvedev": [
+    197,
+    20
+   ],
+   "20240608-W-Roland_Garros-F-Iga_Swiatek-Jasmine_Paolini": [
+    55,
+    20
+   ],
+   "20240713-W-Wimbledon-F-Jasmine_Paolini-Barbora_Krejcikova": [
+    106,
+    20
+   ],
+   "20240908-M-US_Open-F-Taylor_Fritz-Jannik_Sinner": [
+    94,
+    20
+   ],
+   "20250124-M-Australian_Open-SF-Jannik_Sinner-Ben_Shelton": [
+    142,
+    20
+   ],
+   "20250712-W-Wimbledon-F-Amanda_Anisimova-Iga_Swiatek": [
+    39,
+    20
+   ],
+   "20250907-M-US_Open-F-Jannik_Sinner-Carlos_Alcaraz": [
+    143,
+    20
+   ]
+  }
+ },
+ "sha256": {
+  "val_B.jsonl": "821a75d803d467b5eaf7d1974357cc9ab70fad2675c2d3def95dc8dc5cf3dffc",
+  "test_B_ids.jsonl": "c97aba245fd48d3899622a6453cfd76fe3ce0973fe3e96c569702b20f5ba6a46",
+  "sealed/test_B_labels.jsonl": "7bc11ca64bebd9b71fa942c9a3d51df4c6e6a95208ad1e849136f1f1b510cce1",
+  "val_B_ids.jsonl": "cd0d43aa01c74e23af5a388fa17e54b79b64942d929991b04cbfbd937a96b7e6"
+ },
+ "checks": {
+  "valB_n": 680,
+  "testB_n": 380,
+  "valB_matches": 17,
+  "testB_matches": 19,
+  "valB_in_val_matches_only": true,
+  "testB_in_test_matches_only": true,
+  "overlap_valB_val340": 0,
+  "overlap_testB_test400": 0,
+  "overlap_with_any_excluded_reference": 0,
+  "overlap_with_train_clips": 0,
+  "match_overlap_with_train": 0,
+  "valB_annotation_only_referenced": 680,
+  "testB_annotation_only_referenced": 0,
+  "excluded_ids_total": 4023,
+  "all_in_zip_index": true
+ },
+ "val_B_distribution": {
+  "server_win_rate": 0.6559,
+  "last_shot": {
+   "포핸드": 317,
+   "백핸드": 279,
+   "서브": 84
+  },
+  "end_phase": {
+   "랠리 종료": 467,
+   "서브 종료": 213
+  },
+  "tournament": {
+   "Australian_Open": 280,
+   "US_Open": 320,
+   "Roland_Garros": 80
+  }
+ },
+ "test_B_note": "test-B는 기존 test-380과 같은 19경기의 다른 클립이다. 새 경기·새 선수 평가가 아니다. 라벨은 sealed/에 있고 최종 모델 확정 전 열람 금지.",
+ "post_download_rule": "다운로드 후 CRC 일치·디코딩·기존 정렬 검사(check_alignment 규칙)를 통과하지 못한 클립은 이 규칙으로만 제외하고 제외 목록을 기록한다(성능을 보고 제외하지 않음).",
+ "annotation_only_reference_rule": "serve-context val_match_features.jsonl·decomposed 일괄 산출물에만 등장한 ID는 주석 통계에만 쓰였으므로 제외하지 않고 개수를 기록한다."
+}

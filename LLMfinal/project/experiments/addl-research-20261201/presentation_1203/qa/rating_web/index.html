@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>블라인드 판정</title>
+<style>
+  body { font-family: sans-serif; margin: 0; background: #f6f6f4; color: #1f1f1e; }
+  header { background: #fff; border-bottom: 1px solid #ddd; padding: 10px 16px; display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+  .bar { width: 220px; height: 10px; background: #e6e5e0; border-radius: 5px; overflow: hidden; display: inline-block; vertical-align: middle; }
+  .bar > div { height: 100%; background: #2a78d6; }
+  main { display: grid; grid-template-columns: minmax(360px, 1fr) minmax(420px, 1.1fr); gap: 16px; padding: 16px; }
+  section { background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: 12px 14px; }
+  video { width: 100%; max-height: 360px; background: #000; }
+  table { border-collapse: collapse; } td, th { border: 1px solid #ddd; padding: 4px 8px; text-align: left; }
+  .answer { white-space: pre-wrap; background: #fafaf8; border: 1px solid #ddd; padding: 10px; max-height: 260px; overflow: auto; line-height: 1.5; }
+  .grid { display: grid; grid-template-columns: 1fr 90px; gap: 6px 10px; align-items: center; margin-top: 10px; }
+  input[type=number] { width: 80px; font-size: 16px; padding: 4px; }
+  input[type=text] { width: 100%; font-size: 14px; padding: 4px; box-sizing: border-box; }
+  button { font-size: 15px; padding: 6px 12px; margin: 8px 6px 0 0; cursor: pointer; }
+  .msg { margin-top: 8px; min-height: 1.4em; font-weight: bold; }
+  .err { color: #b91c1c; } .ok { color: #166534; }
+  .muted { color: #6b6a64; font-size: 13px; }
+  details { margin-top: 10px; font-size: 13px; }
+  .tag { display: inline-block; padding: 1px 8px; border-radius: 10px; background: #e6e5e0; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <strong>블라인드 판정 (로컬 전용)</strong>
+  <span>G2 <span class="bar"><div id="pg2"></div></span> <span id="tg2"></span></span>
+  <span>M1 <span class="bar"><div id="pm1"></div></span> <span id="tm1"></span></span>
+  <span id="where" class="tag"></span>
+</header>
+<main>
+  <section>
+    <h3 id="cliptitle">클립</h3>
+    <video id="vid" controls preload="metadata"></video>
+    <p class="muted">방송 영상 — 외부로 복사·전송하지 않는다.</p>
+    <h4>정답 5항목</h4>
+    <table id="gold"></table>
+    <p class="muted">위쪽/아래쪽은 화면 기준. 타구 수는 서브 포함, 12 이상은 12. 정확히 같아야 정답.</p>
+  </section>
+  <section>
+    <h3>질문 <span id="qid" class="tag"></span></h3>
+    <div id="qtext"></div>
+    <h3>답변 <span id="label" class="tag"></span></h3>
+    <div id="answer" class="answer"></div>
+    <div class="grid" id="form"></div>
+    <div style="margin-top:8px">메모 (선택, 300자 이내)<input type="text" id="memo" maxlength="300"></div>
+    <div>
+      <button id="prev">◀ 이전</button>
+      <button id="save">저장</button>
+      <button id="savenext"><b>저장 후 다음 ▶</b></button>
+      <button id="next">다음 ▶</button>
+      <button id="firstempty">빈 행으로</button>
+    </div>
+    <div id="msg" class="msg"></div>
+    <details><summary>채점 기준 (EVAL_CRITERIA_PREREG.md 보완 1 요약, 수정 불가)</summary>
+      <ul>
+        <li><b>질문 준수</b>: 물은 내용에 답했는지만 본다(정답 여부·용어 무관). 2 답함 / 1 일부만 / 0 무관하거나 JSON만·반복</li>
+        <li><b>5항목 사실 정답 수·오답 수</b>: 서버·득점자·타구 수·마지막 타구·종료 국면 중 답변이 <u>말한</u> 것만 대조. 같은 사실 반복은 1회</li>
+        <li><b>판단 불가 진술 수</b>: 이름·점수·감정·전술 의도·코스·속도·위치 등 5항목으로 확인 못 하는 진술. 오답 아님</li>
+        <li><b>테니스 용어 사용 수</b>: 같은 용어 반복은 1회</li>
+        <li><b>명백한 오용 수</b>: 정의에 명백히 어긋날 때만(랠리 중 타구를 '서브', '에이스'라 하고 랠리 서술 등). 애매하면 세지 않음</li>
+        <li>전술 타당성·문체·전문성 우열은 평가하지 않는다</li>
+      </ul>
+    </details>
+  </section>
+</main>
+<script>
+const COLS = ['질문 준수 (0–2)', '5항목 사실: 정답 수', '5항목 사실: 오답 수', '판단 불가 진술 수', '테니스 용어 사용 수', '테니스 용어 명백한 오용 수'];
+const MAX = [2, 5, 5, 50, 50, 50];
+let cur = null, dirty = false;
+const $ = id => document.getElementById(id);
+const form = $('form');
+COLS.forEach((c, i) => {
+  const l = document.createElement('label'); l.textContent = c; l.htmlFor = 'v' + i;
+  const inp = document.createElement('input'); inp.type = 'number'; inp.id = 'v' + i; inp.min = 0; inp.max = MAX[i]; inp.step = 1;
+  inp.addEventListener('input', () => { dirty = true; });
+  form.append(l, inp);
+});
+$('memo').addEventListener('input', () => { dirty = true; });
+
+function msg(t, ok) { const m = $('msg'); m.textContent = t; m.className = 'msg ' + (ok ? 'ok' : 'err'); }
+function showProgress(p) {
+  for (const k of ['g2', 'm1']) {
+    $('p' + k).style.width = (100 * p[k].done / p[k].total) + '%';
+    $('t' + k).textContent = `${p[k].done} / ${p[k].total}` + (p[k].locked ? ' (G2 완료 후 진행)' : '');
+  }
+  if (p.g2.done === p.g2.total && p.m1.done === p.m1.total) msg('G2·M1 판정 완료. 이제 RATING_GUIDE.md의 집계 명령을 실행할 수 있다.', true);
+}
+async function api(url, body) {
+  const r = await fetch(url, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {});
+  const j = await r.json(); if (!r.ok) throw new Error(j.error || '오류'); return j;
+}
+async function load(sheet, idx) {
+  if (dirty && !confirm('저장하지 않은 입력이 있다. 버리고 이동할까?')) return;
+  try {
+    const d = await api(`/api/row?sheet=${sheet}&idx=${idx}`);
+    cur = d; dirty = false;
+    $('where').textContent = `${sheet.toUpperCase()} ${d.idx + 1} / ${d.total}` + (d.complete ? ' · 저장됨' : ' · 미작성');
+    $('cliptitle').textContent = `클립 ${d.clip}`;
+    const v = $('vid'); if (v.dataset.src !== d.video) { v.src = d.video || ''; v.dataset.src = d.video; }
+    $('gold').replaceChildren(...d.gold.map(([k, val]) => { const tr = document.createElement('tr'); const a = document.createElement('th'); a.textContent = k; const b = document.createElement('td'); b.textContent = val; tr.append(a, b); return tr; }));
+    $('qid').textContent = d.question; $('qtext').textContent = d.question_text;
+    $('label').textContent = '답변 ' + d.label; $('answer').textContent = d.answer;
+    d.values.forEach((x, i) => { $('v' + i).value = x; }); $('memo').value = d.memo;
+    showProgress(d.progress); msg('', true); $('v0').focus();
+  } catch (e) { msg(e.message, false); }
+}
+function readForm() {
+  const vals = COLS.map((_, i) => $('v' + i).value.trim());
+  for (let i = 0; i < vals.length; i++) {
+    if (!/^\d{1,2}$/.test(vals[i])) throw new Error(`${COLS[i]}: 0 이상의 정수를 입력`);
+    if (+vals[i] > MAX[i]) throw new Error(`${COLS[i]}: 최대 ${MAX[i]}`);
+  }
+  if (+vals[1] + +vals[2] > 5) throw new Error('정답 수 + 오답 수는 5 이하');
+  return vals;
+}
+async function save() {
+  try {
+    const r = await api('/api/save', { sheet: cur.sheet, idx: cur.idx, values: readForm(), memo: $('memo').value, expect: { clip: cur.clip, question: cur.question, label: cur.label } });
+    dirty = false; cur.complete = true; showProgress(r.progress);
+    $('where').textContent = `${cur.sheet.toUpperCase()} ${cur.idx + 1} / ${cur.total} · 저장됨`; msg('저장했다 (CSV 반영).', true); return r.progress;
+  } catch (e) { msg(e.message, false); return null; }
+}
+async function go(delta) {
+  let s = cur.sheet, i = cur.idx + delta;
+  if (i >= cur.total && s === 'g2') { s = 'm1'; i = 0; }
+  if (i < 0 && s === 'm1') { s = 'g2'; i = 79; }
+  if (i < 0 || i >= (s === 'g2' ? 80 : 40)) return msg('처음 또는 마지막 행이다.', false);
+  await load(s, i);
+}
+$('prev').onclick = () => go(-1);
+$('next').onclick = () => go(1);
+$('save').onclick = save;
+$('savenext').onclick = async () => { if (await save()) go(1); };
+$('firstempty').onclick = async () => { if (dirty && !confirm('저장하지 않은 입력이 있다. 버리고 이동할까?')) return; dirty = false; const s = await api('/api/start?first_empty=1'); load(s.pos.sheet, s.pos.idx); };
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); $('savenext').click(); } });
+window.addEventListener('beforeunload', e => { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+api('/api/start').then(s => { showProgress(s.progress); load(s.pos.sheet, s.pos.idx); }).catch(e => msg(e.message, false));
+</script>
+</body>
+</html>
