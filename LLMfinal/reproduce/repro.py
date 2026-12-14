@@ -85,25 +85,35 @@ def stream_part(p, out, a):
     return h.hexdigest()
 
 
+def fetch_one(dl, h, n):
+    p = dl / n
+    if p.exists() and sha_file(p) == h:
+        return True, 'already present'
+    for t in range(1, 5):
+        try:
+            with urllib.request.urlopen(RELEASE_URL + urllib.request.quote(n), timeout=120) as r, open(str(p) + '.tmp', 'wb') as f:
+                shutil.copyfileobj(r, f, 1 << 22)
+            if sha_file(str(p) + '.tmp') == h:
+                os.replace(str(p) + '.tmp', p)
+                return True, 'downloaded'
+            print(f'  SHA-256 mismatch, retry {t}/4 {n}', flush=True)
+        except OSError as e:
+            print(f'  retry {t}/4 {n}: {e}', flush=True)
+        time.sleep(10 * t)
+    return False, 'failed'
+
+
 def cmd_fetch(a):
+    from concurrent.futures import ThreadPoolExecutor
     dl = Path(a.release); dl.mkdir(parents=True, exist_ok=True)
     rows = [l.split(None, 1) for l in SUMS.read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('#')]
     groups = a.groups.split(',') if a.groups else None
-    want = [(h, n.strip()) for h, n in rows if groups is None or any(n.startswith(g + '.') for g in groups) or not n.split('.')[0] in GROUPS]
-    ok = True
-    for i, (h, n) in enumerate(want, 1):
-        p = dl / n
-        if p.exists() and sha_file(p) == h:
-            say(True, f'[{i}/{len(want)}] {n} already present'); continue
-        for t in range(1, 4):
-            try:
-                with urllib.request.urlopen(RELEASE_URL + urllib.request.quote(n), timeout=120) as r, open(str(p) + '.tmp', 'wb') as f:
-                    shutil.copyfileobj(r, f, 1 << 22)
-                os.replace(str(p) + '.tmp', p)
-                break
-            except OSError as e:
-                print(f'  retry {t}/3 {n}: {e}', flush=True); time.sleep(10 * t)
-        ok &= say(p.exists() and sha_file(p) == h, f'[{i}/{len(want)}] {n} SHA-256')
+    want = [(h, n.strip()) for h, n in rows if groups is None or any(n.strip().startswith(g + '.') for g in groups) or n.split('.')[0] not in GROUPS]
+    ok, done = True, 0
+    with ThreadPoolExecutor(a.jobs) as ex:                # parallel downloads (one connection is ~7 MB/s)
+        for (h, n), fut in zip(want, [ex.submit(fetch_one, dl, h, n) for h, n in want]):
+            good, how = fut.result(); done += 1
+            ok &= say(good, f'[{done}/{len(want)}] {n} SHA-256 ({how})')
     sys.exit(0 if ok else 1)
 
 
@@ -377,7 +387,7 @@ def cmd_serve_config(a):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest='cmd', required=True)
-    p = sp.add_parser('fetch'); p.add_argument('--release', required=True); p.add_argument('--groups', help='only these data groups (default: all assets)'); p.set_defaults(f=cmd_fetch)
+    p = sp.add_parser('fetch'); p.add_argument('--release', required=True); p.add_argument('--jobs', type=int, default=4, help='parallel downloads'); p.add_argument('--groups', help='only these data groups (default: all assets)'); p.set_defaults(f=cmd_fetch)
     p = sp.add_parser('restore'); p.add_argument('--release', required=True); p.add_argument('--data', required=True); p.add_argument('--groups', default=','.join(GROUPS))
     p.add_argument('--password-file', help='file holding the decryption password (else asked interactively)'); p.set_defaults(f=cmd_restore)
     p = sp.add_parser('verify-data'); p.add_argument('--data', required=True); p.add_argument('--release'); p.set_defaults(f=cmd_verify_data)
